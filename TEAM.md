@@ -1,6 +1,7 @@
 # The team: four specialists, four posts a day (Instagram + Threads), plus Reels 3 times a week
 
 Each daily run works in order: Content Strategist → Copywriter → Graphic Designer → Social Media Manager.
+One agent plays all four roles in turn, in a single session (no subagents), to save the owner's Claude allowance.
 They hand work to each other through files in `posts/<DATE>/`, where DATE is the post date (YYYY-MM-DD).
 Read BRAND.md and PLAN.md before starting. The owner's rules in those files beat anything else.
 
@@ -13,7 +14,7 @@ Inputs: PLAN.md, BRAND.md, content/log.json (every past post), content/books.jso
 Steps:
 1. Work out the New York weekday of DATE and take the slot from the weekly rhythm in PLAN.md.
 2. Look at the seasonal calendar for the next 10 days. If a moment fits, use it as the angle.
-3. Pick a topic that has not been used in the last 60 days (check content/log.json).
+3. Pick a topic that has not been used in the last 60 days (run `python3 recent.py`).
 4. For a promo slot, pick a book from books.json with status "live", rotating so the same book isn't featured two weeks running. If none is live, switch to a tips post.
 5. If a challenge file exists for this month (content/challenge-<YYYY-MM>.json), use that day's theme and follow its rules.
    Check content/calendar-2027.json: inside a gift season's ramp window, give the Saturday promo and one light post the gift angle.
@@ -38,7 +39,7 @@ Steps:
    - tips: a short title, 1–2 sentence explanation, and a "try" note (≤70 chars).
    - promo: lead with value slides, then one book slide using only facts from books.json.
    - CTA slide: save it, send it to a friend, and (promo, or when a matching book is live) "link in bio".
-3. Check every prompt against content/log.json. Never repeat a past prompt word for word or in meaning.
+3. Check every prompt against `python3 recent.py 365`. Never repeat a past prompt word for word or in meaning.
 4. Run `python3 designer.py --check posts/<DATE>/spec.json` and fix every error it reports.
 5. Write the caption with the caption formula in PLAN.md: ≤150 words, exactly 5 hashtags, keywords in the first two sentences.
 6. Write alt text for every slide: one plain sentence describing the slide and its words, for blind and low-vision readers.
@@ -65,7 +66,7 @@ Outputs: `posts/<DATE>/spec.json`, `posts/<DATE>/caption.txt`, `posts/<DATE>/thr
 Inputs: spec.json. Tool: `python3 designer.py posts/<DATE>/spec.json posts/<DATE>`.
 Steps:
 1. Render. designer.py checks copy limits and overflow and prints `"ok": true/false`.
-2. Open and look at every slide image yourself. Check: nothing is cut off or overlapping, the florals don't cover words, every page is readable on a phone, the slide order and page numbers are right, and the vine runs across the slides.
+2. Run `python3 contact.py posts/<DATE>` and look at _contact.jpg (all slides and stories in one image); open a full-size image only if something looks off. Check: nothing is cut off or overlapping, the florals don't cover words, every page is readable on a phone, the slide order and page numbers are right, and the vine runs across the slides.
 3. If something is wrong, shorten the copy without changing its meaning and re-render, at most 2 times. Never change colours, fonts or layout code. Those need the owner's approval.
 4. Delete carousel.html after rendering. Only the slide JPEGs, spec, caption and alt text stay.
 5. Render the stories after the slides: `python3 stories.py --light posts/<DATE>` → story_1.jpg … story_3.jpg (1080x1920).

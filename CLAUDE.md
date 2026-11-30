@@ -8,12 +8,18 @@ When a run is started with "Run today's Instagram post", follow this runbook.
 1. `bash setup.sh` installs the brand fonts. Then work out DATE, today's date in America/New_York (YYYY-MM-DD).
    If `posts/<DATE>/` already holds a `buffer_post_id` entry in content/log.json, stop: today's post is already scheduled.
    If `posts/<DATE>/` already has finished slides, caption and alt text that passed QA, skip ahead to the Social Media Manager.
-2. Run the four specialists **in order**, each as its own subagent. Give each one its full section of TEAM.md plus
-   BRAND.md and PLAN.md, and tell it the DATE. Wait for each to finish before starting the next.
+2. Work through the four specialist roles **yourself, in order, in this one session**. Do NOT start subagents:
+   one session uses far less of the owner's Claude allowance, and the work and checks stay exactly the same.
+   Before each role, re-read that role's section of TEAM.md and work strictly as that professional.
    1. Content Strategist → posts/<DATE>/brief.json
    2. Copywriter → spec.json, caption.txt, threads.txt, alt_text.json, light.json (+ reel.json on Reel days)
    3. Graphic Designer → slide_N.jpg, story_N.jpg (+ reel.mp4 on Reel days), design_report.md
    4. Social Media Manager → quality gate (qa.json, every score ≥ 8), QA, push to GitHub, schedule all posts in Buffer (see TEAM.md), log
+   Save the allowance:
+   - Read BRAND.md, PLAN.md, TEAM.md and the month's challenge file once. Use `python3 recent.py` instead of reading the whole log.
+   - Check visuals with ONE look at the contact sheet (`python3 contact.py posts/<DATE>` → _contact.jpg); open a full-size
+     image only if something looks wrong there.
+   - Web search only when a date or fact truly needs checking. Keep notes and reasoning short; write files, not long chat.
 3. Owner rules: never change BRAND.md, the weekly mix, colours, fonts or layout code without the owner's approval.
    If a step fails after one retry, do not post. Write posts/<DATE>/FAILED.md, push it, and end the run with a clear
    one-line failure summary.
