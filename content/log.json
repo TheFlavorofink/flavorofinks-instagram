@@ -1,1 +1,19 @@
-[]
+[
+ {
+  "date": "2026-11-30",
+  "type": "prompts",
+  "pillar": "Monday reset",
+  "topic": "ending the year softly",
+  "cover_hook": "5 prompts to end the year softly",
+  "items": [
+   "What did this year teach me about what I truly need?",
+   "Which version of me showed up this year that I'm quietly proud of?",
+   "What am I ready to forgive, in myself or in someone else?",
+   "What small, ordinary joy surprised me most this year?",
+   "If next year had just one word, what would I want it to be, and why?"
+  ],
+  "book_id": null,
+  "scheduled_for": "2026-11-30 08:00 America/New_York",
+  "buffer_post_id": "6b0d18b1ccd8867028694c5c"
+ }
+]
