@@ -1,0 +1,23 @@
+{
+  "start-here": [
+    {"kind": "title", "kicker": "Start here", "title": "Welcome to", "script": "The Flavor of Inks", "sub": "A soft, slow corner of Instagram for women who love to journal, or want to start."},
+    {"kind": "list", "kicker": "Start here", "title": "What you'll", "script": "find here", "items": [["Journal prompts", " every Monday, Wednesday, Friday and Sunday"], ["Journaling tips", " every Tuesday and Thursday"], ["From our shelf", " on Saturdays: the journals we make for you"]]},
+    {"kind": "list", "kicker": "Start here", "title": "How to use", "script": "our prompts", "items": [["Save the post,", " so it's there when you need it"], ["Pick one prompt", " that speaks to you"], ["Write for five minutes.", " No rules, no wrong answers"]], "footer": "Follow along for a new prompt every day"}
+  ],
+  "prompts": [
+    {"kind": "note", "kicker": "A prompt for tonight", "title": "Just for", "script": "you", "note": "What would feel like a gift to myself this week?", "hint": "this week I'll...", "lines": 3},
+    {"kind": "list", "kicker": "Prompts", "title": "Prompts for", "script": "slow Sundays", "items": ["What filled my cup this week?", "What can I gently let go of before Monday?", "What do I want more of next week?"], "footer": "Save our posts for a new set every day"}
+  ],
+  "tips": [
+    {"kind": "list", "kicker": "Journaling tips", "title": "When the page", "script": "feels blank", "items": [["Write one honest sentence.", " It often becomes a page."], ["Make a list.", " Three things you noticed today."], ["Set a timer.", " Five minutes is enough."]]},
+    {"kind": "note", "kicker": "Journaling tips", "title": "Make it a", "script": "tiny habit", "note": "Journal at the same moment each day: with your morning coffee, your evening tea, or as you get into bed."}
+  ],
+  "journals": [
+    {"kind": "title", "kicker": "Our journals", "title": "Made for", "script": "women who write", "sub": "Thoughtful guided journals, printed and bound, on Amazon. Tap the link in our bio."},
+    {"kind": "list", "kicker": "Our journals", "title": "On our", "script": "shelf", "items": [["The Family Story:", " guided family keepsake journals in surname editions"], ["Journals for women:", " prompts for reflection, self-love and fresh starts"], ["For little ones:", " colouring and activity books"]], "footer": "Find them on Amazon · link in bio"}
+  ],
+  "gifts": [
+    {"kind": "title", "kicker": "Gift guide", "title": "Journals for the", "script": "women you love", "sub": "A journal quietly says: your story matters. Here are a few ideas."},
+    {"kind": "list", "kicker": "Gift guide", "title": "Who to", "script": "gift", "items": [["For Mom or Grandma:", " The Family Story, for the memories only she knows"], ["For your best friend:", " a journal and a pen, with a note on page one"], ["For you:", " because you deserve a quiet page too"]], "footer": "Find them on Amazon · link in bio"}
+  ]
+}
