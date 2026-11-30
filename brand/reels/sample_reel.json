@@ -1,0 +1,5 @@
+{"scenes": [
+ {"kind": "title", "kicker": "Journal prompt", "title": "For the woman", "script": "who feels behind", "sub": "Read this before you close the app."},
+ {"kind": "note", "kicker": "Tonight, write", "title": "Just one", "script": "honest page", "note": "Where am I actually right on time, even if it doesn't feel like it?", "hint": "I'm on time with...", "lines": 2},
+ {"kind": "title", "kicker": "Before you go", "title": "Save this for", "script": "tonight", "sub": "Follow for a gentle journal prompt every day."}
+], "caption": "test", "alt": "test"}
