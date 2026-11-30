@@ -92,12 +92,18 @@ async def main(spec, out):
         for name, frames in spec.items():
             for i, f in enumerate(frames, 1):
                 pg = await b.new_page(viewport={"width": W, "height": H})
-                await pg.set_content(frame(f, i)); await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(250)
+                hp = os.path.abspath(f"{out}/_frame.html"); open(hp, "w").write(frame(f, i))
+                await pg.goto(f"file://{hp}"); await pg.evaluate("document.fonts.ready")
+                await pg.evaluate("Promise.all([...document.images].map(im => im.complete ? 1 : new Promise(r => { im.onload = im.onerror = r; })))")
+                await pg.wait_for_timeout(250)
+                broken = await pg.evaluate("[...document.images].filter(im => !im.naturalWidth).length")
+                if broken: problems.append(f"{name} {i}: image failed to load")
                 bottom = await pg.evaluate("document.querySelector('.wrap').getBoundingClientRect().bottom")
                 if bottom > 1460: problems.append(f"{name} {i}: content ends at {bottom:.0f}px (max 1460)")
                 png = f"{out}/{name}_{i}.png"; await pg.screenshot(path=png); await pg.close()
                 Image.open(png).convert("RGB").save(png[:-4] + ".jpg", quality=92); os.remove(png)
         await b.close()
+    if os.path.exists(f"{out}/_frame.html"): os.remove(f"{out}/_frame.html")
     print(json.dumps({"ok": not problems, "problems": problems}))
 
 if __name__ == "__main__":
