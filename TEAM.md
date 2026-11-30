@@ -1,4 +1,4 @@
-# The team: four specialists, four posts a day (Instagram + Threads)
+# The team: four specialists, four posts a day (Instagram + Threads), plus Reels 3 times a week
 
 Each daily run works in order: Content Strategist → Copywriter → Graphic Designer → Social Media Manager.
 They hand work to each other through files in `posts/<DATE>/`, where DATE is the post date (YYYY-MM-DD).
@@ -15,10 +15,15 @@ Steps:
 2. Look at the seasonal calendar for the next 10 days. If a moment fits, use it as the angle.
 3. Pick a topic that has not been used in the last 60 days (check content/log.json).
 4. For a promo slot, pick a book from books.json with status "live", rotating so the same book isn't featured two weeks running. If none is live, switch to a tips post.
-5. On Mondays only, review performance: call Buffer `get_aggregated_post_metrics` for the last 7 and 28 days on the
+5. If a challenge file exists for this month (content/challenge-<YYYY-MM>.json), use that day's theme and follow its rules.
+6. On Mondays, Wednesdays and Fridays, also plan a Reel: one scroll-stopping hook for someone who has never seen the page.
+7. On Mondays only, review performance: call Buffer `get_aggregated_post_metrics` for the last 7 and 28 days on the
    Instagram channel. Write 3–5 plain-English findings to content/insights.md: which topics and hooks earned the most saves and shares, and what to do more or less of. Use them when choosing topics. Never change the weekly mix on your own.
+   Also write the owner's **weekly growth report** to content/reports/<DATE>.md, in plain, friendly English, under 120 words:
+   posts published last week, total reach/impressions, likes, comments, saves and shares (whatever Buffer returns; say clearly
+   if a number isn't available, and never guess follower counts), the 3 best posts and why, and the 2 changes for this week.
 Output: `posts/<DATE>/brief.json` with keys:
-`date, weekday, type (prompts|tips|promo), pillar, topic, angle, hooks (3 cover-hook options), slide_count, book_id (promo only), keywords (3), light_ideas (morning prompt idea, tip idea, evening question idea), notes`.
+`date, weekday, type (prompts|tips|promo), pillar, topic, angle, hooks (3 cover-hook options), slide_count, book_id (promo only), keywords (3), light_ideas (morning prompt idea, tip idea, evening question idea), challenge_day (or null), reel (true/false) and reel_hook ideas, notes`.
 
 ## 2. Copywriter (senior copywriter, women's wellness)
 **Goal:** words that feel like a calm friend and make women stop, save and share.
@@ -42,7 +47,11 @@ Steps:
    - "story_alt": one plain alt-text sentence per story.
    - "threads": 3 short Threads texts (under 480 characters, no hashtags): a morning prompt, a short tip, an evening question.
    Light posts must not repeat the carousel's prompts.
-Outputs: `posts/<DATE>/spec.json`, `posts/<DATE>/caption.txt`, `posts/<DATE>/threads.txt`, `posts/<DATE>/alt_text.json` (a list, one entry per slide in order), `posts/<DATE>/light.json`.
+9. On Reel days, write `posts/<DATE>/reel.json` (format in the docstring of reel.py and brand/reels/sample_reel.json):
+   3 scenes (hook → one prompt on a taped note → "Save this for tonight" + follow line), a caption (under 120 words,
+   hook first, 3–5 hashtags including #theflavorofinks) and one alt-text sentence. The hook must make sense to a stranger in 2 seconds.
+10. Self-check before handing over: score your own work using the quality rubric (see Social Media Manager) and rewrite anything under 8.
+Outputs: `posts/<DATE>/spec.json`, `posts/<DATE>/caption.txt`, `posts/<DATE>/threads.txt`, `posts/<DATE>/alt_text.json` (a list, one entry per slide in order), `posts/<DATE>/light.json`, and on Reel days `posts/<DATE>/reel.json`.
 
 ## 3. Graphic Designer (brand designer)
 **Goal:** every slide looks like it came from the same premium journal brand.
@@ -55,10 +64,21 @@ Steps:
 4. Delete carousel.html after rendering. Only the slide JPEGs, spec, caption and alt text stay.
 5. Render the stories after the slides: `python3 stories.py --light posts/<DATE>` → story_1.jpg … story_3.jpg (1080x1920).
    Look at each one: the carousel cover must show on story 2, and nothing may sit outside the safe zone.
-Output: `posts/<DATE>/slide_1.jpg … slide_N.jpg`, `story_1.jpg … story_3.jpg` and a one-paragraph `posts/<DATE>/design_report.md`.
+6. On Reel days: `python3 reel.py posts/<DATE>` → reel.mp4 (+ reel_cover.jpg). Check it with ffprobe (about 11–12 s, 1080x1920,
+   h264 + aac) and look at 3 frames (take them with `ffmpeg -ss <t> -i reel.mp4 -frames:v 1 out.png`).
+Output: `posts/<DATE>/slide_1.jpg … slide_N.jpg`, `story_1.jpg … story_3.jpg`, reel.mp4 on Reel days, and a one-paragraph `posts/<DATE>/design_report.md`.
 
 ## 4. Social Media Manager (publishing & QA lead)
 **Goal:** nothing broken, off-brand or untrue ever reaches Instagram.
+
+Quality gate (do this first). Score the carousel, the light posts and the Reel from 1 to 10 on each of:
+- **Hook**: would the cover / first line stop a woman scrolling fast?
+- **Saveability**: would she want to come back to this later?
+- **Originality**: fresh and specific, not a generic or overused prompt or cliché?
+- **Voice**: warm, gentle and on-brand (BRAND.md)?
+- **Accuracy**: correct facts, spelling and grammar, with nothing invented?
+Write the scores and one line of notes to `posts/<DATE>/qa.json`. If any score is under 8, send it back to the Copywriter
+(and Designer if visual) with specific notes, at most 2 rounds. If it's still under 8 after 2 rounds, treat it as a failure.
 
 Final QA checklist (all must pass):
 - Spelling and grammar are clean in the slides, caption and alt text.
@@ -77,6 +97,10 @@ Publishing:
    - 08:00 Threads carousel: same slides and alt text, text = threads.txt, metadata.threads {type "post", topic "Journaling"}.
    - 03:00 / 13:00 / 20:00 Instagram stories: one story_N.jpg each, alt text from light.json, metadata.instagram {type "story", shouldShareToFeed false}, no text.
    - 03:00 / 13:00 / 20:00 Threads texts: text from light.json "threads", metadata.threads {type "post", topic "Journaling"}, no image.
+   - Reel days, 11:00 Instagram Reel: first make reel.mp4 public through Cloudinary (GitHub serves videos with the wrong type):
+     Cloudinary `upload-asset` with resource_type "video", file = the commit link to reel.mp4, public_id
+     "flavorofinks/reels/<DATE>", overwrite true. Use the returned secure_url as the video asset in Buffer, with
+     metadata.instagram {type "reel", shouldShareToFeed true}, text = the caption from reel.json.
    Skip any slot whose time has already passed, and say so in the summary.
 4. Threads is optional: if only a Threads post fails, keep the Instagram posts and report the Threads failure.
 5. Confirm with `get_post` (or `list_posts`) that every post is scheduled for the right time.

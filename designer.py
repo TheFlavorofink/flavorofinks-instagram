@@ -123,7 +123,7 @@ def flowers_svg(parts):
 def cover(c, n):
     fl = flowers_svg([spray(1105, 20, 140, 0.95, 11), spray(-40, 1165, -10, 0.38, 12)])
     return f'''<section class="slide cover">{GRAIN}{fl}
-      <div class="kicker">{esc(c["kicker"])}</div>
+      <div class="kicker">{esc(c["kicker"])}</div>{f'<div class="daybadge">{esc(c["badge"])}</div>' if c.get("badge") else ""}
       <h1>{esc(c["title"])}<span class="script">{esc(c["script"])}</span></h1>
       <p class="sub">{esc(c.get("sub",""))}</p>
       <div class="swipe">Swipe <span>&#8594;</span></div>{BRAND}</section>'''
@@ -173,6 +173,7 @@ body{{height:1350px;position:relative;background:{PAL["paper"]};overflow:hidden;
 h1{{position:relative;font-family:'Cormorant Garamond';font-weight:600;font-size:112px;line-height:1.02;margin-top:190px;max-width:880px}}
 .script{{display:block;font-family:'Parisienne';font-weight:400;color:{PAL["rose"]};line-height:1.05;letter-spacing:0}}
 h1 .script{{font-size:150px;margin-top:6px;margin-left:-6px}}
+.daybadge{{position:relative;display:inline-block;margin-top:36px;background:{PAL["rose"]};color:#fff;font-family:'Jost';font-weight:500;font-size:26px;letter-spacing:.24em;text-transform:uppercase;padding:14px 30px;border-radius:40px;box-shadow:0 6px 14px rgba(180,114,122,.25)}}
 .sub{{position:relative;font-family:'Jost';font-weight:300;font-size:36px;line-height:1.5;margin-top:46px;max-width:720px;color:{PAL["plum_soft"]}}}
 .swipe{{position:absolute;right:100px;bottom:250px;font-family:'Jost';font-weight:500;font-size:24px;letter-spacing:.3em;text-transform:uppercase;color:{PAL["rose"]}}}
 .swipe span{{letter-spacing:0;font-size:30px}}
@@ -207,7 +208,7 @@ DEFS = '''<svg width="0" height="0" style="position:absolute"><defs>
 <filter id="wc" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="3" result="t"/>
 <feDisplacementMap in="SourceGraphic" in2="t" scale="5"/><feGaussianBlur stdDeviation=".35"/></filter></defs></svg>'''
 
-LIMITS = {"cover.kicker": 40, "cover.title": 18, "cover.script": 15, "cover.sub": 80,
+LIMITS = {"cover.badge": 14, "cover.kicker": 40, "cover.title": 18, "cover.script": 15, "cover.sub": 80,
           "prompt.text": 110, "prompt.hint": 32, "tip.title": 48, "tip.text": 170, "tip.try": 70,
           "promo.title": 40, "promo.text": 150, "cta.title": 16, "cta.script": 12, "cta.bold": 28, "cta.rest": 48}
 
@@ -216,7 +217,7 @@ def validate(spec):
     def chk(key, val):
         if val and len(val) > LIMITS[key]:
             errs.append(f"{key} is {len(val)} chars (max {LIMITS[key]}): {val!r}")
-    for k in ("kicker", "title", "script", "sub"):
+    for k in ("badge", "kicker", "title", "script", "sub"):
         chk("cover." + k, spec["cover"].get(k, ""))
     if not 3 <= len(spec["slides"]) <= 8:
         errs.append("need 3-8 content slides")

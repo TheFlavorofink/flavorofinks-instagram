@@ -14,5 +14,12 @@
     "13:00": "story 2 (Instagram) + Threads text 2",
     "20:00": "story 3 (Instagram) + Threads text 3"
   },
-  "buffer_free_plan_limit": "Max 10 scheduled posts at once. A full day is 8, so never schedule more than one day ahead."
+  "buffer_free_plan_limit": "Max 10 scheduled posts at once. A full day is 8, so never schedule more than one day ahead.",
+  "reel_days": [
+    "Monday",
+    "Wednesday",
+    "Friday"
+  ],
+  "reel_slot_new_york": "11:00",
+  "cloudinary_reel_folder": "flavorofinks/reels"
 }

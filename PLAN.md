@@ -12,6 +12,15 @@ All times are New York time (America/New_York); the run converts them to Buffer'
 - Buffer's free plan holds at most 10 scheduled posts at once; one day is 8, so never schedule further ahead.
 - Light posts support the carousel: same pillar and mood, never a copy of the carousel's prompts.
 
+## Reels (Monday, Wednesday, Friday)
+- One Reel at **11:00 New York time** on Mondays, Wednesdays and Fridays (Instagram only), as well as the other 8 posts.
+- About 12 seconds: a hook scene, a prompt scene, and a "save this / follow" scene, with original soft music made by reel.py.
+- Reels are for reaching new people: the hook must work for someone who has never seen the page.
+
+## Monthly challenges (active challenge files in content/)
+- If content/challenge-<YYYY-MM>.json exists for the post's month, follow its day themes and rules. They override the topic choice,
+  never the weekly post type. December 2026: "31 Days of Gentle Journaling" (#31gentledays).
+
 ## Weekly rhythm (by the New York weekday of the post date)
 | Day | Post type | Pillar |
 |---|---|---|
