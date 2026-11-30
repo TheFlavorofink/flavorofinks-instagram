@@ -43,3 +43,8 @@ Signature elements on every post:
 - Content about self-harm, eating, weight loss, diets or body-checking.
 - Politics, religion debates, or other brands' characters, logos or trademarks.
 - Copying another creator's prompts or captions word for word.
+
+## Instagram profile (approved by the owner)
+- Profile picture: brand/profile/PROFILE_PICTURE_FINAL.png (option D: pink ink drop with a floral wreath on Plum Ink).
+- Name line: "Journal Prompts for Women". Bios rotate by season (gift-focused until Christmas, daily prompts from Dec 26).
+- Highlights, in order: Start here · Prompts · Tips · Journals · Gifts (covers in brand/profile/, stories in brand/stories/).
