@@ -1,6 +1,7 @@
 """The Flavor of Inks: Instagram story frames (1080x1920) in the brand style.
 
 Usage: python3 stories.py stories.json out_dir
+       python3 stories.py --light posts/<DATE>     (renders light.json "stories" into story_1.jpg … story_3.jpg)
 stories.json: {"<name>": [frame, frame, ...], ...}
 Frame kinds:
   {"kind": "title", "kicker": "...", "title": "...", "script": "...", "sub": "..."}
@@ -107,7 +108,17 @@ async def main(spec, out):
     print(json.dumps({"ok": not problems, "problems": problems}))
 
 if __name__ == "__main__":
-    spec = json.load(open(sys.argv[1])); errs = validate(spec)
+    if sys.argv[1] == "--light":
+        d = sys.argv[2]; light = json.load(open(f"{d}/light.json"))
+        spec, outdir = {"story": light["stories"]}, d
+        if len(light.get("story_alt", [])) != len(light["stories"]) or len(light.get("threads", [])) != len(light["stories"]):
+            print(json.dumps({"ok": False, "problems": ["light.json needs one story_alt and one threads text per story"]})); sys.exit(1)
+        bad = [i for i, t in enumerate(light["threads"], 1) if len(t) > 480]
+        if bad:
+            print(json.dumps({"ok": False, "problems": [f"threads text {i} is over 480 characters" for i in bad]})); sys.exit(1)
+    else:
+        spec, outdir = json.load(open(sys.argv[1])), sys.argv[2]
+    errs = validate(spec)
     if errs:
         print(json.dumps({"ok": False, "problems": errs}, indent=1)); sys.exit(1)
-    asyncio.run(main(spec, sys.argv[2]))
+    asyncio.run(main(spec, outdir))

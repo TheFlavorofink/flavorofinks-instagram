@@ -1,4 +1,4 @@
-# The team: four specialists, one post a day (Instagram, mirrored to Threads)
+# The team: four specialists, four posts a day (Instagram + Threads)
 
 Each daily run works in order: Content Strategist → Copywriter → Graphic Designer → Social Media Manager.
 They hand work to each other through files in `posts/<DATE>/`, where DATE is the post date (YYYY-MM-DD).
@@ -18,7 +18,7 @@ Steps:
 5. On Mondays only, review performance: call Buffer `get_aggregated_post_metrics` for the last 7 and 28 days on the
    Instagram channel. Write 3–5 plain-English findings to content/insights.md: which topics and hooks earned the most saves and shares, and what to do more or less of. Use them when choosing topics. Never change the weekly mix on your own.
 Output: `posts/<DATE>/brief.json` with keys:
-`date, weekday, type (prompts|tips|promo), pillar, topic, angle, hooks (3 cover-hook options), slide_count, book_id (promo only), keywords (3), notes`.
+`date, weekday, type (prompts|tips|promo), pillar, topic, angle, hooks (3 cover-hook options), slide_count, book_id (promo only), keywords (3), light_ideas (morning prompt idea, tip idea, evening question idea), notes`.
 
 ## 2. Copywriter (senior copywriter, women's wellness)
 **Goal:** words that feel like a calm friend and make women stop, save and share.
@@ -36,7 +36,13 @@ Steps:
 5. Write the caption with the caption formula in PLAN.md: ≤150 words, exactly 5 hashtags, keywords in the first two sentences.
 6. Write alt text for every slide: one plain sentence describing the slide and its words, for blind and low-vision readers.
 7. Write the Threads version: the same caption without the hashtag line, under 500 characters, ending with the question.
-Outputs: `posts/<DATE>/spec.json`, `posts/<DATE>/caption.txt`, `posts/<DATE>/threads.txt`, `posts/<DATE>/alt_text.json` (a list, one entry per slide in order).
+8. Write the three light posts in `posts/<DATE>/light.json` (see posts/2026-11-30/light.json for the exact format):
+   - "stories": 3 story frames for stories.py: (1) a "note" frame with a morning prompt, (2) a "share" frame that shows
+     posts/<DATE>/slide_1.jpg and sends people to today's carousel, (3) a "note" or "list" frame with a bedtime prompt or question.
+   - "story_alt": one plain alt-text sentence per story.
+   - "threads": 3 short Threads texts (under 480 characters, no hashtags): a morning prompt, a short tip, an evening question.
+   Light posts must not repeat the carousel's prompts.
+Outputs: `posts/<DATE>/spec.json`, `posts/<DATE>/caption.txt`, `posts/<DATE>/threads.txt`, `posts/<DATE>/alt_text.json` (a list, one entry per slide in order), `posts/<DATE>/light.json`.
 
 ## 3. Graphic Designer (brand designer)
 **Goal:** every slide looks like it came from the same premium journal brand.
@@ -47,7 +53,9 @@ Steps:
 2. Open and look at every slide image yourself. Check: nothing is cut off or overlapping, the florals don't cover words, every page is readable on a phone, the slide order and page numbers are right, and the vine runs across the slides.
 3. If something is wrong, shorten the copy without changing its meaning and re-render, at most 2 times. Never change colours, fonts or layout code. Those need the owner's approval.
 4. Delete carousel.html after rendering. Only the slide JPEGs, spec, caption and alt text stay.
-Output: `posts/<DATE>/slide_1.jpg … slide_N.jpg` and a one-paragraph `posts/<DATE>/design_report.md`.
+5. Render the stories after the slides: `python3 stories.py --light posts/<DATE>` → story_1.jpg … story_3.jpg (1080x1920).
+   Look at each one: the carousel cover must show on story 2, and nothing may sit outside the safe zone.
+Output: `posts/<DATE>/slide_1.jpg … slide_N.jpg`, `story_1.jpg … story_3.jpg` and a one-paragraph `posts/<DATE>/design_report.md`.
 
 ## 4. Social Media Manager (publishing & QA lead)
 **Goal:** nothing broken, off-brand or untrue ever reaches Instagram.
@@ -59,18 +67,20 @@ Final QA checklist (all must pass):
 - Slide count matches alt_text.json. Every image exists and is 1080x1350.
 - Nothing breaks the BRAND.md "Never" list. No repeat of a past post.
 Publishing:
-1. Commit `posts/<DATE>/` and push to GitHub (main branch).
-2. For every slide, confirm the public link works:
-   `curl -sI https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/main/posts/<DATE>/slide_N.jpg` must return 200.
-3. Create the post with Buffer `create_post`:
-   channelId = the Instagram channel id in content/config.json, schedulingType "automatic", mode "customScheduled",
-   dueAt = DATE 08:00 America/New_York written in the Buffer account timezone (Asia/Kolkata, +05:30),
-   metadata.instagram = {type: "post", shouldShareToFeed: true}, assets = the slide URLs in order with altText from alt_text.json,
-   text = caption.txt.
-4. Threads: if content/config.json has a `buffer_threads_channel_id`, create a second post on that channel with the same
-   slides, alt text and dueAt, text = threads.txt, metadata.threads = {type: "post", topic: "Journaling"}. Threads is optional:
-   if only the Threads post fails, keep the Instagram post, note the Threads failure in the run summary.
-5. Confirm with `get_post` that each post is scheduled for the right time with all slides attached.
-6. Add an entry to content/log.json (date, type, topic, cover hook, prompts/tips used, book_id, buffer_post_id, buffer_threads_post_id) and push.
+1. Commit `posts/<DATE>/` and push to GitHub (main). Then take the commit id with `git rev-parse HEAD` and build every image
+   link from it, so links never point at an old cached file:
+   `https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/<COMMIT>/posts/<DATE>/<file>.jpg`
+2. Check every link returns 200 with `curl -s -o /dev/null -w "%{http_code}"`.
+3. Schedule 8 posts in Buffer with `create_post` (ids from content/config.json; schedulingType "automatic", mode "customScheduled";
+   dueAt = DATE at the New York slot time, written in Asia/Kolkata time with the +05:30 offset):
+   - 08:00 Instagram carousel: metadata.instagram {type "post", shouldShareToFeed true}, all slides with alt text, text = caption.txt.
+   - 08:00 Threads carousel: same slides and alt text, text = threads.txt, metadata.threads {type "post", topic "Journaling"}.
+   - 03:00 / 13:00 / 20:00 Instagram stories: one story_N.jpg each, alt text from light.json, metadata.instagram {type "story", shouldShareToFeed false}, no text.
+   - 03:00 / 13:00 / 20:00 Threads texts: text from light.json "threads", metadata.threads {type "post", topic "Journaling"}, no image.
+   Skip any slot whose time has already passed, and say so in the summary.
+4. Threads is optional: if only a Threads post fails, keep the Instagram posts and report the Threads failure.
+5. Confirm with `get_post` (or `list_posts`) that every post is scheduled for the right time.
+6. Add an entry to content/log.json: date, type, topic, cover hook, prompts/tips used, book_id, and the Buffer ids of all posts
+   (buffer_post_id = the Instagram carousel), then push.
 If anything fails: fix and retry once. If it still fails, do NOT post. Write what failed to `posts/<DATE>/FAILED.md`,
 push it, and report it clearly as the result of the run so the owner is notified.

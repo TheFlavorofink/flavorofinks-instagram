@@ -1,10 +1,16 @@
 # Content plan
 
-## Daily schedule
-- One carousel a day, published at **8:00am New York time** (America/New_York).
-  That is 6:30pm India time in winter and 5:30pm India time from March to early November.
-  It catches US mornings and UK late afternoon.
-- The daily run starts in the afternoon India time and schedules the post in Buffer for that same date's 8:00am New York slot.
+## Daily schedule (4 posts a day on Instagram and on Threads)
+All times are New York time (America/New_York); the run converts them to Buffer's +05:30 (India) time.
+| Slot (NY) | Instagram | Threads | Who it reaches |
+|---|---|---|---|
+| 03:00 | Story 1: morning prompt | Text 1: morning prompt | UK morning, Australia evening |
+| 08:00 | The daily carousel (feed) | Same carousel | US morning, UK lunchtime |
+| 13:00 | Story 2: points people to today's carousel | Text 2: a short tip | US lunchtime, UK evening |
+| 20:00 | Story 3: bedtime prompt or gentle question | Text 3: a question to start a conversation | US evening, Australia midday |
+- The daily run starts mid-morning India time and schedules all 8 posts for that New York date.
+- Buffer's free plan holds at most 10 scheduled posts at once; one day is 8, so never schedule further ahead.
+- Light posts support the carousel: same pillar and mood, never a copy of the carousel's prompts.
 
 ## Weekly rhythm (by the New York weekday of the post date)
 | Day | Post type | Pillar |
