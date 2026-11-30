@@ -1,4 +1,4 @@
-# The team: four specialists, one post a day
+# The team: four specialists, one post a day (Instagram, mirrored to Threads)
 
 Each daily run works in order: Content Strategist → Copywriter → Graphic Designer → Social Media Manager.
 They hand work to each other through files in `posts/<DATE>/`, where DATE is the post date (YYYY-MM-DD).
@@ -35,7 +35,8 @@ Steps:
 4. Run `python3 designer.py --check posts/<DATE>/spec.json` and fix every error it reports.
 5. Write the caption with the caption formula in PLAN.md: ≤150 words, exactly 5 hashtags, keywords in the first two sentences.
 6. Write alt text for every slide: one plain sentence describing the slide and its words, for blind and low-vision readers.
-Outputs: `posts/<DATE>/spec.json`, `posts/<DATE>/caption.txt`, `posts/<DATE>/alt_text.json` (a list, one entry per slide in order).
+7. Write the Threads version: the same caption without the hashtag line, under 500 characters, ending with the question.
+Outputs: `posts/<DATE>/spec.json`, `posts/<DATE>/caption.txt`, `posts/<DATE>/threads.txt`, `posts/<DATE>/alt_text.json` (a list, one entry per slide in order).
 
 ## 3. Graphic Designer (brand designer)
 **Goal:** every slide looks like it came from the same premium journal brand.
@@ -66,7 +67,10 @@ Publishing:
    dueAt = DATE 08:00 America/New_York written in the Buffer account timezone (Asia/Kolkata, +05:30),
    metadata.instagram = {type: "post", shouldShareToFeed: true}, assets = the slide URLs in order with altText from alt_text.json,
    text = caption.txt.
-4. Confirm with `get_post` that the post is scheduled for the right time with all slides attached.
-5. Add an entry to content/log.json (date, type, topic, cover hook, prompts/tips used, book_id, buffer_post_id) and push.
+4. Threads: if content/config.json has a `buffer_threads_channel_id`, create a second post on that channel with the same
+   slides, alt text and dueAt, text = threads.txt, metadata.threads = {type: "post", topic: "Journaling"}. Threads is optional:
+   if only the Threads post fails, keep the Instagram post, note the Threads failure in the run summary.
+5. Confirm with `get_post` that each post is scheduled for the right time with all slides attached.
+6. Add an entry to content/log.json (date, type, topic, cover hook, prompts/tips used, book_id, buffer_post_id, buffer_threads_post_id) and push.
 If anything fails: fix and retry once. If it still fails, do NOT post. Write what failed to `posts/<DATE>/FAILED.md`,
 push it, and report it clearly as the result of the run so the owner is notified.

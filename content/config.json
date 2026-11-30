@@ -5,5 +5,7 @@
   "post_time": "08:00",
   "post_timezone": "America/New_York",
   "buffer_account_timezone": "Asia/Kolkata",
-  "github_repo": "TheFlavorofink/flavorofinks-instagram"
+  "github_repo": "TheFlavorofink/flavorofinks-instagram",
+  "buffer_threads_channel_id": "",
+  "_threads_note": "Fill in the id of the @theflavorofinks Threads channel from Buffer list_channels. Leave empty to skip Threads. Do NOT use the old @thelittlethinkersclub channel."
 }
