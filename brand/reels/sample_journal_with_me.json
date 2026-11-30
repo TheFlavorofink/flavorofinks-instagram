@@ -1,0 +1,6 @@
+{"style": "journal_with_me",
+ "scenes": [
+  {"kind": "title", "kicker": "Journal with me", "title": "One question", "script": "for a hard day", "sub": "Grab a pen. This takes two minutes."},
+  {"kind": "write", "kicker": "Tonight's prompt", "prompt": "What did I handle today that I'm not giving myself credit for?", "lines": ["I answered every email calmly,", "I made dinner when I was tired,", "and I still called Mum back.", "That counts. I count."]},
+  {"kind": "title", "kicker": "Your turn", "title": "Save this for", "script": "tonight", "sub": "Follow for a gentle journal prompt every day."}
+ ], "caption": "test", "alt": "test"}

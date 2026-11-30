@@ -9,7 +9,7 @@ Spec format (JSON):
 {
   "cover":  {"kicker": "...", "title": "3 prompts for a", "script": "slower December", "sub": "..."},
   "slides": [
-     {"kind": "prompt", "text": "...", "hint": "write it here..."},
+     {"kind": "prompt", "text": "...", "hint": "write it here...", "label": "This week's deep question" (optional)},
      {"kind": "tip", "title": "...", "text": "..."},
      {"kind": "promo", "title": "...", "text": "...", "cover_img": "path/to/cover.png", "badge": "New"}
   ],
@@ -136,7 +136,7 @@ def inner(s, i, n, idx):
     if s["kind"] == "prompt":
         nl = s.get("lines") or (6 if len(s["text"]) < 60 else 5 if len(s["text"]) < 95 else 4)
         lines = "".join("<div></div>" for _ in range(nl))
-        return f'''<section class="slide page">{GRAIN}{fl}<div class="kicker">Prompt</div>{count}
+        return f'''<section class="slide page">{GRAIN}{fl}<div class="kicker">{esc(s.get("label", "Prompt"))}</div>{count}
           <div class="num">no. {NUM_WORDS[idx]}</div>
           <p class="prompt">{esc(s["text"])}</p>
           <div class="lines"><span class="hand">{esc(s.get("hint","write it here..."))}</span>{lines}</div>{BRAND}</section>'''

@@ -16,6 +16,8 @@ Steps:
 3. Pick a topic that has not been used in the last 60 days (check content/log.json).
 4. For a promo slot, pick a book from books.json with status "live", rotating so the same book isn't featured two weeks running. If none is live, switch to a tips post.
 5. If a challenge file exists for this month (content/challenge-<YYYY-MM>.json), use that day's theme and follow its rules.
+   Check content/calendar-2027.json: inside a gift season's ramp window, give the Saturday promo and one light post the gift angle.
+   On Sundays, choose the week's deep question (PLAN.md "Deep question Sunday").
 6. On Mondays, Wednesdays and Fridays, also plan a Reel: one scroll-stopping hook for someone who has never seen the page.
 7. On Mondays only, review performance: call Buffer `get_aggregated_post_metrics` for the last 7 and 28 days on the
    Instagram channel. Write 3–5 plain-English findings to content/insights.md: which topics and hooks earned the most saves and shares, and what to do more or less of. Use them when choosing topics. Never change the weekly mix on your own.
@@ -50,7 +52,11 @@ Steps:
 9. On Reel days, write `posts/<DATE>/reel.json` (format in the docstring of reel.py and brand/reels/sample_reel.json):
    3 scenes (hook → one prompt on a taped note → "Save this for tonight" + follow line), a caption (under 120 words,
    hook first, 3–5 hashtags including #theflavorofinks) and one alt-text sentence. The hook must make sense to a stranger in 2 seconds.
-10. Self-check before handing over: score your own work using the quality rubric (see Social Media Manager) and rewrite anything under 8.
+    On Wednesdays and Fridays, use `"style": "journal_with_me"` (brand/reels/sample_journal_with_me.json): 1–4 handwritten
+    lines of at most 34 characters each, written as a warm, believable sample answer.
+10. Captions must be story-first and tip-day covers must use curiosity hooks (see PLAN.md). On Sundays, add the deep question
+    exactly as PLAN.md describes.
+11. Self-check before handing over: score your own work using the quality rubric (see Social Media Manager) and rewrite anything under 8.
 Outputs: `posts/<DATE>/spec.json`, `posts/<DATE>/caption.txt`, `posts/<DATE>/threads.txt`, `posts/<DATE>/alt_text.json` (a list, one entry per slide in order), `posts/<DATE>/light.json`, and on Reel days `posts/<DATE>/reel.json`.
 
 ## 3. Graphic Designer (brand designer)

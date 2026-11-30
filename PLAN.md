@@ -14,8 +14,22 @@ All times are New York time (America/New_York); the run converts them to Buffer'
 
 ## Reels (Monday, Wednesday, Friday)
 - One Reel at **11:00 New York time** on Mondays, Wednesdays and Fridays (Instagram only), as well as the other 8 posts.
-- About 12 seconds: a hook scene, a prompt scene, and a "save this / follow" scene, with original soft music made by reel.py.
+- About 12 seconds, with original soft music made by reel.py. Two styles:
+  - **Monday: classic** (hook scene, then a prompt on a taped note, then "save this / follow").
+  - **Wednesday and Friday: "Journal with me"** (`"style": "journal_with_me"`): a hook, then a handwritten sample answer
+    appearing line by line under the prompt, then "your turn". See brand/reels/sample_journal_with_me.json.
 - Reels are for reaching new people: the hook must work for someone who has never seen the page.
+
+## Deep question Sunday
+- Every Sunday, one prompt is posed as **the deep question of the week** for answers in the comments.
+- It is the carousel's last prompt slide (labelled "This week's deep question"), the caption's closing question,
+  the Sunday 20:00 story and the Sunday 20:00 Threads text.
+- Deep means personal and meaningful but safe to answer in public, for example
+  "If you could keep one ordinary day from this year forever, which would it be?" Never about trauma, health or loss.
+
+## Gift seasons (content/calendar-2027.json)
+- From each season's ramp_start to its date, the Saturday promo features the matching books, and one light post
+  a week uses the gift angle. Never more than 1 in 4 posts may sell. In December 2026, the challenge file already covers this.
 
 ## Monthly challenges (active challenge files in content/)
 - If content/challenge-<YYYY-MM>.json exists for the post's month, follow its day themes and rules. They override the topic choice,
@@ -34,6 +48,11 @@ All times are New York time (America/New_York); the run converts them to Buffer'
 
 Mix: 4 prompt posts, 2 tip posts, 1 promo a week. Change the mix only with the owner's OK.
 If no book in content/books.json is ready (status "live" with an Amazon link and a cover image), Saturday becomes a tips post.
+
+## Hooks on tip days
+- Tip-day covers use curiosity hooks that promise an answer, e.g. "Why most people quit journaling by week two",
+  "The 2-minute journal habit that actually sticks", "Stop writing 'dear diary'. Try this instead". Always deliver
+  the answer inside the carousel, with no clickbait and no fear or shame.
 
 ## Slide recipes
 - **Prompts:** cover + 5 prompts + closing CTA slide = 7 slides.
@@ -65,10 +84,12 @@ mood tracking with colours · memory keeping · prompts for when you feel stuck 
 journaling with a cup of tea ritual · how to use a guided journal · reading journal ideas · travel journal ideas · recipe memory journal ideas.
 
 ## Caption formula (written by the Copywriter)
-1. Line 1: the hook plus the main search keyword, e.g. "5 journal prompts to end the year softly 🌸".
-2. Line 2: one keyword-rich sentence (journal prompts / journaling for women / self-care journaling / guided journal).
-   Instagram search reads captions, so core keywords go in the first two sentences.
-3. 2–4 short warm lines about why this matters.
+1. **Story first.** Open with a 2–3 line moment she recognises, written in the second person ("You finally sit down
+   at 10pm. The house is quiet. Your mind isn't."). Specific, sensory and ordinary; never dramatic or sad.
+2. Then the hook plus the main search keyword, e.g. "Here are 5 journal prompts to end the year softly 🌸", and one
+   keyword-rich sentence (journal prompts / journaling for women / self-care journaling / guided journal).
+   Instagram search reads captions, so keep the keywords within the first four lines.
+3. 1–3 short warm lines about why this matters.
 4. Call to action: "Save this for tonight and send it to a friend who journals." Promo posts add "Find it on Amazon, link in bio."
 5. A question to invite comments, e.g. "Which prompt are you starting with? 1–5 👇"
 6. Exactly 5 hashtags: #theflavorofinks + 2 niche + 2 topic tags.

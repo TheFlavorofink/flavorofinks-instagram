@@ -1,0 +1,16 @@
+{
+  "_how_to_use": "Gift seasons for 2027. From ramp_start to the date, Saturday promos feature the matching books, and one light post a week (a story or Threads text) uses the gift angle. Value-first posts still come first: never more than 1 in 4 posts may sell.",
+  "seasons": [
+    {"name": "New Year, new journal", "date": "2027-01-01", "ramp_start": "2026-12-26", "books": "New Year / women's journals", "angle": "a gentle fresh start, a gift to yourself"},
+    {"name": "Galentine's & Valentine's Day", "date": "2027-02-14", "ramp_start": "2027-01-24", "books": "women's journals, couples journal", "angle": "a gift for your best friend, your partner, or yourself"},
+    {"name": "International Women's Day", "date": "2027-03-08", "ramp_start": "2027-03-01", "books": "women's journals", "angle": "celebrate the women who shaped you (no hard sell)"},
+    {"name": "Mothering Sunday (UK)", "date": "2027-03-07", "ramp_start": "2027-02-14", "books": "The Family Story, women's journals", "angle": "the stories only Mum knows"},
+    {"name": "Mother's Day (US, Canada, Australia)", "date": "2027-05-09", "ramp_start": "2027-04-11", "books": "The Family Story, women's journals", "angle": "a keepsake she'll fill with the stories only she knows"},
+    {"name": "Father's Day (US, UK, Canada)", "date": "2027-06-20", "ramp_start": "2027-05-23", "books": "The Family Story", "angle": "Dad's stories, written down before they're forgotten"},
+    {"name": "Father's Day (Australia)", "date": "2027-09-05", "ramp_start": "2027-08-15", "books": "The Family Story", "angle": "Dad's stories, written down"},
+    {"name": "Grandparents Day (US)", "date": "2027-09-12", "ramp_start": "2027-08-22", "books": "The Family Story", "angle": "ask Grandma the questions now"},
+    {"name": "Thanksgiving (Canada)", "date": "2027-10-11", "ramp_start": "2027-09-20", "books": "The Family Story, gratitude prompts", "angle": "family around the table, stories worth keeping"},
+    {"name": "Thanksgiving (US) & Black Friday", "date": "2027-11-25", "ramp_start": "2027-10-28", "books": "The Family Story, all journals", "angle": "gratitude, and early holiday gifting"},
+    {"name": "Christmas", "date": "2027-12-25", "ramp_start": "2027-11-01", "books": "all journals, Family Story editions", "angle": "meaningful gifts for the women and families you love; Amazon delivery cut-off reminders in mid-December"}
+  ]
+}
