@@ -6,6 +6,8 @@ Frame kinds:
   {"kind": "title", "kicker": "...", "title": "...", "script": "...", "sub": "..."}
   {"kind": "list",  "kicker": "...", "title": "...", "script": "...", "items": [["Bold", " rest"], ...] or ["plain", ...], "footer": "..."}
   {"kind": "note",  "kicker": "...", "title": "...", "script": "...", "note": "...", "lines": 3, "hint": "..."}
+  {"kind": "share", "kicker": "...", "title": "...", "script": "...", "img": "posts/<DATE>/slide_1.jpg", "footer": "..."}
+Text limits (checked): title 18, script 18, sub 120, note 110, hint 30, footer 50, each list item 80 characters.
 Safe zone: nothing important above y=250 or below y=1580 (Instagram's own buttons sit there).
 """
 import json, os, sys, asyncio
@@ -39,6 +41,7 @@ li:last-child{{border-bottom:0}} li b{{font-weight:500}}
   background:repeating-linear-gradient(90deg,rgba(151,168,143,.45) 0 10px,rgba(151,168,143,.30) 10px 20px)}}
 .lines{{margin-top:40px;position:relative}} .lines div{{height:72px;border-bottom:2px solid {PAL["line"]}}}
 .hand{{position:absolute;top:8px;left:2px;font-family:'Caveat';font-size:50px;color:{PAL["rose"]};font-weight:400}}
+.shot{{margin:56px auto 0;width:560px;transform:rotate(-2deg)}} .shot img{{width:560px;display:block;box-shadow:0 26px 50px rgba(62,42,53,.22),0 4px 12px rgba(62,42,53,.14)}}
 .brand{{position:absolute;left:0;right:0;top:1500px;display:flex;justify-content:center;align-items:center;gap:14px;
   font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:40px}}
 '''
@@ -53,6 +56,9 @@ def frame(f, i):
         lis = "".join(f'<li><span class="dot"></span><span><b>{esc(it[0])}</b>{esc(it[1])}</span></li>' if isinstance(it, list)
                       else f'<li><span class="dot"></span><span>{esc(it)}</span></li>' for it in f["items"])
         body = f'<ul>{lis}</ul>' + (f'<div class="footer">{esc(f["footer"])}</div>' if f.get("footer") else "")
+    elif f["kind"] == "share":
+        body = (f'<div class="shot"><img src="file://{os.path.abspath(f["img"])}"></div>'
+                + (f'<div class="footer">{esc(f["footer"])}</div>' if f.get("footer") else ""))
     else:
         lines = "".join("<div></div>" for _ in range(f.get("lines", 3)))
         body = (f'<div class="note"><span class="tape"></span>{esc(f["note"])}</div>'
@@ -60,6 +66,22 @@ def frame(f, i):
     return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{DEFS}'
             f'<div class="bg {paper}"></div>{GRAIN}{flora}<div class="wrap">{head}{body}</div>'
             f'<div class="brand">{DROP}<span>The Flavor of Inks</span></div></body></html>')
+
+LIM = {"title": 18, "script": 18, "sub": 120, "note": 110, "hint": 30, "footer": 50}
+
+def validate(spec):
+    errs = []
+    for name, frames in spec.items():
+        for i, f in enumerate(frames, 1):
+            for k, mx in LIM.items():
+                if len(f.get(k, "")) > mx:
+                    errs.append(f"{name} {i}: {k} is {len(f[k])} chars (max {mx})")
+            for it in f.get("items", []):
+                t = "".join(it) if isinstance(it, list) else it
+                if len(t) > 80: errs.append(f"{name} {i}: list item over 80 chars")
+            if f["kind"] == "share" and not os.path.exists(f.get("img", "")):
+                errs.append(f"{name} {i}: image not found {f.get('img')}")
+    return errs
 
 async def main(spec, out):
     from playwright.async_api import async_playwright
@@ -79,4 +101,7 @@ async def main(spec, out):
     print(json.dumps({"ok": not problems, "problems": problems}))
 
 if __name__ == "__main__":
-    asyncio.run(main(json.load(open(sys.argv[1])), sys.argv[2]))
+    spec = json.load(open(sys.argv[1])); errs = validate(spec)
+    if errs:
+        print(json.dumps({"ok": False, "problems": errs}, indent=1)); sys.exit(1)
+    asyncio.run(main(spec, sys.argv[2]))

@@ -1,0 +1,18 @@
+{
+ "slots": ["03:00", "13:00", "20:00"],
+ "stories": [
+  {"kind": "note", "kicker": "Morning prompt", "title": "Before the day", "script": "begins", "note": "What would make today feel gentle, even if it's busy?", "hint": "today I'll...", "lines": 3},
+  {"kind": "share", "kicker": "New on our page", "title": "Today's post:", "script": "end 2026 softly", "img": "posts/2026-11-30/slide_1.jpg", "footer": "Tap our profile to save it"},
+  {"kind": "note", "kicker": "Before bed", "title": "One small", "script": "good thing", "note": "One good thing about today was...", "hint": "it was...", "lines": 3}
+ ],
+ "story_alt": [
+  "Morning journal prompt on a taped note: What would make today feel gentle, even if it's busy?",
+  "Story sharing today's post, 5 prompts to end the year softly, with a reminder to tap the profile to save it.",
+  "Bedtime journal prompt on a taped note: One good thing about today was..."
+ ],
+ "threads": [
+  "Morning journal prompt 🌸\nWhat would make today feel gentle, even if it's busy?\n\nWrite one line before you open your messages.",
+  "A small journaling tip for December: you don't need a new notebook or a perfect quiet evening. Five honest minutes with whatever paper you have still counts.\n\nWhen do you like to write: morning or night?",
+  "Before you sleep tonight: what's one thing you're ready to leave behind in 2026? 🤍\n\nNo need to explain. One word is enough."
+ ]
+}
