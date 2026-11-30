@@ -1,0 +1,7 @@
+{
+  "_how_to_use": "One entry per book. Only books with status 'live', an amazon_url and a cover image file in content/covers/ are used in promo posts. Copy uses ONLY the facts written here.",
+  "books": [
+    {"id": "smith-family-story", "title": "The Smith Family Story", "series": "The Family Story", "audience": "families; gift for parents, grandparents, newlyweds", "formats": "Paperback 8.5x11in and hardcover 8.25x11in, 150 pages", "facts": "Guided family memory and heritage journal with a surname-history section. Part of a 20-edition surname series.", "amazon_url": "", "cover_img": "content/covers/smith-family-story.jpg", "status": "needs_link"},
+    {"id": "johnson-family-story", "title": "The Johnson Family Story", "series": "The Family Story", "audience": "families; gift", "formats": "Paperback 8.5x11in and hardcover 8.25x11in, 150 pages", "facts": "Guided family memory and heritage journal.", "amazon_url": "", "cover_img": "content/covers/johnson-family-story.jpg", "status": "needs_link"}
+  ]
+}

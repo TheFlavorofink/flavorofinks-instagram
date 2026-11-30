@@ -1,0 +1,11 @@
+{
+  "cover": {"kicker": "Journal prompts · save for tonight", "title": "5 prompts to end", "script": "the year softly", "sub": "Five gentle questions to close out 2026, one page at a time."},
+  "slides": [
+    {"kind": "prompt", "text": "What did this year teach me about what I truly need?", "hint": "this year I learned..."},
+    {"kind": "prompt", "text": "Which version of me showed up this year that I'm quietly proud of?", "hint": "I'm proud that..."},
+    {"kind": "prompt", "text": "What am I ready to forgive, in myself or in someone else?", "hint": "I'm ready to let go of..."},
+    {"kind": "prompt", "text": "What small, ordinary joy surprised me most this year?", "hint": "it was the moment..."},
+    {"kind": "prompt", "text": "If next year had just one word, what would I want it to be, and why?", "hint": "my word is..."}
+  ],
+  "cta": {"title": "Save this for", "script": "tonight", "items": [["Save it", " for your next quiet evening."], ["Send it", " to a friend who loves to journal."], ["Journals made for women,", " printed and ready. Link in bio."]]}
+}

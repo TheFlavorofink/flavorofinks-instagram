@@ -1,0 +1,46 @@
+{
+ "cover": {
+  "kicker": "Journaling tips \u00b7 for beginners",
+  "title": "When the page",
+  "script": "stays blank",
+  "sub": "Five tiny ways to start, even on the blankest night."
+ },
+ "slides": [
+  {
+   "kind": "tip",
+   "title": "Start with one honest sentence.",
+   "text": "Write how you feel right now in a single line. Most nights, one sentence quietly turns into a page.",
+   "try": "Try: \"Right now, I feel\u2026\""
+  },
+  {
+   "kind": "tip",
+   "title": "Set a five-minute timer.",
+   "text": "Give yourself permission to stop when it rings. A small, kind limit makes it far easier to begin.",
+   "try": "Five minutes. That's all."
+  },
+  {
+   "kind": "tip",
+   "title": "Write a list instead.",
+   "text": "Three things you noticed today. Lists feel lighter than paragraphs, and they still count.",
+   "try": "Today I noticed\u2026"
+  }
+ ],
+ "cta": {
+  "title": "Save this for",
+  "script": "later",
+  "items": [
+   [
+    "Save it",
+    " for your next blank page."
+   ],
+   [
+    "Send it",
+    " to a friend who wants to start."
+   ],
+   [
+    "Our journals,",
+    " made for women. Link in bio."
+   ]
+  ]
+ }
+}
