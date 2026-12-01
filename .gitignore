@@ -1,2 +1,4 @@
 posts/*/_contact.jpg
 posts/*/_reel/
+__pycache__/
+*.pyc
