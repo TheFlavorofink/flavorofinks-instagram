@@ -1,4 +1,4 @@
-# The team: four specialists, four posts a day (Instagram + Threads), plus Reels 3 times a week
+# The team: four specialists, two carousels, a Reel and a story a day (Instagram + Threads)
 
 Each daily run works in order: Content Strategist → Copywriter → Graphic Designer → Social Media Manager.
 One agent plays all four roles in turn, in a single session (no subagents), to save the owner's Claude allowance.
@@ -19,14 +19,15 @@ Steps:
 5. If a challenge file exists for this month (content/challenge-<YYYY-MM>.json), use that day's theme and follow its rules.
    Check content/calendar-2027.json: inside a gift season's ramp window, give the Saturday promo and one light post the gift angle.
    On Sundays, choose the week's deep question (PLAN.md "Deep question Sunday").
-6. On Mondays, Wednesdays and Fridays, also plan a Reel: one scroll-stopping hook for someone who has never seen the page.
+6. Plan the evening carousel from the rotation in PLAN.md (a different topic and pillar from the morning one), and the
+   daily Reel: one scroll-stopping hook for someone who has never seen the page (style by weekday, PLAN.md).
 7. On Mondays only, review performance: call Buffer `get_aggregated_post_metrics` for the last 7 and 28 days on the
    Instagram channel. Write 3–5 plain-English findings to content/insights.md: which topics and hooks earned the most saves and shares, and what to do more or less of. Use them when choosing topics. Never change the weekly mix on your own.
    Also write the owner's **weekly growth report** to content/reports/<DATE>.md, in plain, friendly English, under 120 words:
    posts published last week, total reach/impressions, likes, comments, saves and shares (whatever Buffer returns; say clearly
    if a number isn't available, and never guess follower counts), the 3 best posts and why, and the 2 changes for this week.
 Output: `posts/<DATE>/brief.json` with keys:
-`date, weekday, type (prompts|tips|promo), pillar, topic, angle, hooks (3 cover-hook options), slide_count, book_id (promo only), keywords (3), light_ideas (morning prompt idea, tip idea, evening question idea), challenge_day (or null), reel (true/false) and reel_hook ideas, notes`.
+`date, weekday, type (prompts|tips|promo), pillar, topic, angle, hooks (3 cover-hook options), slide_count, book_id (promo only), keywords (3), evening (type, topic, 3 hook options), story_idea, threads_text_idea, challenge_day (or null), reel_style and reel_hook ideas, notes`.
 
 ## 2. Copywriter (senior copywriter, women's wellness)
 **Goal:** words that feel like a calm friend and make women stop, save and share.
@@ -44,21 +45,22 @@ Steps:
 5. Write the caption with the caption formula in PLAN.md: ≤150 words, exactly 5 hashtags, keywords in the first two sentences.
 6. Write alt text for every slide: one plain sentence describing the slide and its words, for blind and low-vision readers.
 7. Write the Threads version: the same caption without the hashtag line, under 500 characters, ending with the question.
-8. Write the three light posts in `posts/<DATE>/light.json` (see posts/2026-11-30/light.json for the exact format):
-   - "stories": 3 story frames for stories.py: (1) a "note" frame with a morning prompt, (2) a "share" frame that shows
-     posts/<DATE>/slide_1.jpg and sends people to today's carousel, (3) a "note" or "list" frame with a bedtime prompt or question.
-   - "story_alt": one plain alt-text sentence per story.
-   - "threads": 3 short Threads texts (under 480 characters, no hashtags): a morning prompt, a short tip, an evening question.
-   Light posts must not repeat the carousel's prompts.
-9. On Reel days, write `posts/<DATE>/reel.json` (format in the docstring of reel.py and brand/reels/sample_reel.json):
+8. Write the evening carousel the same way (steps 1–7) in `posts/<DATE>/evening/`: spec.json (5–6 slides, no challenge
+   badge), caption.txt, threads.txt and alt_text.json. It must not repeat the morning carousel or any past prompt.
+   Run `python3 designer.py --check posts/<DATE>/evening/spec.json`.
+9. Write `posts/<DATE>/light.json` with exactly ONE story and ONE Threads text (same format as posts/2026-11-30/light.json,
+   with one item in each list): "stories" = [one frame] (Mon/Wed/Fri/Sun a "share" frame showing posts/<DATE>/slide_1.jpg;
+   Tue/Thu/Sat a "note" frame with a fresh prompt), "story_alt" = [one sentence], "threads" = [one short text under 480
+   characters, no hashtags: a prompt or a question]. Neither may repeat the carousels' prompts.
+10. Every day, write `posts/<DATE>/reel.json` (format in the docstring of reel.py and brand/reels/sample_reel.json):
    3 scenes (hook → one prompt on a taped note → "Save this for tonight" + follow line), a caption (under 120 words,
    hook first, 3–5 hashtags including #theflavorofinks) and one alt-text sentence. The hook must make sense to a stranger in 2 seconds.
-    On Wednesdays and Fridays, use `"style": "journal_with_me"` (brand/reels/sample_journal_with_me.json): 1–4 handwritten
+    On Mondays, Wednesdays, Fridays and Sundays, use `"style": "journal_with_me"` (brand/reels/sample_journal_with_me.json): 1–4 handwritten
     lines of at most 34 characters each, written as a warm, believable sample answer.
-10. Captions must be story-first and tip-day covers must use curiosity hooks (see PLAN.md). On Sundays, add the deep question
+11. Captions must be story-first and tip-day covers must use curiosity hooks (see PLAN.md). On Sundays, add the deep question
     exactly as PLAN.md describes.
-11. Self-check before handing over: score your own work using the quality rubric (see Social Media Manager) and rewrite anything under 8.
-Outputs: `posts/<DATE>/spec.json`, `posts/<DATE>/caption.txt`, `posts/<DATE>/threads.txt`, `posts/<DATE>/alt_text.json` (a list, one entry per slide in order), `posts/<DATE>/light.json`, and on Reel days `posts/<DATE>/reel.json`.
+12. Self-check before handing over: score your own work using the quality rubric (see Social Media Manager) and rewrite anything under 8.
+Outputs: `posts/<DATE>/spec.json`, `caption.txt`, `threads.txt`, `alt_text.json` (a list, one entry per slide in order), the same four files in `posts/<DATE>/evening/`, `light.json` and `reel.json`.
 
 ## 3. Graphic Designer (brand designer)
 **Goal:** every slide looks like it came from the same premium journal brand.
@@ -68,17 +70,18 @@ Steps:
 1. Render. designer.py checks copy limits and overflow and prints `"ok": true/false`.
 2. Run `python3 contact.py posts/<DATE>` and look at _contact.jpg (all slides and stories in one image); open a full-size image only if something looks off. Check: nothing is cut off or overlapping, the florals don't cover words, every page is readable on a phone, the slide order and page numbers are right, and the vine runs across the slides.
 3. If something is wrong, shorten the copy without changing its meaning and re-render, at most 2 times. Never change colours, fonts or layout code. Those need the owner's approval.
-4. Delete carousel.html after rendering. Only the slide JPEGs, spec, caption and alt text stay.
-5. Render the stories after the slides: `python3 stories.py --light posts/<DATE>` → story_1.jpg … story_3.jpg (1080x1920).
-   Look at each one: the carousel cover must show on story 2, and nothing may sit outside the safe zone.
-6. On Reel days: `python3 reel.py posts/<DATE>` → reel.mp4 (+ reel_cover.jpg). Check it with ffprobe (about 11–12 s, 1080x1920,
-   h264 + aac) and look at 3 frames (take them with `ffmpeg -ss <t> -i reel.mp4 -frames:v 1 out.png`).
-Output: `posts/<DATE>/slide_1.jpg … slide_N.jpg`, `story_1.jpg … story_3.jpg`, reel.mp4 on Reel days, and a one-paragraph `posts/<DATE>/design_report.md`.
+4. Render the evening carousel: `python3 designer.py posts/<DATE>/evening/spec.json posts/<DATE>/evening`.
+5. Delete every carousel.html after rendering. Only the slide JPEGs, spec, caption and alt text stay.
+6. Render the story after the slides: `python3 stories.py --light posts/<DATE>` → story_1.jpg (1080x1920).
+7. Every day: `python3 reel.py posts/<DATE>` → reel.mp4 (+ reel_cover.jpg). Check it with ffprobe (about 11–12 s, 1080x1920,
+   h264 + aac) and look at 2 frames (take them with `ffmpeg -ss <t> -i reel.mp4 -frames:v 1 out.png`).
+8. Run `python3 contact.py posts/<DATE>` last: one look covers both carousels, the story and the Reel cover.
+Output: morning slides in `posts/<DATE>/`, evening slides in `posts/<DATE>/evening/`, story_1.jpg, reel.mp4, and a one-paragraph `posts/<DATE>/design_report.md`.
 
 ## 4. Social Media Manager (publishing & QA lead)
 **Goal:** nothing broken, off-brand or untrue ever reaches Instagram.
 
-Quality gate (do this first). Score the carousel, the light posts and the Reel from 1 to 10 on each of:
+Quality gate (do this first). Score each carousel, the story, the Threads text and the Reel from 1 to 10 on each of:
 - **Hook**: would the cover / first line stop a woman scrolling fast?
 - **Saveability**: would she want to come back to this later?
 - **Originality**: fresh and specific, not a generic or overused prompt or cliché?
@@ -91,7 +94,7 @@ Final QA checklist (all must pass):
 - Spelling and grammar are clean in the slides, caption and alt text.
 - Facts in promo posts match books.json exactly.
 - Caption is ≤150 words with exactly 5 hashtags, and includes the CTA and the question.
-- Slide count matches alt_text.json. Every image exists and is 1080x1350.
+- For each carousel, slide count matches its alt_text.json. Every image exists and is 1080x1350 (stories 1080x1920).
 - Nothing breaks the BRAND.md "Never" list. No repeat of a past post.
 Publishing:
 1. Commit `posts/<DATE>/` and push to GitHub (main). Then take the commit id with `git rev-parse HEAD` and build every image
@@ -100,18 +103,21 @@ Publishing:
 2. Check every link returns 200 with `curl -s -o /dev/null -w "%{http_code}"`.
 3. Schedule 8 posts in Buffer with `create_post` (ids from content/config.json; schedulingType "automatic", mode "customScheduled";
    dueAt = DATE at the New York slot time, written in Asia/Kolkata time with the +05:30 offset):
-   - 08:00 Instagram carousel: metadata.instagram {type "post", shouldShareToFeed true}, all slides with alt text, text = caption.txt.
-   - 08:00 Threads carousel: same slides and alt text, text = threads.txt, metadata.threads {type "post", topic "Journaling"}.
-   - 03:00 / 13:00 / 20:00 Instagram stories: one story_N.jpg each, alt text from light.json, metadata.instagram {type "story", shouldShareToFeed false}, no text.
-   - 03:00 / 13:00 / 20:00 Threads texts: text from light.json "threads", metadata.threads {type "post", topic "Journaling"}, no image.
-   - Reel days, 11:00 Instagram Reel: first make reel.mp4 public through Cloudinary (GitHub serves videos with the wrong type):
-     Cloudinary `upload-asset` with resource_type "video", file = the commit link to reel.mp4, public_id
-     "flavorofinks/reels/<DATE>", overwrite true. Use the returned secure_url as the video asset in Buffer, with
-     metadata.instagram {type "reel", shouldShareToFeed true}, text = the caption from reel.json.
+   - 08:00 morning carousel on Instagram (metadata.instagram {type "post", shouldShareToFeed true}, all slides with alt text,
+     text = caption.txt) and on Threads (same slides and alt text, text = threads.txt, metadata.threads {type "post", topic "Journaling"}).
+   - 11:00 Reel: first make reel.mp4 public through Cloudinary (GitHub serves videos with the wrong type): Cloudinary
+     `upload-asset` with resource_type "video", file = the commit link to reel.mp4, public_id "flavorofinks/reels/<DATE>",
+     overwrite true. Then the returned secure_url as a video asset on Instagram (metadata.instagram {type "reel",
+     shouldShareToFeed true}, text = reel.json caption) and on Threads (same video, text = the reel caption without hashtags,
+     metadata.threads {type "post", topic "Journaling"}).
+   - 13:00 Instagram story: story_1.jpg, alt text from light.json, metadata.instagram {type "story", shouldShareToFeed false}, no text;
+     and the Threads text from light.json "threads", metadata.threads {type "post", topic "Journaling"}, no image.
+   - 19:00 evening carousel from posts/<DATE>/evening/ on Instagram and Threads, exactly like the morning one.
    Skip any slot whose time has already passed, and say so in the summary.
 4. Threads is optional: if only a Threads post fails, keep the Instagram posts and report the Threads failure.
 5. Confirm with `get_post` (or `list_posts`) that every post is scheduled for the right time.
-6. Add an entry to content/log.json: date, type, topic, cover hook, prompts/tips used, book_id, and the Buffer ids of all posts
-   (buffer_post_id = the Instagram carousel), then push.
+6. Add an entry to content/log.json: date, type, topic, cover hook, prompts/tips used (items), book_id, the evening
+   carousel's topic, hook and items (evening_topic, evening_hook, evening_items), light_texts, and the Buffer ids of all posts
+   (buffer_post_id = the Instagram morning carousel), then push.
 If anything fails: fix and retry once. If it still fails, do NOT post. Write what failed to `posts/<DATE>/FAILED.md`,
 push it, and report it clearly as the result of the run so the owner is notified.

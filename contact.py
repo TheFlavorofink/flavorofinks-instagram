@@ -4,6 +4,7 @@ import glob, os, sys
 from PIL import Image
 d = sys.argv[1]
 slides = sorted(glob.glob(f"{d}/slide_*.jpg"), key=lambda p: int(p.rsplit("_", 1)[1].split(".")[0]))
+slides += sorted(glob.glob(f"{d}/evening/slide_*.jpg"), key=lambda p: int(p.rsplit("_", 1)[1].split(".")[0]))
 stories = sorted(glob.glob(f"{d}/story_*.jpg"))
 extra = [f"{d}/reel_cover.jpg"] if os.path.exists(f"{d}/reel_cover.jpg") else []
 tiles = [(p, (288, 360)) for p in slides] + [(p, (203, 360)) for p in stories + extra]

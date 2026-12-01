@@ -1,8 +1,8 @@
 # Daily run: The Flavor of Inks Instagram autopilot
 
-This repository publishes 4 posts a day to Instagram @theflavorofinks and to Threads through Buffer:
-the daily carousel at 08:00 New York time plus 3 light posts (Instagram stories, Threads texts) at 03:00, 13:00 and 20:00,
-and an Instagram Reel at 11:00 on Mondays, Wednesdays and Fridays. Monthly challenge files in content/ set the daily themes.
+This repository publishes 4 posts a day to Instagram @theflavorofinks and 4 to Threads through Buffer (New York time):
+the morning carousel at 08:00, a Reel at 11:00, an Instagram story + Threads text at 13:00, and the evening carousel at 19:00.
+Monthly challenge files in content/ set the morning carousel's daily theme.
 When a run is started with "Run today's Instagram post", follow this runbook.
 
 1. `bash setup.sh` installs the brand fonts. Then work out DATE, today's date in America/New_York (YYYY-MM-DD).
@@ -12,8 +12,8 @@ When a run is started with "Run today's Instagram post", follow this runbook.
    one session uses far less of the owner's Claude allowance, and the work and checks stay exactly the same.
    Before each role, re-read that role's section of TEAM.md and work strictly as that professional.
    1. Content Strategist → posts/<DATE>/brief.json
-   2. Copywriter → spec.json, caption.txt, threads.txt, alt_text.json, light.json (+ reel.json on Reel days)
-   3. Graphic Designer → slide_N.jpg, story_N.jpg (+ reel.mp4 on Reel days), design_report.md
+   2. Copywriter → spec.json, caption.txt, threads.txt, alt_text.json (+ the same in evening/), light.json, reel.json
+   3. Graphic Designer → slide_N.jpg (+ evening/slide_N.jpg), story_1.jpg, reel.mp4, design_report.md
    4. Social Media Manager → quality gate (qa.json, every score ≥ 8), QA, push to GitHub, schedule all posts in Buffer (see TEAM.md), log
    Save the allowance:
    - Read BRAND.md, PLAN.md, TEAM.md and the month's challenge file once. Use `python3 recent.py` instead of reading the whole log.

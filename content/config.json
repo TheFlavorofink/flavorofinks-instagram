@@ -9,16 +9,20 @@
   "buffer_threads_channel_id": "6b0d0a248541f09ecbf0f107",
   "_threads_note": "Confirmed 2026-11-30: this channel publishes to threads.com/@theflavorofinks (same account as the Instagram, renamed from thelittlethinkersclub). Buffer may still show the old channel name; that is expected.",
   "daily_slots_new_york": {
-    "03:00": "story 1 (Instagram) + Threads text 1",
-    "08:00": "carousel (Instagram + Threads)",
-    "13:00": "story 2 (Instagram) + Threads text 2",
-    "20:00": "story 3 (Instagram) + Threads text 3"
+    "08:00": "morning carousel (Instagram + Threads)",
+    "11:00": "Reel (Instagram reel + Threads video)",
+    "13:00": "Instagram story + Threads text",
+    "19:00": "evening carousel (Instagram + Threads)"
   },
   "buffer_free_plan_limit": "Max 10 scheduled posts at once. A full day is 8, so never schedule more than one day ahead.",
   "reel_days": [
     "Monday",
+    "Tuesday",
     "Wednesday",
-    "Friday"
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
   ],
   "reel_slot_new_york": "11:00",
   "cloudinary_reel_folder": "flavorofinks/reels"

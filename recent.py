@@ -6,5 +6,6 @@ cut = (dt.date.today() - dt.timedelta(days=days)).isoformat()
 for e in json.load(open("content/log.json")):
     if e["date"] >= cut:
         print(f'{e["date"]} | {e.get("type")} | {e.get("topic")} | hook: {e.get("cover_hook")}')
-        for it in e.get("items", []) + e.get("light_texts", []):
+        if e.get("evening_topic"): print(f'   evening: {e["evening_topic"]} | hook: {e.get("evening_hook")}')
+        for it in e.get("items", []) + e.get("evening_items", []) + e.get("light_texts", []):
             print("   -", it.replace("\n", " ")[:140])

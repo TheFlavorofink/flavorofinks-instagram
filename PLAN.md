@@ -1,35 +1,47 @@
 # Content plan
 
-## Daily schedule (4 posts a day on Instagram and on Threads)
+## Daily schedule (from 2 Dec 2026: 4 posts a day on Instagram and 4 on Threads)
 All times are New York time (America/New_York); the run converts them to Buffer's +05:30 (India) time.
 | Slot (NY) | Instagram | Threads | Who it reaches |
 |---|---|---|---|
-| 03:00 | Story 1: morning prompt | Text 1: morning prompt | UK morning, Australia evening |
-| 08:00 | The daily carousel (feed) | Same carousel | US morning, UK lunchtime |
-| 13:00 | Story 2: points people to today's carousel | Text 2: a short tip | US lunchtime, UK evening |
-| 20:00 | Story 3: bedtime prompt or gentle question | Text 3: a question to start a conversation | US evening, Australia midday |
-- The daily run starts mid-morning India time and schedules all 8 posts for that New York date.
+| 08:00 | **Morning carousel** (the main post: challenge day / weekly rhythm) | Same carousel | US morning, UK lunchtime |
+| 11:00 | **Reel** | Same Reel as a video post | US late morning, UK afternoon |
+| 13:00 | **Story** | **Text post** (a short prompt or question) | US lunchtime, UK evening |
+| 19:00 | **Evening carousel** (see rotation below) | Same carousel | US evening, Australia late morning |
+- The daily run starts mid-morning India time and schedules all 8 posts for that New York date in one go.
 - Buffer's free plan holds at most 10 scheduled posts at once; one day is 8, so never schedule further ahead.
-- Light posts support the carousel: same pillar and mood, never a copy of the carousel's prompts.
+- The story alternates: Mon/Wed/Fri/Sun a "share" frame pointing to the morning carousel; Tue/Thu/Sat a "note" frame with a fresh prompt.
 
-## Reels (Monday, Wednesday, Friday)
-- One Reel at **11:00 New York time** on Mondays, Wednesdays and Fridays (Instagram only), as well as the other 8 posts.
-- About 12 seconds, with original soft music made by reel.py. Two styles:
-  - **Monday: classic** (hook scene, then a prompt on a taped note, then "save this / follow").
-  - **Wednesday and Friday: "Journal with me"** (`"style": "journal_with_me"`): a hook, then a handwritten sample answer
-    appearing line by line under the prompt, then "your turn". See brand/reels/sample_journal_with_me.json.
+## Evening carousel rotation (posts/<DATE>/evening/)
+A second, lighter carousel (5–6 slides) that never repeats the morning one. Same brand look; no challenge badge.
+| Day | Evening carousel |
+|---|---|
+| Monday | Journaling tips: one small how-to |
+| Tuesday | Prompts on a different pillar from the morning |
+| Wednesday | Journal ideas: lists, layouts and things to write about |
+| Thursday | Prompts: gratitude or self-kindness |
+| Friday | Tips: habits and making journaling stick |
+| Saturday | Family stories: questions to ask your mum, dad or grandparents (value first; may mention The Family Story on the last slide) |
+| Sunday | Weekly reset: 4–5 short prompts to close the week |
+Selling stays rare: never more than 1 in 4 posts a week may sell.
+
+## Reels (every day, 11:00 New York, Instagram and Threads)
+- About 11–12 seconds, with original soft music made by reel.py. Two styles:
+  - **Tuesday, Thursday and Saturday: classic** (hook scene, then a prompt on a taped note, then "save this / follow").
+  - **Monday, Wednesday, Friday and Sunday: "Journal with me"** (`"style": "journal_with_me"`): a hook, then a handwritten
+    sample answer appearing line by line under the prompt, then "your turn". See brand/reels/sample_journal_with_me.json.
 - Reels are for reaching new people: the hook must work for someone who has never seen the page.
 
 ## Deep question Sunday
 - Every Sunday, one prompt is posed as **the deep question of the week** for answers in the comments.
-- It is the carousel's last prompt slide (labelled "This week's deep question"), the caption's closing question,
-  the Sunday 20:00 story and the Sunday 20:00 Threads text.
+- It is the morning carousel's last prompt slide (labelled "This week's deep question"), the caption's closing question,
+  and the Sunday Threads text.
 - Deep means personal and meaningful but safe to answer in public, for example
   "If you could keep one ordinary day from this year forever, which would it be?" Never about trauma, health or loss.
 
 ## Gift seasons (content/calendar-2027.json)
-- From each season's ramp_start to its date, the Saturday promo features the matching books, and one light post
-  a week uses the gift angle. Never more than 1 in 4 posts may sell. In December 2026, the challenge file already covers this.
+- From each season's ramp_start to its date, the Saturday promo features the matching books, and the Saturday evening
+  carousel uses the gift angle. Never more than 1 in 4 posts may sell. In December 2026, the challenge file already covers this.
 
 ## Monthly challenges (active challenge files in content/)
 - If content/challenge-<YYYY-MM>.json exists for the post's month, follow its day themes and rules. They override the topic choice,
