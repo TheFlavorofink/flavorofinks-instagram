@@ -1,0 +1,11 @@
+{
+  "cover": {"kicker": "31 days of gentle journaling", "badge": "Day 1 / 31", "title": "No need to wait", "script": "for January", "sub": "How to start journaling today: 5 minutes, any notebook, no catching up."},
+  "slides": [
+    {"kind": "tip", "title": "Any notebook will do", "text": "A spiral pad, the back of a planner, a few loose pages. The paper you already have is the right place to begin.", "try": "Find the nearest notebook and write today's date at the top."},
+    {"kind": "tip", "title": "Five minutes is enough", "text": "Set a timer and stop when it rings. A short page you finish feels better than a long one you keep putting off.", "try": "Set a 5-minute timer tonight and write until it rings."},
+    {"kind": "tip", "title": "Begin with this moment", "text": "No need to sum up your whole year. Start with where you are: the room, the light, the mood you're in.", "try": "Open with: \"Right now, I can see...\""},
+    {"kind": "tip", "title": "No catching up, ever", "text": "Missed a day? Leave it blank and pick up with today's prompt. Gentle journaling has no streaks to protect.", "try": "If you skip a day, simply start again with today's page."},
+    {"kind": "prompt", "label": "Today's challenge", "text": "What is one true thing about where I am right now that I want to remember?", "hint": "today, I am..."}
+  ],
+  "cta": {"title": "Start Day 1", "script": "tonight", "items": [["Save it", " for your first five quiet minutes."], ["Send it", " to a friend who'd journal with you."], ["Follow", " so you don't miss Day 2."]]}
+}

@@ -1,0 +1,18 @@
+{
+ "slots": ["03:00", "13:00", "20:00"],
+ "stories": [
+  {"kind": "note", "kicker": "Morning prompt", "title": "A first page", "script": "for December", "note": "What's one small thing I'm bringing with me into December?", "hint": "I'm bringing...", "lines": 3},
+  {"kind": "share", "kicker": "Day 1 of 31", "title": "Today's post:", "script": "start right here", "img": "posts/2026-12-01/slide_1.jpg", "footer": "Tap our profile to save it"},
+  {"kind": "note", "kicker": "Before bed", "title": "Five quiet", "script": "minutes", "note": "Which moment today felt most like me?", "hint": "it was when...", "lines": 3}
+ ],
+ "story_alt": [
+  "Morning journal prompt on a taped note: What's one small thing I'm bringing with me into December?",
+  "Story sharing today's post, Day 1 of 31: No need to wait for January, with a reminder to tap the profile to save it.",
+  "Bedtime journal prompt on a taped note: Which moment today felt most like me?"
+ ],
+ "threads": [
+  "Morning journal prompt 🌸\nWhat's one small thing I'm bringing with me into December?\n\nDay 1 of our 31 days of gentle journaling. One line is enough.",
+  "A gentle journaling tip: keep your journal where you'll see it. On your pillow, next to the kettle, beside your keys. A notebook you can see is a notebook you'll open.\n\nWhere does your journal live?",
+  "Before you sleep tonight: which moment today felt most like you? 🤍\n\nA few words is plenty."
+ ]
+}
