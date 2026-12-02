@@ -111,3 +111,17 @@ journaling with a cup of tea ritual · how to use a guided journal · reading jo
 Niche: #journalprompts #journalingforwomen #journaling #journalingprompts #guidedjournal #journalinspo #journalingtips #journalideas
 Topic: #selfcarejournal #selflovejournal #gratitudejournal #reflectionjournal #newyearjournal #morningpages #slowliving #intentionalliving #familyhistory #giftsforher
 Always: #theflavorofinks
+
+
+## 30-day growth sprint (owner-approved 2026-12-02): Reels-heavy organic
+Goal: grow from under 50 followers as fast as honestly possible. Reels reach non-followers, so they carry the growth.
+- TWO Reels a day: Reel 1 at 11:00 New York (Instagram + Threads), Reel 2 at 16:00 New York (Instagram only, saved in
+  posts/<DATE>/reel2/ with its own reel.json; build with `python3 reel.py posts/<DATE>/reel2`). Reel 2 is a different
+  idea and style from Reel 1, built to be sent to a friend ("send this to the friend who needs it").
+- Reel hook rules: the first 1.5 seconds must stop a stranger. On-screen hook of 7 words or fewer, about the viewer
+  ("If you've never journaled, start here", "Write this when you can't sleep", "3 prompts for a heavy heart").
+  Never start with the brand name. One idea per Reel. Last scene asks for a save or a share, then follow.
+- Rotate 4 hook types across the week: relatable feeling, simple how-to, "send this to someone who...", before/after (blank page to filled page).
+- Carousels: curiosity cover (numbers, "stop doing X"), a share line on the last slide, caption ends with one easy question.
+- Monday report also lists: followers gained, best 3 posts by reach, best hook type, and what to repeat next week.
+- Owner daily habit (not automated): 15 minutes of genuine comments on 10 big journaling / women's wellness accounts, and reply to every comment.

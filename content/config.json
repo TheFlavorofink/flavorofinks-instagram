@@ -12,9 +12,10 @@
     "08:00": "morning carousel (Instagram + Threads)",
     "11:00": "Reel (Instagram reel + Threads video)",
     "13:00": "Instagram story + Threads text",
+    "16:00": "second Reel (Instagram only, posts/<DATE>/reel2/)",
     "19:00": "evening carousel (Instagram + Threads)"
   },
-  "buffer_free_plan_limit": "Max 10 scheduled posts at once. A full day is 8, so never schedule more than one day ahead.",
+  "buffer_free_plan_limit": "Max 10 scheduled posts at once. A full day is now 9 (Instagram 5, Threads 4), so never schedule more than one day ahead.",
   "reel_days": [
     "Monday",
     "Tuesday",
@@ -25,5 +26,6 @@
     "Sunday"
   ],
   "reel_slot_new_york": "11:00",
-  "cloudinary_reel_folder": "flavorofinks/reels"
+  "cloudinary_reel_folder": "flavorofinks/reels",
+  "growth_goal": "30-day sprint from 2026-12-02, start under 50 followers. Reels-heavy organic, no ad spend. Target is ambitious; never buy followers."
 }

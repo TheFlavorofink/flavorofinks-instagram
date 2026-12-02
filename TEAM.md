@@ -60,6 +60,7 @@ Steps:
 11. Captions must be story-first and tip-day covers must use curiosity hooks (see PLAN.md). On Sundays, add the deep question
     exactly as PLAN.md describes.
 12. Self-check before handing over: score your own work using the quality rubric (see Social Media Manager) and rewrite anything under 8.
+13. GROWTH SPRINT: also write `posts/<DATE>/reel2/reel.json` (second Reel, Instagram only; different idea and style from reel.json; follow the PLAN.md "30-day growth sprint" hook rules; style journal_with_me on Tue/Thu/Sat, classic on Mon/Wed/Fri/Sun so the two Reels always differ).
 Outputs: `posts/<DATE>/spec.json`, `caption.txt`, `threads.txt`, `alt_text.json` (a list, one entry per slide in order), the same four files in `posts/<DATE>/evening/`, `light.json` and `reel.json`.
 
 ## 3. Graphic Designer (brand designer)
@@ -75,6 +76,7 @@ Steps:
 6. Render the story after the slides: `python3 stories.py --light posts/<DATE>` → story_1.jpg (1080x1920).
 7. Every day: `python3 reel.py posts/<DATE>` → reel.mp4 (+ reel_cover.jpg). Check it with ffprobe (about 11–12 s, 1080x1920,
    h264 + aac) and look at 2 frames (take them with `ffmpeg -ss <t> -i reel.mp4 -frames:v 1 out.png`).
+8b. GROWTH SPRINT: `python3 reel.py posts/<DATE>/reel2` → posts/<DATE>/reel2/reel.mp4 (check like step 7).
 8. Run `python3 contact.py posts/<DATE>` last: one look covers both carousels, the story and the Reel cover.
 Output: morning slides in `posts/<DATE>/`, evening slides in `posts/<DATE>/evening/`, story_1.jpg, reel.mp4, and a one-paragraph `posts/<DATE>/design_report.md`.
 
@@ -101,7 +103,7 @@ Publishing:
    link from it, so links never point at an old cached file:
    `https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/<COMMIT>/posts/<DATE>/<file>.jpg`
 2. Check every link returns 200 with `curl -s -o /dev/null -w "%{http_code}"`.
-3. Schedule 8 posts in Buffer with `create_post` (ids from content/config.json; schedulingType "automatic", mode "customScheduled";
+3. Schedule 9 posts in Buffer with `create_post` (ids from content/config.json; schedulingType "automatic", mode "customScheduled";
    dueAt = DATE at the New York slot time, written in Asia/Kolkata time with the +05:30 offset):
    - 08:00 morning carousel on Instagram (metadata.instagram {type "post", shouldShareToFeed true}, all slides with alt text,
      text = caption.txt) and on Threads (same slides and alt text, text = threads.txt, metadata.threads {type "post", topic "Journaling"}).
@@ -112,6 +114,7 @@ Publishing:
      metadata.threads {type "post", topic "Journaling"}).
    - 13:00 Instagram story: story_1.jpg, alt text from light.json, metadata.instagram {type "story", shouldShareToFeed false}, no text;
      and the Threads text from light.json "threads", metadata.threads {type "post", topic "Journaling"}, no image.
+   - 16:00 second Reel, Instagram only: upload posts/<DATE>/reel2/reel.mp4 to Cloudinary (public_id "flavorofinks/reels/<DATE>-2", resource_type "video", overwrite true), then post the secure_url as an Instagram reel (shouldShareToFeed true) with the reel2 caption. 16:00 New York = 02:30 IST the next day.
    - 19:00 evening carousel from posts/<DATE>/evening/ on Instagram and Threads, exactly like the morning one.
    Skip any slot whose time has already passed, and say so in the summary.
 4. Threads is optional: if only a Threads post fails, keep the Instagram posts and report the Threads failure.
