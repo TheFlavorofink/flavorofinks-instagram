@@ -1,3 +1,22 @@
+# CURRENT SCHEDULE (owner decision 2026-12-02, supersedes any older text below)
+Per day, on BOTH Instagram and Threads (New York time): 1 carousel, 3 Reels, 1 story (Threads: a text post) = 10 posts.
+- 08:00 carousel (morning type from the challenge file). There is NO evening carousel any more: skip every evening/ step.
+- 11:00 Reel 1: journal_with_me style (handwriting sample answer), posts/<DATE>/reel.json -> reel.mp4.
+- 13:00 story (+ Threads text), light.json as before.
+- 16:00 Reel 2: classic prompt style, posts/<DATE>/reel2/reel.json -> reel2/reel.mp4 (`python3 reel.py posts/<DATE>/reel2`).
+- 20:00 Reel 3: AI cinematic clip (see below), Instagram and Threads.
+REELS MUST BE DIFFERENT FROM THE CAROUSEL: a different topic, prompt and hook from the day's carousel, and from each other (three different hook
+types from content/hooks.json). Reels are standalone: the hook must work for a stranger in the first 1.5 seconds, 7 words or fewer on screen.
+Reel 3 (AI clip) steps, Copywriter writes posts/<DATE>/reel3.json: {"hook","caption" (hook first, 3-5 hashtags incl. #theflavorofinks),
+"image_prompt","motion_prompt","alt"}. Designer/Social Media Manager: (1) check Cloudinary get-usage-details: if credits used_percent >= 85, skip to fallback;
+(2) Cloudinary generate-image: a text-free, cozy flat-lay still in the brand palette (cream paper, blush, soft light, journal, pen, tea or candle,
+9:16, no words, no people), folder flavorofinks/reels3; (3) generate-video-from-image with that asset id, aspect_ratio 9:16, duration 8, resolution 720p,
+generate_audio false, a gentle motion_prompt (soft light shift, steam, a pen slowly writing); poll get-video-generation-job every ~60 s up to 8 minutes;
+(4) schedule the finished video's Cloudinary URL for 20:00 NY on Instagram (reel) and Threads, text = reel3 caption (Threads: no hashtags).
+FALLBACK (credits low, job failed or not finished in 8 minutes, or the clip is unavailable): do not post an AI clip; instead make Reel 3 an animated Reel
+with `python3 reel.py posts/<DATE>/reel3` (reel3/reel.json in classic style with its own prompt, a quote-card style hook) and say so in the summary.
+The shell cannot download from Cloudinary, so do not try to inspect the clip; rely on the job status.
+
 # The team: four specialists, two carousels, a Reel and a story a day (Instagram + Threads)
 
 Each daily run works in order: Content Strategist → Copywriter → Graphic Designer → Social Media Manager.
