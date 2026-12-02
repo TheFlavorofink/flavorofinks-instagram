@@ -125,3 +125,20 @@ Goal: grow from under 50 followers as fast as honestly possible. Reels reach non
 - Carousels: curiosity cover (numbers, "stop doing X"), a share line on the last slide, caption ends with one easy question.
 - Monday report also lists: followers gained, best 3 posts by reach, best hook type, and what to repeat next week.
 - Owner daily habit (not automated): 15 minutes of genuine comments on 10 big journaling / women's wellness accounts, and reply to every comment.
+
+
+## Viral content system (owner-approved 2026-12-02; stays in the journaling-for-women niche)
+Content pillars (rotate; never the same pillar twice in a row in the same slot):
+1. Gentle prompts (the challenge and the 5-prompt carousels). 2. Relatable "this is me" moments. 3. Self-worth and starting again.
+4. Thought-provoking questions for comments. 5. Journal-with-me and page reveals (soothing, visual). 6. Seasonal rituals (December, New Year, Sundays).
+7. Tiny stories and letters (e.g. "a letter to the woman who is always strong"). 8. Honest behind-the-scenes of the brand (only real facts; no
+fake sales, reviews or numbers).
+Mix: at least 70% pillars 1-7 for value, feeling and participation; selling only when a live book exists in content/books.json.
+Hooks: pick a hook TYPE from content/hooks.json each day (read it once), write a fresh hook in that mechanism, and record `hook_type`
+for each post in content/log.json. Reel 1 and Reel 2 must use different hook types.
+Sharing: write so sharing feels natural ("send this to the friend who looks after everyone"). Never "comment YES to go viral" and never fake
+urgency, fake testimonials, fake numbers or follow-for-follow tricks. No buying followers, pods or bots.
+Testing lab (weekly): the Monday report compares hook types, Reel styles (classic vs journal_with_me), Reel 1 vs Reel 2, and carousel types by
+reach, shares, saves and follows (use Buffer get_aggregated_post_metrics if available, otherwise say "metrics needed from owner"), names the
+top 3 and bottom 3 posts, explains why, and sets next week's: stop / continue / scale, with 5 fresh variations of the best mechanism.
+If the first 7 days are weak (little reach beyond followers), change hooks and first frames before changing the topic.

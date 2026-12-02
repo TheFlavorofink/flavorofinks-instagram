@@ -60,6 +60,7 @@ Steps:
 11. Captions must be story-first and tip-day covers must use curiosity hooks (see PLAN.md). On Sundays, add the deep question
     exactly as PLAN.md describes.
 12. Self-check before handing over: score your own work using the quality rubric (see Social Media Manager) and rewrite anything under 8.
+13a. Read content/hooks.json once; pick a hook type for each post and note it as `hook_type` (see PLAN.md "Viral content system").
 13. GROWTH SPRINT: also write `posts/<DATE>/reel2/reel.json` (second Reel, Instagram only; different idea and style from reel.json; follow the PLAN.md "30-day growth sprint" hook rules; style journal_with_me on Tue/Thu/Sat, classic on Mon/Wed/Fri/Sun so the two Reels always differ).
 Outputs: `posts/<DATE>/spec.json`, `caption.txt`, `threads.txt`, `alt_text.json` (a list, one entry per slide in order), the same four files in `posts/<DATE>/evening/`, `light.json` and `reel.json`.
 

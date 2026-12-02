@@ -1,0 +1,107 @@
+{
+ "_use": "Inspiration bank for Reel hooks, carousel covers and story/Threads openers. Never paste the same hook twice; write a fresh one in the same mechanism. Journaling niche only. Log hook_type per post in content/log.json.",
+ "emotional": {
+  "mechanism": "names a feeling the viewer carries quietly, so she feels seen",
+  "hooks": [
+   "You've been strong for everyone. Who checks on you?",
+   "Some days you don't need advice. You need a page.",
+   "It's okay to be tired of being the one who copes.",
+   "You're allowed to start again on a Wednesday.",
+   "Write what you can't say out loud.",
+   "The kindest thing you did today was probably invisible.",
+   "You are not behind. You're just carrying a lot."
+  ]
+ },
+ "curiosity": {
+  "mechanism": "opens a gap the viewer needs to close",
+  "hooks": [
+   "The 2-minute page that calms my evenings",
+   "Why a blank page feels easier at night",
+   "One question I ask myself every Sunday",
+   "The journal habit that finally stuck",
+   "What I write when I can't sleep",
+   "The only prompt you need this week",
+   "What happens if you write for 5 minutes a day"
+  ]
+ },
+ "contrarian": {
+  "mechanism": "challenges a belief, so she keeps watching to see if it's true",
+  "hooks": [
+   "Stop trying to journal every day",
+   "You don't need a pretty notebook to start",
+   "Gratitude lists aren't the answer. Try this.",
+   "Journaling isn't about writing well",
+   "Forget January. Start tonight.",
+   "Messy pages are the good ones"
+  ]
+ },
+ "relatable": {
+  "mechanism": "'this is exactly me' triggers saves and shares",
+  "hooks": [
+   "Me buying a new journal instead of writing in the old one",
+   "POV: you finally sit down and the page stays blank",
+   "Remembering everyone's coffee order but not your own needs",
+   "When 'I'll journal later' becomes next month",
+   "Pinterest journal vs real-life journal"
+  ]
+ },
+ "story": {
+  "mechanism": "a tiny scene pulls people in through character and time",
+  "hooks": [
+   "It's 9pm. Tea made. Page blank. Here's what I wrote.",
+   "Last December I wrote one line a day. Here's what changed.",
+   "I found my old journal and read the first page.",
+   "A letter I wrote to myself and forgot about"
+  ]
+ },
+ "question_comment": {
+  "mechanism": "easy one-word answers invite comments from strangers",
+  "hooks": [
+   "One word for your December?",
+   "Which prompt are you starting with: 1, 2 or 3?",
+   "What would you do with one free hour?",
+   "Morning pages or night pages?",
+   "What are you leaving behind in 2026?"
+  ]
+ },
+ "pattern_interrupt": {
+  "mechanism": "unexpected first frame or line stops the scroll",
+  "hooks": [
+   "Put your phone down. Pick up a pen.",
+   "Read this before you sleep tonight",
+   "Wait. Don't scroll yet.",
+   "This takes 60 seconds. Try it now.",
+   "Do this before you open your messages"
+  ]
+ },
+ "unexpected_truth": {
+  "mechanism": "a short surprising fact-of-life that feels true",
+  "hooks": [
+   "Five minutes of writing can change a whole evening",
+   "The page doesn't judge you. That's why it works.",
+   "Most people quit journaling because of one wrong rule",
+   "Your future self will love tonight's messy page"
+  ]
+ },
+ "on_screen_short": {
+  "mechanism": "seven words or fewer, readable in 1 second with sound off",
+  "hooks": [
+   "Write this when you're low",
+   "3 prompts for a heavy heart",
+   "Start here if you've never journaled",
+   "Send this to your tired friend",
+   "Save for your next quiet night",
+   "For the one who gives everything"
+  ]
+ },
+ "share_bait": {
+  "mechanism": "a natural reason to send to a specific person ('this is you')",
+  "hooks": [
+   "Send this to the friend who looks after everyone",
+   "For your sister who never rests",
+   "Tag the woman who needs this tonight",
+   "Send this to someone starting over",
+   "Share with a friend who journals"
+  ]
+ }
+}
