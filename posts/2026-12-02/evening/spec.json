@@ -1,0 +1,10 @@
+{
+  "cover": {"kicker": "Journal ideas", "title": "Blank page again?", "script": "try these 4", "sub": "Cozy December journal page ideas for nights when the words won't come."},
+  "slides": [
+    {"kind": "tip", "title": "The window page", "text": "Describe the view from your window tonight: the light, the weather, one thing that moved. Small details become lovely memories later.", "try": "Start with: \"Tonight, outside my window...\""},
+    {"kind": "tip", "title": "A recipe that tastes like December", "text": "Write down a dish that feels like this season, who first made it for you, and one memory that comes with it.", "try": "Add the recipe, or just the smell you remember."},
+    {"kind": "tip", "title": "Overheard and kept", "text": "Jot down something funny or sweet a person said this week, word for word. Little quotes like these are so easy to forget.", "try": "Note who said it, where you were and why you smiled."},
+    {"kind": "tip", "title": "A note to January me", "text": "Write a short letter to the woman who'll read this in a few weeks. Tell her what December felt like and what you hope she remembers.", "try": "Begin with: \"Dear January me, right now...\""}
+  ],
+  "cta": {"title": "Save these for", "script": "cozy nights", "items": [["Save it", " for the next time the page stays blank."], ["Send it", " to a friend who's starting a journal."], ["Follow", " for gentle journal ideas every day."]]}
+}

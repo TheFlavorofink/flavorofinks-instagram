@@ -1,0 +1,8 @@
+{"style": "journal_with_me",
+ "scenes": [
+  {"kind": "title", "kicker": "Journal with me", "title": "Write this when", "script": "you're running low", "sub": "Grab a pen. Two minutes, one honest answer."},
+  {"kind": "write", "kicker": "Tonight's prompt", "prompt": "What am I running low on, and what would fill me back up a little?", "lines": ["Running low on sleep and quiet.", "A slow bath on Sunday,", "a walk with no phone,", "and saying no to one more thing."]},
+  {"kind": "title", "kicker": "Your turn", "title": "Save this for", "script": "tonight", "sub": "Follow for a gentle journal prompt every day."}
+ ],
+ "caption": "Write this when you're running low 🤍\nTonight's journal prompt: What am I running low on, and what would fill me back up a little?\n\nHere's a sample answer. Yours can be one word.\n\nSave this for tonight, and follow for a gentle journal prompt every day.\n\n#theflavorofinks #journalprompts #journalingforwomen #selfcarejournal",
+ "alt": "Journal-with-me Reel: a hook reading Write this when you're running low, then the prompt What am I running low on, and what would fill me back up a little? with a handwritten sample answer appearing line by line, then Save this for tonight."}

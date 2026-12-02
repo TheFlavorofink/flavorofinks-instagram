@@ -1,0 +1,11 @@
+{
+  "cover": {"kicker": "31 days of gentle journaling", "badge": "Day 2 / 31", "title": "What do you need", "script": "more of?", "sub": "5 journal prompts for women who look after everyone else first."},
+  "slides": [
+    {"kind": "prompt", "text": "When did I last feel truly rested, and what was different about that day?", "hint": "it was the day..."},
+    {"kind": "prompt", "text": "Who do I feel most like myself around, and how could I see them a little more?", "hint": "I feel most like me with..."},
+    {"kind": "prompt", "text": "What would I ask for this week if I knew the answer would be a kind yes?", "hint": "I would ask for..."},
+    {"kind": "prompt", "text": "Which kind words do I often give to others but rarely say to myself?", "hint": "I'd love to hear..."},
+    {"kind": "prompt", "label": "Today's challenge", "text": "What do I need more of right now, and how can I give myself a little today?", "hint": "I need more..."}
+  ],
+  "cta": {"title": "Save this for", "script": "tonight", "items": [["Save it", " for five quiet minutes tonight."], ["Send it", " to a friend who looks after everyone."], ["Follow", " so you don't miss Day 3."]]}
+}
