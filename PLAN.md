@@ -1,8 +1,8 @@
 # CURRENT SCHEDULE (owner decision 2026-12-05, supersedes any older text below)
 Per day, on BOTH Instagram and Threads: 1 carousel, 3 Reels, 1 story (Threads: a text post) = 10 posts. NO evening carousel. New York times:
 - 07:30 carousel (the challenge file's Day N/31), automatic. IST 18:00.
-- 09:00 Reel 1, 11:00 Reel 2, 13:00 Reel 3. IST 19:30, 21:30, 23:30. On INSTAGRAM these three are Buffer REMINDERS (schedulingType "notification"):
-  the owner adds trending music in the Instagram app and taps share (Buffer cannot attach trending audio). On THREADS the same video posts automatically (silent video is fine).
+- 09:00 Reel 1, 11:00 Reel 2, 13:00 Reel 3. IST 19:30, 21:30, 23:30. All three post AUTOMATICALLY on both apps (no reminders). MUSIC: the owner said "you choose", so every Reel gets one of 8 original
+  royalty-free tracks we own (Cloudinary public ids flavorofinks/music/track_01 ... track_08, 16 s each; sources in content/music/). Instagram's trending licensed audio cannot be attached by Buffer, so it is not used.
 - 15:00 story + Threads text, automatic. IST 01:30. The story and Threads text should carry a Family Legacy memory question (see below) on 4 days a week.
 REELS ARE STOCK-FOOTAGE REELS, NOT carousel-to-video. Each Reel is a real free video clip edited to our niche. They must differ from the carousel and from each other:
 different topic, prompt, hook type (content/hooks.json) and clip.
@@ -12,17 +12,16 @@ different topic, prompt, hook type (content/hooks.json) and clip.
     text = one question to ask a mother/father/grandparent, or a memory to preserve ("Questions to ask your mum before it's too late").
     Do NOT mention or show The Family Story books and do not imply a link yet; only the idea of recording family memories. Never use real people's names.
 Copywriter writes posts/<DATE>/reels.json: a list of 3 objects {"n","pexels_query","hook" (7 words or fewer),"lines" (1-3 short on-screen lines, each under 40 chars),
-"cta" (under 30 chars, e.g. "Save this for tonight"),"caption" (hook first, under 120 words, 3-5 hashtags incl. #theflavorofinks),"alt","music_note" (a mood to search in Instagram's
-trending audio, e.g. "soft piano, slow, nostalgic"),"hook_type"}.
+"cta" (under 30 chars, e.g. "Save this for tonight"),"caption" (hook first, under 120 words, 3-5 hashtags incl. #theflavorofinks),"alt","hook_type"}.
 Finding and editing clips (Social Media Manager; no shell downloads possible, everything runs in Cloudinary):
  1. Find a clip: WebSearch with allowed_domains ["pexels.com"], query = pexels_query. Choose a page whose result says portrait 9:16 (or 16:9 only if the subject is centred), 6 seconds or longer,
     no visible text, logos, brand names or watermark. The Pexels licence is free for commercial use with no attribution. Take the numeric id at the end of the page URL. Never use clips from any other site.
  2. Ingest: Cloudinary upload-asset, resource_type "video", file "https://www.pexels.com/download/video/<ID>/", public_id "flavorofinks/stock/pexels_<ID>", overwrite false.
     Reuse an id already in content/stock_used.json only after 14 days; append each id used there.
  3. Edit with Cloudinary transform-asset (resourceType "video"); it returns the derived secure_url, which is the final video. Pattern (percent-encode text; a comma is %252C, a slash %252F, ? %253F):
-    so_<start>,eo_<end>/c_fill,w_1080,h_1920/e_saturation:-12/e_brightness:-18/l_text:Georgia_76_bold_center:<HOOK>,co_white,w_900,c_fit/fl_layer_apply,g_center,y_-250,so_0,du_3/l_text:Georgia_60_center:<LINE>,co_white,w_880,c_fit/fl_layer_apply,g_center,y_0,so_3,du_4/l_text:Georgia_56_bold_center:<CTA>,co_white,w_880,c_fit/fl_layer_apply,g_center,y_250,so_7,du_3/q_auto/f_mp4
-    Total length 9-10 seconds (so_ 0 or a later start, eo_ about 10). The result must be width 1080, height 1920 and under 20 MB; if not, fix and retry once. Use one text layer per line with the timing so_ shifted for each line.
- 4. Schedule: Instagram reel with schedulingType "notification" (mode "customScheduled", metadata.instagram {type "reel", shouldShareToFeed true}), text = caption + a last line "Music: <music_note>"; Threads: schedulingType "automatic", same video, caption without hashtags.
+    so_<start>,eo_<end>/c_fill,w_1080,h_1920/e_saturation:-12/e_brightness:-18/l_text:Georgia_76_bold_center:<HOOK>,co_white,w_900,c_fit/fl_layer_apply,g_center,y_-250,so_0,du_3/l_text:Georgia_60_center:<LINE>,co_white,w_880,c_fit/fl_layer_apply,g_center,y_0,so_3,du_4/l_text:Georgia_56_bold_center:<CTA>,co_white,w_880,c_fit/fl_layer_apply,g_center,y_250,so_7,du_3/l_audio:flavorofinks:music:track_NN/fl_layer_apply,so_0,du_9/q_auto/f_mp4
+    NN = the track number (01-08): use a different track for each of the 3 Reels, and none used in the previous day's Reels (read content/log.json "music_tracks"; record today's as "music_tracks"). Total length 9-10 seconds (so_ 0 or a later start, eo_ about 10). The result must be width 1080, height 1920 and under 20 MB; if not, fix and retry once. Use one text layer per line with the timing so_ shifted for each line.
+ 4. Schedule: Instagram reel (schedulingType "automatic", mode "customScheduled", metadata.instagram {type "reel", shouldShareToFeed true}), text = caption; Threads: automatic, same video, caption without hashtags.
 FALLBACK per Reel (no usable clip, ingest or edit failed after one retry): make that Reel the animated style with `python3 reel.py` (posts/<DATE>, posts/<DATE>/reel2, posts/<DATE>/reel3 with their own reel.json) and post it automatically on both apps; say so in the summary.
 The old AI-clip Reel is retired. Family Legacy content now: Reel 3, plus the story and Threads text on 4 days a week; the carousel stays the daily challenge.
 The owner will tell us when book covers and Amazon links are ready; until then nothing promotes a Family Story book.
