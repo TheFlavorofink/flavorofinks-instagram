@@ -127,5 +127,76 @@
    "buffer_instagram_post_id": "6b0fab40667b9591ec1239f0"
   },
   "commit": "1815c48a1795a400dd7a79899f39398accd500ab"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "tips",
+  "pillar": "Journal ideas",
+  "topic": "a list of tiny joys: list journaling (31 Days of Gentle Journaling, Day 3)",
+  "challenge_day": 3,
+  "cover_hook": "A list of tiny joys",
+  "hook_type": "curiosity",
+  "items": [
+   "Start with a title",
+   "Keep each line short",
+   "Be specific, not grand",
+   "Add one sensory detail",
+   "What are five tiny joys from today, even the very ordinary ones?"
+  ],
+  "book_id": null,
+  "scheduled_for": "2026-12-04 16:30 America/New_York (catch-up for a missed day; story and Threads text skipped)",
+  "buffer_post_id": "6b132c00eeb274c85c0cf5d2",
+  "buffer_threads_post_id": "6b132c011925655da3c68386",
+  "commit": "943bddb9ac2cdef5b120e2d32a1db57b216211b5"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "prompts",
+  "pillar": "Gratitude & joy",
+  "topic": "gratitude without pressure (31 Days of Gentle Journaling, Day 4)",
+  "challenge_day": 4,
+  "cover_hook": "Gratitude, minus the pressure",
+  "hook_type": "contrarian",
+  "items": [
+   "What went quietly right today?",
+   "Which small comfort did I nearly overlook this week?",
+   "Who made my day a little easier?",
+   "Where did I feel most at ease this week?",
+   "What can I appreciate today without pretending everything is fine?"
+  ],
+  "book_id": null,
+  "scheduled_for": "2026-12-04 17:15 America/New_York (run was late; slots staggered 17:15-20:00; story and Threads text skipped)",
+  "buffer_post_id": "6b132c24d295acd3383eff6b",
+  "buffer_threads_post_id": "6b132c256a4ff8487fb8b9b2",
+  "reel": {
+   "style": "journal_with_me",
+   "hook": "Talk to yourself like a friend",
+   "hook_type": "emotional",
+   "prompt": "What would I say to a friend who felt the way I do today?",
+   "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796418531/flavorofinks/reels/2026-12-04.mp4",
+   "scheduled_for": "18:00 NY",
+   "buffer_instagram_post_id": "6b132c268375ebce2d83d0d6",
+   "buffer_threads_post_id": "6b132c27e6d8f4e4b9adbc16"
+  },
+  "reel2": {
+   "style": "classic",
+   "hook": "For the friend starting over",
+   "hook_type": "share_bait",
+   "prompt": "What small thing am I ready to begin again, gently?",
+   "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796418534/flavorofinks/reels/2026-12-04-2.mp4",
+   "scheduled_for": "19:00 NY",
+   "buffer_instagram_post_id": "6b132c278375ebce2d83d2e3",
+   "buffer_threads_post_id": "6b132c28e6d8f4e4b9adbd9b"
+  },
+  "reel3": {
+   "style": "ai_clip",
+   "hook": "Tea or candle for your Friday night?",
+   "hook_type": "question_comment",
+   "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796418500/flavorofinks/reels3/i2v_1ce5329b14f44b5a9efa7e85ef59b715.mp4",
+   "scheduled_for": "20:00 NY",
+   "buffer_instagram_post_id": "6b132c296a4ff8487fb8bc9a",
+   "buffer_threads_post_id": "6b132c2a1925655da3c69a65"
+  },
+  "commit": "943bddb9ac2cdef5b120e2d32a1db57b216211b5"
  }
 ]
