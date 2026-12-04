@@ -13,7 +13,7 @@
     "09:00": "Reel 1 stock footage (Instagram reminder, Threads auto)",
     "11:00": "Reel 2 stock footage (Instagram reminder, Threads auto)",
     "13:00": "Reel 3 family-legacy stock footage (Instagram reminder, Threads auto)",
-    "15:00": "Instagram story + Threads text (automatic)"
+    "18:00": "Instagram story + Threads text (automatic)"
   },
   "buffer_free_plan_limit": "Max 10 scheduled posts at once. A full day is exactly 10 (Instagram 5, Threads 5), so schedule one day at a time and never more.",
   "reel_days": [

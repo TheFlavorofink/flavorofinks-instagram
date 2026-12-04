@@ -1,7 +1,7 @@
 # Daily run: The Flavor of Inks Instagram autopilot
 
 This repository publishes 10 posts a day, 5 to Instagram @theflavorofinks and 5 to Threads, through Buffer (New York time): ONE carousel, THREE Reels and ONE story (Threads: text). Reels differ from the carousel. See the CURRENT SCHEDULE at the top of PLAN.md and TEAM.md (it overrides older text):
-carousel 07:30, Reels 09:00 / 11:00 / 13:00 (stock footage with our original music, all automatic), story + Threads text 15:00. No evening carousel.
+carousel 07:30, Reels 09:00 / 11:00 / 13:00 (stock footage with our original music, all automatic), story + Threads text 18:00. No evening carousel.
 Monthly challenge files in content/ set the morning carousel's daily theme.
 When a run is started with "Run today's Instagram post", follow this runbook.
 
