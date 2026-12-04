@@ -1,0 +1,11 @@
+{
+  "cover": {"kicker": "31 days of gentle journaling", "badge": "Day 3 / 31", "title": "A list of tiny", "script": "joys", "sub": "The 5-minute list journal that makes a whole day feel softer."},
+  "slides": [
+    {"kind": "tip", "title": "Start with a title", "text": "Give the page a name like \"Tiny joys\". A title tells your mind what to look for, and the list almost writes itself.", "try": "Write \"Tiny joys\" at the top of a fresh page."},
+    {"kind": "tip", "title": "Keep each line short", "text": "A few words per joy is plenty. Short lines are quick to write and easy to read back on a tired day.", "try": "Aim for five lines, a few words each."},
+    {"kind": "tip", "title": "Be specific, not grand", "text": "The first sip of tea beats \"my health\". Small, exact things are easier to feel, so the list never turns into homework.", "try": "Swap one big word for the small moment behind it."},
+    {"kind": "tip", "title": "Add one sensory detail", "text": "Note a sound, a smell or a color next to your joy. It turns a list into a little time capsule you can step back into.", "try": "Add one word: warm, quiet, golden, soft."},
+    {"kind": "prompt", "label": "Today's challenge", "text": "What are five tiny joys from today, even the very ordinary ones?", "hint": "1. the warm mug..."}
+  ],
+  "cta": {"title": "Save this for", "script": "tonight", "items": [["Save it", " for your five-minute list tonight."], ["Send it", " to a friend who loves a good list."], ["Follow", " so you don't miss Day 4."]]}
+}

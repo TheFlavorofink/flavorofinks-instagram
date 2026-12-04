@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-04",
+ "carousel": {
+  "hook": 9,
+  "saveability": 9,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Gratitude without pressure; 5 fresh prompts; challenge on slide 6"
+ },
+ "threads_text": {
+  "hook": 8,
+  "saveability": 8,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Ends with the challenge question"
+ },
+ "reel": {
+  "hook": 9,
+  "saveability": 8,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Emotional hook, sample answer labelled as sample"
+ },
+ "reel2": {
+  "hook": 9,
+  "saveability": 8,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Share-bait hook, different topic and style"
+ },
+ "reel3": {
+  "hook": 8,
+  "saveability": 8,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Question-comment hook in caption, text-free AI clip"
+ },
+ "carousel_hook_type": "contrarian",
+ "result": "pass",
+ "missing": "story and Threads text skipped for catch-up (Buffer 10-post limit)"
+}
