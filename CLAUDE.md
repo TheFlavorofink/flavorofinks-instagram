@@ -1,7 +1,7 @@
 # Daily run: The Flavor of Inks Instagram autopilot
 
 This repository publishes 10 posts a day, 5 to Instagram @theflavorofinks and 5 to Threads, through Buffer (New York time): ONE carousel, THREE Reels and ONE story (Threads: text). Reels differ from the carousel. See the CURRENT SCHEDULE at the top of PLAN.md and TEAM.md (it overrides older text):
-carousel 08:00, Reel 1 11:00, story + Threads text 13:00, Reel 2 16:00, Reel 3 (AI clip) 20:00. No evening carousel.
+carousel 07:30, Reels 09:00 / 11:00 / 13:00 (stock-footage; Instagram versions are Buffer reminders for trending music), story + Threads text 15:00. No evening carousel.
 Monthly challenge files in content/ set the morning carousel's daily theme.
 When a run is started with "Run today's Instagram post", follow this runbook.
 
@@ -12,7 +12,7 @@ When a run is started with "Run today's Instagram post", follow this runbook.
    one session uses far less of the owner's Claude allowance, and the work and checks stay exactly the same.
    Before each role, re-read that role's section of TEAM.md and work strictly as that professional.
    1. Content Strategist → posts/<DATE>/brief.json
-   2. Copywriter → spec.json, caption.txt, threads.txt, alt_text.json (+ the same in evening/), light.json, reel.json, reel2/reel.json, reel3.json (no evening/)
+   2. Copywriter → spec.json, caption.txt, threads.txt, alt_text.json (+ the same in evening/), light.json, reels.json (3 stock-footage Reels; reel.py animated Reels only as fallback; no evening/)
    3. Graphic Designer → slide_N.jpg (+ evening/slide_N.jpg), story_1.jpg, reel.mp4, design_report.md
    4. Social Media Manager → quality gate (qa.json, every score ≥ 8), QA, push to GitHub, schedule all posts in Buffer (see TEAM.md), log
    Save the allowance:
