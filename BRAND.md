@@ -4,7 +4,12 @@ Instagram: @theflavorofinks (Instagram Professional account, posted through Buff
 Audience: women in the USA, UK, Canada and Australia who journal, or want to start.
 Purpose: build a loyal following of women journalers who save, share and buy our journals.
 
-## Look (never change without the owner's approval)
+## Two looks (owner decision, 5 Dec 2026)
+- Main look, ivory and navy editorial: Ivory #F6F1E7, Warm sand #E6DCCB, Deep navy #1E2A3A, Muted sage #7D8B74, Charcoal #333333, Soft brass #B49A67. Cormorant Garamond only. Used for the profile, highlights, pinned posts and Family Legacy content. Never burgundy.
+- Blush mix (the palette below): used sometimes, for gentle journaling posts for women (daily prompts, 31 Days series).
+- The daily designer.py still makes blush posts until a navy layout is built and approved.
+
+## Blush look (never change without the owner's approval)
 | Role | Colour | Hex |
 |---|---|---|
 | Pages | Cloud Paper | #F6F3EE |
@@ -44,7 +49,12 @@ Signature elements on every post:
 - Politics, religion debates, or other brands' characters, logos or trademarks.
 - Copying another creator's prompts or captions word for word.
 
-## Instagram profile (approved by the owner)
-- Profile picture: brand/profile/PROFILE_PICTURE_FINAL.png (option D: pink ink drop with a floral wreath on Plum Ink).
-- Name line: "Journal Prompts for Women". Bios rotate by season (gift-focused until Christmas, daily prompts from Dec 26).
-- Highlights, in order: Start here · Prompts · Tips · Journals · Gifts (covers in brand/profile/, stories in brand/stories/).
+## Instagram and Threads profile (approved by the owner, 5 Dec 2026)
+- Look: ivory and navy editorial is the main brand look from 5 Dec 2026 (owner decision). Blush is mixed in sometimes (see "Two looks" above).
+- Profile picture (Instagram and Threads): brand/profile-v2/profile-photo-monogram-ivory.png (navy FI monogram, brass ring, ink drop on ivory).
+- Name line: "The Flavor of Inks | Family Journals".
+- Bio (version A): "Keep your family's story in your own hand ✍️ / 📖 Family Legacy Collection: 20 surname journals / 🕯️ A gentle prompt every day / ⬇️ Find your family name".
+- Category: Publisher. Links (up to 5): 1 Find your family name, 2 Free family question list, 3 Gentle journals for women, 4 Gifts, 5 Contact.
+- Highlights, in order: Start here · Surnames · Inside · Prompts · Gifting · FAQ (ivory covers in brand/profile-v2/highlight-*-ivory.png).
+- Pinned: 1 "Start here" carousel (brand/profile-v2/start-here/), 2 "Is your family name here?" Reel (needs the book files), 3 "Questions to ask your grandparents while you still can" carousel.
+- Previous blush profile (option D, "Journal Prompts for Women") is kept in brand/profile/ for reference.
