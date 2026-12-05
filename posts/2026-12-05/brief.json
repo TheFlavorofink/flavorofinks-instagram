@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-05",
+ "weekday": "Saturday",
+ "type": "tips",
+ "pillar": "Journal ideas: writing about the people who shaped me",
+ "topic": "how to journal about the people who shaped you (31 Days of Gentle Journaling, Day 5)",
+ "angle": "Saturday is a promo slot, but no book in books.json is live and the owner has paused all Family Story mentions, so it becomes a tips post on the day's theme. Value only, nothing sold.",
+ "hooks": ["The people who shaped you", "Write the people who made you, you", "One small moment says more than a life story"],
+ "slide_count": 7,
+ "book_id": null,
+ "keywords": ["journal prompts for women", "journaling ideas", "memory journaling"],
+ "evening": null,
+ "story_idea": "Saturday note frame: a fresh prompt about doing one thing this weekend just for joy",
+ "threads_text_idea": "Saturday evening question: something I finished this week that nobody noticed",
+ "challenge_day": 5,
+ "reels": [
+  {"n": 1, "style": "journal with me", "hook_type": "pattern_interrupt", "idea": "Close your apps. Open a page. Prompt about what future me will thank me for"},
+  {"n": 2, "style": "relatable POV, two-clip fast cut", "hook_type": "relatable", "idea": "POV: you bought a journal in January; it's December and page one is blank; start tonight, no catching up"},
+  {"n": 3, "style": "family legacy memory", "hook_type": "on_screen_short", "idea": "Write down your grandma's stories; one question to start with"}
+ ],
+ "carousel_hook_type": "curiosity",
+ "music_tracks": ["track_02", "track_05", "track_07"],
+ "notes": "Not Monday: no growth report. Saturday story is a note frame (no Family Legacy story/Threads question on Saturdays). Reel 3 keeps Family Legacy without any book mention."
+}

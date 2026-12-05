@@ -1,0 +1,12 @@
+{
+ "slots": ["18:00"],
+ "stories": [
+  {"kind": "note", "kicker": "Saturday evening", "title": "Just for", "script": "the joy of it", "note": "What's one thing I'd love to do this weekend, simply because I enjoy it?", "hint": "maybe I'll...", "lines": 3}
+ ],
+ "story_alt": [
+  "Saturday evening journal prompt on a taped note: What's one thing I'd love to do this weekend, simply because I enjoy it?"
+ ],
+ "threads": [
+  "Saturday evening question 🕯️\nWhat's something I finished this week that nobody else noticed?\n\nA folded pile of laundry counts. So does a hard phone call. Tell me yours below."
+ ]
+}

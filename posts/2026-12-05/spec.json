@@ -1,0 +1,60 @@
+{
+  "cover": {
+    "kicker": "31 days of gentle journaling",
+    "badge": "Day 5 / 31",
+    "title": "The people who",
+    "script": "shaped you",
+    "sub": "Why one small moment says more than a life story, and 3 more gentle ways in."
+  },
+  "slides": [
+    {
+      "kind": "tip",
+      "title": "Start with one moment",
+      "text": "Skip the life story. Write one small scene instead: her hands on the steering wheel, the song he hummed while cooking. One moment brings the whole person back.",
+      "try": "Name one person and one moment with them."
+    },
+    {
+      "kind": "tip",
+      "title": "Look beyond family",
+      "text": "A teacher, a neighbor, a first boss, a friend's mom. Some people shaped you in a single afternoon, and they belong on the page too.",
+      "try": "List three people who shaped you in small ways."
+    },
+    {
+      "kind": "tip",
+      "title": "Write what they showed you",
+      "text": "Most of what we learn from people is never said out loud. Notice the lessons you picked up just by watching them.",
+      "try": "Finish this line: I learned ___ by watching you."
+    },
+    {
+      "kind": "tip",
+      "title": "Keep their exact words",
+      "text": "A phrase someone always says holds their voice better than any description. Write it just as they say it, quotes and all.",
+      "try": "Write one thing they always say."
+    },
+    {
+      "kind": "prompt",
+      "label": "Today's challenge",
+      "text": "Who shaped me in a small way they may never know about?",
+      "hint": "it was the way she...",
+      "lines": 5
+    }
+  ],
+  "cta": {
+    "title": "Save this for",
+    "script": "tonight",
+    "items": [
+      [
+        "Save it",
+        " for a quiet page this weekend."
+      ],
+      [
+        "Send it",
+        " to someone who shaped you."
+      ],
+      [
+        "Follow",
+        " so you don't miss Day 6."
+      ]
+    ]
+  }
+}

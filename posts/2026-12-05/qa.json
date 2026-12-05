@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-05",
+ "carousel": {
+  "hook": 8,
+  "saveability": 9,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Day 5 tips on writing about the people who shaped you; curiosity sub on the cover; challenge on slide 6; no book mention"
+ },
+ "story": {
+  "hook": 8,
+  "saveability": 8,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Saturday note frame, fresh prompt about doing one thing just for joy"
+ },
+ "threads_text": {
+  "hook": 8,
+  "saveability": 8,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Easy question that invites replies; differs from the carousel prompts"
+ },
+ "reel1": {
+  "hook": 8,
+  "saveability": 9,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Pattern-interrupt hook, portrait writing clip, prompt about what future me will thank me for"
+ },
+ "reel2": {
+  "hook": 9,
+  "saveability": 8,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Relatable POV, two-clip cut, reassuring not guilt-based, send line at end"
+ },
+ "reel3": {
+  "hook": 9,
+  "saveability": 9,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Family legacy question for grandma, no book mention, no names"
+ },
+ "hook_types": {
+  "carousel": "curiosity",
+  "reel1": "pattern_interrupt",
+  "reel2": "relatable",
+  "reel3": "on_screen_short"
+ },
+ "checks": "7 slides = 7 alt texts; slides 1080x1350, story 1080x1920; caption 124 words, 5 hashtags, CTA and question; Reels 1080x1920, 10.0 s, h264+aac, under 2.3 MB",
+ "limits": "Reel frames could not be viewed (the workspace cannot reach Cloudinary); on-screen text and clip framing were checked from the transformation strings and Cloudinary's metadata only. Reel 2 and part of Reel 3 use centre-cropped 16:9 clips.",
+ "result": "pass"
+}

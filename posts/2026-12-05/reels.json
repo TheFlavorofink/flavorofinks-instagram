@@ -1,0 +1,67 @@
+[
+ {
+  "n": 1,
+  "slot": "09:00",
+  "pexels_query": "woman writing in journal by candlelight vertical",
+  "hook": "Close your apps. Open a page.",
+  "lines": [
+   "Tonight's prompt:",
+   "What did I do today",
+   "that future me will thank me for?"
+  ],
+  "cta": "Save this for tonight",
+  "caption": "Close your apps, open a page: tonight's journal prompt for women who need five quiet minutes 🕯️\nWhat did I do today that future me will thank me for?\n\nIt can be tiny. Drinking a glass of water. Leaving on time. Saying no kindly.\n\nSave this for tonight and send it to a friend who journals.\n\n#theflavorofinks #journalprompts #journaling #journalingforwomen",
+  "alt": "A cozy clip of a woman's hands writing in a journal by soft lamplight, with the words: Close your apps. Open a page. Tonight's prompt: What did I do today that future me will thank me for? Save this for tonight.",
+  "hook_type": "pattern_interrupt",
+  "music": "track_02",
+  "video_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796448239/flavorofinks/reels/2026-12-05-r1.mp4",
+  "pexels_ids": [
+   "7026689"
+  ],
+  "source": "stock"
+ },
+ {
+  "n": 2,
+  "slot": "11:00",
+  "pexels_query": "flipping blank notebook pages vertical / hands writing notebook cozy vertical",
+  "hook": "POV: you bought a journal in January",
+  "lines": [
+   "It's December.",
+   "Page one is still blank.",
+   "Start tonight. No catching up."
+  ],
+  "cta": "Send to your blank-page twin",
+  "caption": "POV: your January journal is still blank in December, and journaling for beginners feels too late 📖 It isn't.\n\nStart tonight. Write the date and one true sentence. That's a full entry, and there's nothing to catch up on.\n\nSend this to your blank-page twin.\n\n#theflavorofinks #journaling #journalingtips #journalingforwomen",
+  "alt": "Two quick clips, blank notebook pages and then hands writing, with the words: POV: you bought a journal in January. It's December. Page one is still blank. Start tonight. No catching up. Send to your blank-page twin.",
+  "hook_type": "relatable",
+  "music": "track_05",
+  "video_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796448248/flavorofinks/reels/2026-12-05-r2.mp4",
+  "pexels_ids": [
+   "6185249",
+   "9683617"
+  ],
+  "source": "stock"
+ },
+ {
+  "n": 3,
+  "slot": "13:00",
+  "pexels_query": "elderly woman hands looking at old photo album vertical",
+  "hook": "Write down your grandma's stories",
+  "lines": [
+   "Start with one question:",
+   "What did you love doing",
+   "when you were my age?"
+  ],
+  "cta": "Save this for your next visit",
+  "caption": "Questions to ask your grandma: start with this one 🤍\nWhat did you love doing when you were my age?\n\nThen write her answer down, in her own words. The little details are the treasure. It works for a mom, a dad or any older person you love, too.\n\nSave this for your next visit or call, and send it to someone who would ask it too.\n\n#theflavorofinks #familyhistory #journaling #journalingforwomen",
+  "alt": "A gentle clip of an older woman's hands turning the pages of an old photo album, with the words: Write down your grandma's stories. Start with one question: What did you love doing when you were my age? Save this for your next visit.",
+  "hook_type": "on_screen_short",
+  "music": "track_07",
+  "video_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796448258/flavorofinks/reels/2026-12-05-r3.mp4",
+  "pexels_ids": [
+   "7546133",
+   "7545824"
+  ],
+  "source": "stock"
+ }
+]
