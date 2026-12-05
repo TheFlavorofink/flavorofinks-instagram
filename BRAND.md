@@ -51,7 +51,7 @@ Signature elements on every post:
 
 ## Instagram and Threads profile (approved by the owner, 5 Dec 2026)
 - Look: ivory and navy editorial is the main brand look from 5 Dec 2026 (owner decision). Blush is mixed in sometimes (see "Two looks" above).
-- Profile picture (Instagram and Threads): brand/profile-v2/profile-photo-monogram-ivory.png (navy FI monogram, brass ring, ink drop on ivory).
+- Profile picture (Instagram and Threads), approved 5 Dec 2026: default brand/profile-v2/dp/dp-3-ink-drop.png (ivory ink drop on a brass open book, navy). Approved alternates: dp-1-nib-tree.png (brass nib growing a family tree) and dp-2-fi-monogram.png (navy FI on ivory).
 - Name line: "The Flavor of Inks | Family Journals".
 - Bio (version A): "Keep your family's story in your own hand ✍️ / 📖 Family Legacy Collection: 20 surname journals / 🕯️ A gentle prompt every day / ⬇️ Find your family name".
 - Category: Publisher. Links (up to 5): 1 Find your family name, 2 Free family question list, 3 Gentle journals for women, 4 Gifts, 5 Contact.
