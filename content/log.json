@@ -198,5 +198,93 @@
    "buffer_threads_post_id": "6b132c2a1925655da3c69a65"
   },
   "commit": "943bddb9ac2cdef5b120e2d32a1db57b216211b5"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "tips",
+  "pillar": "Journal ideas: writing about the people who shaped me",
+  "topic": "how to journal about the people who shaped you (31 Days of Gentle Journaling, Day 5)",
+  "challenge_day": 5,
+  "cover_hook": "The people who shaped you",
+  "hook_type": "curiosity",
+  "items": [
+   "Start with one moment",
+   "Look beyond family",
+   "Write what they showed you",
+   "Keep their exact words",
+   "Who shaped me in a small way they may never know about?"
+  ],
+  "book_id": null,
+  "note": "Saturday promo slot became tips: no live book in books.json and Family Story mentions are paused by the owner.",
+  "light_texts": {
+   "story": "What's one thing I'd love to do this weekend, simply because I enjoy it?",
+   "threads": "What's something I finished this week that nobody else noticed?"
+  },
+  "scheduled_for": "2026-12-05 America/New_York: 07:30 carousel, 09:00/11:00/13:00 Reels, 18:00 story + Threads text",
+  "buffer_post_id": "6b13a03d791eaf0af2545a10",
+  "buffer_threads_post_id": "6b13a03eeaa13026b6407a63",
+  "reels": [
+   {
+    "n": 1,
+    "slot": "09:00",
+    "source": "stock",
+    "pexels_ids": [
+     "7026689"
+    ],
+    "hook": "Close your apps. Open a page.",
+    "hook_type": "pattern_interrupt",
+    "prompt": "What did I do today that future me will thank me for?",
+    "music": "track_02",
+    "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796448239/flavorofinks/reels/2026-12-05-r1.mp4",
+    "buffer_instagram_post_id": "6b13a051553e4aa09ceec5ce",
+    "buffer_threads_post_id": "6b13a051553e4aa09ceec605"
+   },
+   {
+    "n": 2,
+    "slot": "11:00",
+    "source": "stock",
+    "pexels_ids": [
+     "6185249",
+     "9683617"
+    ],
+    "hook": "POV: you bought a journal in January",
+    "hook_type": "relatable",
+    "prompt": "Start tonight. No catching up.",
+    "music": "track_05",
+    "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796448248/flavorofinks/reels/2026-12-05-r2.mp4",
+    "buffer_instagram_post_id": "6b13a0527dfe7571aa2f697a",
+    "buffer_threads_post_id": "6b13a0537dfe7571aa2f69da"
+   },
+   {
+    "n": 3,
+    "slot": "13:00",
+    "source": "stock",
+    "pexels_ids": [
+     "7546133",
+     "7545824"
+    ],
+    "hook": "Write down your grandma's stories",
+    "hook_type": "on_screen_short",
+    "prompt": "What did you love doing when you were my age?",
+    "music": "track_07",
+    "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796448258/flavorofinks/reels/2026-12-05-r3.mp4",
+    "buffer_instagram_post_id": "6b13a053440ea31429632f1b",
+    "buffer_threads_post_id": "6b13a054a9e9f3efc0042a0e"
+   }
+  ],
+  "music_tracks": [
+   "track_02",
+   "track_05",
+   "track_07"
+  ],
+  "story": {
+   "slot": "18:00",
+   "buffer_instagram_post_id": "6b13a05beaa13026b6408123"
+  },
+  "threads_text": {
+   "slot": "18:00",
+   "buffer_threads_post_id": "6b13a05b7dfe7571aa2f6b3c"
+  },
+  "commit": "a42fa6e125da8cd2cf09d30677357ec3024b9b0b"
  }
 ]
