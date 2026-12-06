@@ -1,0 +1,12 @@
+{
+ "slots": ["18:00"],
+ "stories": [
+  {"kind": "note", "kicker": "Sunday evening", "title": "Ask them", "script": "this week", "note": "What was a Sunday like in your house when you were little?", "hint": "write their answer here", "lines": 3}
+ ],
+ "story_alt": [
+  "Sunday evening story with a family memory question on a taped note, to ask a parent or grandparent: What was a Sunday like in your house when you were little?"
+ ],
+ "threads": [
+  "A question to ask your mom, dad or grandparent this week 🤍\nWhat was your very first job, and what did you buy with your first paycheck?\n\nWrite their answer down in their own words. The small details are the ones you'll want later.\n\nWho would you ask first?"
+ ]
+}

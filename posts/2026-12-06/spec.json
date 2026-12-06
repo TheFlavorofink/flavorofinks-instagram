@@ -1,0 +1,25 @@
+{
+ "cover": {
+  "kicker": "31 days of gentle journaling",
+  "badge": "Day 6 / 31",
+  "title": "What week one",
+  "script": "gave you",
+  "sub": "5 gentle Sunday prompts to look back on your week, no grading allowed."
+ },
+ "slides": [
+  {"kind": "prompt", "text": "Which moment this week do I want to tell someone about?", "hint": "I keep thinking about..."},
+  {"kind": "prompt", "text": "What did this first week teach me about how I like to write?", "hint": "I write best when..."},
+  {"kind": "prompt", "text": "What did I say yes to this week that I'm glad about?", "hint": "I'm glad I said yes to..."},
+  {"kind": "prompt", "text": "What did I handle better than I expected this week?", "hint": "I handled it by..."},
+  {"kind": "prompt", "label": "This week's deep question", "text": "If this week were a chapter in my story, what would I call it?", "hint": "Chapter one: ..."}
+ ],
+ "cta": {
+  "title": "Save this for",
+  "script": "Sunday night",
+  "items": [
+   ["Save it", " for a slow Sunday page."],
+   ["Send it", " to the friend who needs a soft Sunday."],
+   ["Follow", " so you don't miss Day 7."]
+  ]
+ }
+}

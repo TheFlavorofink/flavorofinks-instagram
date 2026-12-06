@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-06",
+ "weekday": "Sunday",
+ "type": "prompts",
+ "pillar": "Weekly reflection & rest",
+ "topic": "looking back on week one (31 Days of Gentle Journaling, Day 6)",
+ "angle": "A gentle Sunday look back at the first week of the challenge: notice, don't grade. Deep question Sunday: the last prompt slide is this week's deep question and the caption's closing question.",
+ "hooks": ["What week one gave you", "Look back before Monday comes", "5 questions before Monday"],
+ "slide_count": 7,
+ "book_id": null,
+ "keywords": ["journal prompts", "weekly reflection", "journaling for women"],
+ "evening": null,
+ "story_idea": "Sunday Family Legacy note frame: ask a parent or grandparent what Sundays were like in their house when they were little",
+ "threads_text_idea": "Family Legacy question to ask a mom, dad or grandparent: their first job and what they bought with their first pay",
+ "challenge_day": 6,
+ "reels": [
+  {"n": 1, "style": "journal with me", "hook_type": "emotional", "idea": "Something to look forward to: a gentle prompt for tonight"},
+  {"n": 2, "style": "relatable POV, two-clip fast cut", "hook_type": "relatable", "idea": "POV: it's Sunday and Monday's already loud; write down what can wait until Monday"},
+  {"n": 3, "style": "family legacy memory", "hook_type": "share_bait", "idea": "Send this to whoever has grandma's recipes; ask which recipe their mom taught them and who taught her"}
+ ],
+ "carousel_hook_type": "curiosity",
+ "music_tracks": ["track_01", "track_04", "track_08"],
+ "notes": "Not Monday: no growth report. Current schedule overrides older text, so the Sunday story and Threads text carry Family Legacy questions (not the share frame or the deep question); the deep question lives on slide 6 and in the caption. Previous day used tracks 02, 05, 07. No book mentions."
+}

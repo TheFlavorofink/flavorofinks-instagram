@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-06",
+ "carousel": {
+  "hook": 8,
+  "saveability": 9,
+  "originality": 9,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Day 6 Sunday look-back; curiosity cover; deep question (chapter title) on slide 6 doubles as today's challenge; 5 hashtags total incl. #31gentledays in line 1"
+ },
+ "story": {
+  "hook": 8,
+  "saveability": 8,
+  "originality": 9,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Sunday Family Legacy note frame: what Sundays were like in their house; differs from all other questions today"
+ },
+ "threads_text": {
+  "hook": 8,
+  "saveability": 8,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Family Legacy question (first job and first paycheck), ends with an easy question; no hashtags"
+ },
+ "reel1": {
+  "hook": 8,
+  "saveability": 9,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Emotional hook, journal-with-me clip, gentle prompt about something to look forward to; differs from the carousel's look-back"
+ },
+ "reel2": {
+  "hook": 9,
+  "saveability": 8,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Relatable Sunday POV, two-clip cut (phone scroll to writing), send line to a 'Sunday twin'"
+ },
+ "reel3": {
+  "hook": 8,
+  "saveability": 9,
+  "originality": 9,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Share-bait family recipe question with a grandmother and child cooking; no book mention, no names"
+ },
+ "checks": "Caption 117 words, 5 hashtags, CTA and question present; 7 slides = 7 alt texts; slides 1080x1350, story 1080x1920; Reels 1080x1920, 10.0 s, h264+aac, under 3 MB; no prompt repeats (recent.py 365); no BRAND.md Never items."
+}
