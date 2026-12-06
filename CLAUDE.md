@@ -1,7 +1,7 @@
 # Daily run: The Flavor of Inks Instagram autopilot
 
-This repository publishes 10 posts a day, 5 to Instagram @theflavorofinks and 5 to Threads, through Buffer (New York time): ONE carousel, THREE Reels and ONE story (Threads: text). Reels differ from the carousel. See the CURRENT SCHEDULE at the top of PLAN.md and TEAM.md (it overrides older text):
-carousel 07:30, Reels 09:00 / 11:00 / 13:00 (stock footage with our original music, all automatic), story + Threads text 18:00. No evening carousel.
+This repository publishes 4 posts a day, 2 to Instagram @theflavorofinks and 2 to Threads, through Buffer (New York time): ONE carousel and ONE Reel. The other 6 of Buffer's 10 daily posts belong to the Family Story campaign (owner decision 2026-12-06). See the CURRENT SCHEDULE at the top of PLAN.md and TEAM.md (it overrides older text):
+carousel 07:30, Reel 09:00 (stock footage with our original music, automatic). Reels 2 and 3 and the 18:00 story + Threads text are paused.
 Monthly challenge files in content/ set the morning carousel's daily theme.
 When a run is started with "Run today's Instagram post", follow this runbook.
 
@@ -12,8 +12,8 @@ When a run is started with "Run today's Instagram post", follow this runbook.
    one session uses far less of the owner's Claude allowance, and the work and checks stay exactly the same.
    Before each role, re-read that role's section of TEAM.md and work strictly as that professional.
    1. Content Strategist → posts/<DATE>/brief.json
-   2. Copywriter → spec.json, caption.txt, threads.txt, alt_text.json (+ the same in evening/), light.json, reels.json (3 stock-footage Reels; reel.py animated Reels only as fallback; no evening/)
-   3. Graphic Designer → slide_N.jpg (+ evening/slide_N.jpg), story_1.jpg, reel.mp4, design_report.md
+   2. Copywriter → spec.json, caption.txt, threads.txt, alt_text.json, reels.json (1 stock-footage Reel; reel.py animated Reel only as fallback; no evening/)
+   3. Graphic Designer → slide_N.jpg, reel.mp4, design_report.md (no story while it is paused)
    4. Social Media Manager → quality gate (qa.json, every score ≥ 8), QA, push to GitHub, schedule all posts in Buffer (see TEAM.md), log
    Save the allowance:
    - Read BRAND.md, PLAN.md, TEAM.md and the month's challenge file once. Use `python3 recent.py` instead of reading the whole log.

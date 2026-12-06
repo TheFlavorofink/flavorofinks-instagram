@@ -1,9 +1,12 @@
-# CURRENT SCHEDULE (owner decision 2026-12-05, supersedes any older text below)
-Per day, on BOTH Instagram and Threads: 1 carousel, 3 Reels, 1 story (Threads: a text post) = 10 posts. NO evening carousel. New York times:
+# CURRENT SCHEDULE (owner decision 2026-12-06, supersedes any older text below)
+The owner split Buffer's 10 daily posts: 4 for this journaling autopilot, 6 for the Family Story surname-book campaign (run by hand from the project's campaign thread, not by this runbook).
+Autopilot per day, on BOTH Instagram and Threads: 1 carousel + 1 Reel = 4 posts. New York times:
 - 07:30 carousel (the challenge file's Day N/31), automatic. IST 18:00.
-- 09:00 Reel 1, 11:00 Reel 2, 13:00 Reel 3. IST 19:30, 21:30, 23:30. All three post AUTOMATICALLY on both apps (no reminders). MUSIC: the owner said "you choose", so every Reel gets one of 8 original
-  royalty-free tracks we own (Cloudinary public ids flavorofinks/music/track_01 ... track_08, 16 s each; sources in content/music/). Instagram's trending licensed audio cannot be attached by Buffer, so it is not used.
-- 18:00 story + Threads text, automatic (evening peak). IST 04:30. The story and Threads text should carry a Family Legacy memory question (see below) on 4 days a week.
+- 09:00 Reel 1 ("Journal with me"), automatic on both apps. IST 19:30.
+- Reel 2, Reel 3 and the 18:00 story + Threads text are PAUSED (owner decision 2026-12-06). Do not make or schedule them.
+- Campaign slots, NOT for the autopilot (New York): 11:00 Reel, 12:00 Threads text, 13:00 carousel, 16:00 Reel, 18:00 story, 19:00 Threads text.
+- Buffer free plan holds at most 10 scheduled posts: the autopilot schedules only its 4 for one day, never further ahead, and never deletes campaign posts.
+The Reel rules below now apply to Reel 1 only (Reel 2 and Reel 3 are paused).
 REELS ARE STOCK-FOOTAGE REELS, NOT carousel-to-video. Each Reel is a real free video clip edited to our niche. They must differ from the carousel and from each other:
 different topic, prompt, hook type (content/hooks.json) and clip.
   Reel 1 = "Journal with me / write this tonight": a clip of hands writing, tea, candle, cozy desk + a prompt.
@@ -24,7 +27,7 @@ Finding and editing clips (Social Media Manager; no shell downloads possible, ev
  4. Schedule: Instagram reel (schedulingType "automatic", mode "customScheduled", metadata.instagram {type "reel", shouldShareToFeed true}), text = caption; Threads: automatic, same video, caption without hashtags.
 FALLBACK per Reel (no usable clip, ingest or edit failed after one retry): make that Reel the animated style with `python3 reel.py` (posts/<DATE>, posts/<DATE>/reel2, posts/<DATE>/reel3 with their own reel.json) and post it automatically on both apps; say so in the summary.
 The old AI-clip Reel is retired. Family Legacy content now: Reel 3, plus the story and Threads text on 4 days a week; the carousel stays the daily challenge.
-The owner will tell us when book covers and Amazon links are ready; until then nothing promotes a Family Story book.
+The Family Story books are now promoted by the separate campaign (6 slots above). The autopilot itself still does not promote a Family Story book.
 
 # Content plan
 

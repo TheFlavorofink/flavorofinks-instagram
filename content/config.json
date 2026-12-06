@@ -10,12 +10,9 @@
   "_threads_note": "Confirmed 2026-11-30: this channel publishes to threads.com/@theflavorofinks (same account as the Instagram, renamed from thelittlethinkersclub). Buffer may still show the old channel name; that is expected.",
   "daily_slots_new_york": {
     "07:30": "carousel (Instagram + Threads, automatic)",
-    "09:00": "Reel 1 stock footage (Instagram reminder, Threads auto)",
-    "11:00": "Reel 2 stock footage (Instagram reminder, Threads auto)",
-    "13:00": "Reel 3 family-legacy stock footage (Instagram reminder, Threads auto)",
-    "18:00": "Instagram story + Threads text (automatic)"
+    "09:00": "Reel 1 stock footage (Instagram + Threads, automatic)"
   },
-  "buffer_free_plan_limit": "Max 10 scheduled posts at once. A full day is exactly 10 (Instagram 5, Threads 5), so schedule one day at a time and never more.",
+  "buffer_free_plan_limit": "Max 10 scheduled posts at once. Owner split 2026-12-06: autopilot 4 a day (Instagram 2, Threads 2), Family Story campaign 6. Schedule one day at a time and never more.",
   "reel_days": [
     "Monday",
     "Tuesday",
@@ -27,5 +24,13 @@
   ],
   "reel_slot_new_york": "11:00",
   "cloudinary_reel_folder": "flavorofinks/reels",
-  "growth_goal": "30-day sprint from 2026-12-02, start under 50 followers. Reels-heavy organic, no ad spend. Target is ambitious; never buy followers."
+  "growth_goal": "30-day sprint from 2026-12-02, start under 50 followers. Reels-heavy organic, no ad spend. Target is ambitious; never buy followers.",
+  "campaign_slots_new_york": {
+    "11:00": "Family Story Reel",
+    "12:00": "Family Story Threads text",
+    "13:00": "Family Story carousel",
+    "16:00": "Family Story Reel",
+    "18:00": "Family Story story",
+    "19:00": "Family Story Threads text"
+  }
 }
