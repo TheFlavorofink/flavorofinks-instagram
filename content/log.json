@@ -286,5 +286,96 @@
    "buffer_threads_post_id": "6b13a05b7dfe7571aa2f6b3c"
   },
   "commit": "a42fa6e125da8cd2cf09d30677357ec3024b9b0b"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "prompts",
+  "pillar": "Weekly reflection & rest",
+  "topic": "looking back on week one (31 Days of Gentle Journaling, Day 6)",
+  "challenge_day": 6,
+  "cover_hook": "What week one gave you",
+  "hook_type": "curiosity",
+  "items": [
+   "Which moment this week do I want to tell someone about?",
+   "What did this first week teach me about how I like to write?",
+   "What did I say yes to this week that I'm glad about?",
+   "What did I handle better than I expected this week?",
+   "If this week were a chapter in my story, what would I call it?"
+  ],
+  "book_id": null,
+  "deep_question": "If this week were a chapter in my story, what would I call it?",
+  "light_texts": [
+   "Story (Family Legacy): What was a Sunday like in your house when you were little?",
+   "Threads (Family Legacy): What was your very first job, and what did you buy with your first paycheck?"
+  ],
+  "light_hook_types": {
+   "story": "question_comment",
+   "threads": "question_comment"
+  },
+  "scheduled_for": "2026-12-06 America/New_York: 07:30 carousel, 09:00/11:00/13:00 Reels, 18:00 story + Threads text",
+  "buffer_post_id": "6b14f1948f3fff7d72c0598e",
+  "buffer_threads_post_id": "6b14f1941c202fc1dc57b373",
+  "reels": [
+   {
+    "n": 1,
+    "slot": "09:00",
+    "source": "stock",
+    "pexels_ids": [
+     "5173824"
+    ],
+    "hook": "You deserve something to look forward to",
+    "hook_type": "emotional",
+    "prompt": "What small thing am I looking forward to?",
+    "music": "track_01",
+    "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796534592/flavorofinks/reels/2026-12-06-r1.mp4",
+    "buffer_instagram_post_id": "6b14f1a76f7991d6c515c89c",
+    "buffer_threads_post_id": "6b14f1a88f3fff7d72c0624e"
+   },
+   {
+    "n": 2,
+    "slot": "11:00",
+    "source": "stock",
+    "pexels_ids": [
+     "6031850",
+     "9683116"
+    ],
+    "hook": "POV: Monday is already in your head",
+    "hook_type": "relatable",
+    "prompt": "Write what can wait until Monday.",
+    "music": "track_04",
+    "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796534615/flavorofinks/reels/2026-12-06-r2.mp4",
+    "buffer_instagram_post_id": "6b14f1a81835e1e9e91ba3a2",
+    "buffer_threads_post_id": "6b14f1a91c202fc1dc57b846"
+   },
+   {
+    "n": 3,
+    "slot": "13:00",
+    "source": "stock",
+    "pexels_ids": [
+     "8308764"
+    ],
+    "hook": "Send this to the family recipe keeper",
+    "hook_type": "share_bait",
+    "prompt": "Which recipe did your mom teach you, and who taught her?",
+    "music": "track_08",
+    "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796534599/flavorofinks/reels/2026-12-06-r3.mp4",
+    "buffer_instagram_post_id": "6b14f1aa6f7991d6c515c9c8",
+    "buffer_threads_post_id": "6b14f1aab4760ec00e4acfa4"
+   }
+  ],
+  "music_tracks": [
+   "track_01",
+   "track_04",
+   "track_08"
+  ],
+  "story": {
+   "slot": "18:00",
+   "buffer_instagram_post_id": "6b14f1b0917a597feb8ec403"
+  },
+  "threads_text": {
+   "slot": "18:00",
+   "buffer_threads_post_id": "6b14f1b11c202fc1dc57c175"
+  },
+  "commit": "64229ef31ef8fd30461fb3328b7769f10bd2c267"
  }
 ]
