@@ -139,12 +139,12 @@ for i, s in enumerate(slides, 1):
 SW, SH = 1080, 1920
 c = Image.new("RGB", (SW, SH), IVORY); d = ImageDraw.Draw(c)
 y = 230
-f = SANS(28, 500); k = " ".join("NEW ON AMAZON")
+f = SANS(28, 500); k = " ".join("A CHRISTMAS GIFT FOR MOM & DAD")
 d.text(((SW - d.textlength(k, font=f)) / 2, y), k, font=f, fill=BRASS); y += 80
 y = ctext(d, y, "Before they were Mom & Dad", SERIF(80, 500), NAVY, SW, 960)
 y = ctext(d, y + 10, "Two guided journals for the stories only they can tell.", ITAL(46, 500), NAVY, SW, 900, 1.25)
 paste_photo(c, img(P["pair"]).crop((0, 0, 760, 720)), 900, y + 60)
-ctext(d, 1560, "Paperback · 176 pages · tap the link", SANS(32, 300), NAVY, SW, 900)
+ctext(d, 1560, "Printable PDF $14.99 · tap the link", SANS(32, 300), NAVY, SW, 900)
 c.save(os.path.join(OUT, "story.jpg"), quality=92)
 
 # ---------- Reel frames 1080x1920 ----------
