@@ -1,0 +1,8 @@
+{
+ "date": "2026-12-07",
+ "carousel": {"hook": 8, "saveability": 9, "originality": 8, "voice": 9, "accuracy": 10,
+  "notes": "Contrarian cover (intentions, not to-do lists) for a Monday reset; 5 fresh first-person prompts; today's challenge on slide 6; caption opens with Day 7/31 + keyword, 5 hashtags incl. #31gentledays, ends with a one-word question"},
+ "reel1": {"hook": 9, "saveability": 8, "originality": 8, "voice": 9, "accuracy": 10,
+  "notes": "Relatable POV hook (last week's best mechanism), coffee + writing clip, prompt 'one thing I'll do just for me today' differs from the carousel and yesterday's Reels; save line at the end"},
+ "checks": "Caption 128 words, 5 hashtags, 2 emojis, CTA and question present; Threads 442 chars, no hashtags; 7 slides = 7 alt texts, all 1080x1350; Reel 1080x1920, 10.0 s, h264+aac, 1.65 MB; Reel caption 70 words, 4 hashtags; no prompt repeats (recent.py); no BRAND.md Never items; no book mentions. Story, Threads text and Reels 2-3 paused per CURRENT SCHEDULE."
+}

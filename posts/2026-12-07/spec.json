@@ -1,0 +1,25 @@
+{
+ "cover": {
+  "kicker": "31 days of gentle journaling",
+  "badge": "Day 7 / 31",
+  "title": "Intentions, not",
+  "script": "to-do lists",
+  "sub": "5 gentle Monday prompts to decide how you want this week to feel."
+ },
+ "slides": [
+  {"kind": "prompt", "text": "How do I want to feel by Friday evening?", "hint": "By Friday, I'd love to feel..."},
+  {"kind": "prompt", "text": "What can I let be good enough this week?", "hint": "It's okay if ... is just okay."},
+  {"kind": "prompt", "text": "Which small daily moment could I keep just for me?", "hint": "Every day, I'll keep..."},
+  {"kind": "prompt", "text": "Where could I leave a little empty space in my week?", "hint": "I'll leave ... unplanned."},
+  {"kind": "prompt", "label": "Today's challenge", "text": "What is my one gentle intention for this week?", "hint": "This week, I intend to..."}
+ ],
+ "cta": {
+  "title": "Save this for",
+  "script": "Monday",
+  "items": [
+   ["Save it", " for your Monday page."],
+   ["Send it", " to the friend who plans everyone's week."],
+   ["Follow", " so you don't miss Day 8."]
+  ]
+ }
+}
