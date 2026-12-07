@@ -377,5 +377,50 @@
    "buffer_threads_post_id": "6b14f1b11c202fc1dc57c175"
   },
   "commit": "64229ef31ef8fd30461fb3328b7769f10bd2c267"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "prompts",
+  "pillar": "Monday reset: intentions, fresh starts, gentle planning",
+  "topic": "gentle intentions for the week (31 Days of Gentle Journaling, Day 7)",
+  "challenge_day": 7,
+  "cover_hook": "Intentions, not to-do lists",
+  "hook_type": "contrarian",
+  "book_id": null,
+  "items": [
+   "How do I want to feel by Friday evening?",
+   "What can I let be good enough this week?",
+   "Which small daily moment could I keep just for me?",
+   "Where could I leave a little empty space in my week?",
+   "What is my one gentle intention for this week?"
+  ],
+  "light_texts": [
+   "POV: you made everyone's coffee but yours / What's one thing I'll do just for me today?"
+  ],
+  "scheduled_for": "2026-12-07 America/New_York: 07:30 carousel, 09:00 Reel 1 (Instagram + Threads); Reels 2-3, story and Threads text paused per CURRENT SCHEDULE",
+  "buffer_post_id": "6b16427f78e96a263b92ae6a",
+  "buffer_threads_post_id": "6b16428004a536d7b1a88869",
+  "reels": [
+   {
+    "n": 1,
+    "slot": "09:00",
+    "source": "stock",
+    "pexels_ids": [
+     "8639847"
+    ],
+    "hook": "POV: you made everyone's coffee but yours",
+    "hook_type": "relatable",
+    "prompt": "What's one thing I'll do just for me today?",
+    "music": "track_05",
+    "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796620873/flavorofinks/reels/2026-12-07-r1.mp4",
+    "buffer_instagram_post_id": "6b1642811c7bb424031bd370",
+    "buffer_threads_post_id": "6b16428266486dea50a19ae0"
+   }
+  ],
+  "music_tracks": [
+   "track_05"
+  ],
+  "weekly_report": "content/reports/2026-12-07.md",
+  "commit": "8992f5bffc29fe2dd0aef5e997c41cec795112e0"
  }
 ]
