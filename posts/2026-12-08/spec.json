@@ -1,0 +1,11 @@
+{
+  "cover": {"kicker": "31 days of gentle journaling", "badge": "Day 8 / 31", "title": "Full head? Try a", "script": "brain dump", "sub": "The 5-minute page for when your mind won't stop listing things."},
+  "slides": [
+    {"kind": "tip", "title": "Set a 5-minute timer", "text": "A timer gives the page an edge. You only have to keep writing until it rings, so starting feels small.", "try": "Set a timer for 5 minutes, then begin."},
+    {"kind": "tip", "title": "Write it all down", "text": "To-dos, worries, half-ideas, the thing you forgot to buy. Don't sort or fix anything yet. Just let it out.", "try": "Keep your pen moving, even if it's \"I don't know\"."},
+    {"kind": "tip", "title": "Circle what matters", "text": "When the timer rings, read it back slowly. Circle the one or two things that truly need you this week.", "try": "Circle no more than three things."},
+    {"kind": "tip", "title": "One tiny next step", "text": "Beside one circled item, write the smallest next step. A full head feels lighter once something has a plan.", "try": "Make it tiny, like \"reply to one email\"."},
+    {"kind": "prompt", "label": "Today's challenge", "text": "What is taking up the most space in my mind today?", "hint": "Right now my head is full of..."}
+  ],
+  "cta": {"title": "Save this for", "script": "busy nights", "items": [["Save it", " for the next time your head feels full."], ["Send it", " to a friend whose mind never switches off."], ["Follow", " so you don't miss Day 9."]]}
+}

@@ -1,0 +1,8 @@
+{
+ "date": "2026-12-08",
+ "carousel": {"hook": 8, "saveability": 9, "originality": 8, "voice": 9, "accuracy": 10,
+  "notes": "Curiosity tip cover (Full head? Try a brain dump) that the 4 tips deliver: timer, write it all, circle what matters, one tiny next step; today's challenge on slide 6; caption opens with Day 8/31 + keyword (brain dump journal), 5 hashtags incl. #31gentledays, ends with a one-word question"},
+ "reel1": {"hook": 8, "saveability": 8, "originality": 9, "voice": 9, "accuracy": 10,
+  "notes": "Story hook type (not used in the last 5 days), native portrait clip of a hand writing at a desk, seasonal-ritual prompt 'What made today feel a little like December?' differs from the carousel and past prompts; save line at the end"},
+ "checks": "Caption 141 words, 5 unique hashtags, 2 emojis, CTA and question present; Threads 455 chars, no hashtags; 7 slides = 7 alt texts, all 1080x1350; Reel 1080x1920, 10.0 s, h264+aac, 1.25 MB; Reel caption 63 words, 4 hashtags; no prompt repeats (recent.py 365); no BRAND.md Never items; no book mentions. Story, Threads text and Reels 2-3 paused per CURRENT SCHEDULE."
+}
