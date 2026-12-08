@@ -422,5 +422,49 @@
   ],
   "weekly_report": "content/reports/2026-12-07.md",
   "commit": "8992f5bffc29fe2dd0aef5e997c41cec795112e0"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "tips",
+  "pillar": "How to journal: starting, habits, methods, beating the blank page",
+  "topic": "the 5-minute brain dump: how to clear a full mind onto one page (31 Days of Gentle Journaling, Day 8)",
+  "challenge_day": 8,
+  "cover_hook": "Full head? Try a brain dump",
+  "hook_type": "curiosity",
+  "book_id": null,
+  "items": [
+   "Set a 5-minute timer",
+   "Write it all down",
+   "Circle what matters",
+   "One tiny next step",
+   "What is taking up the most space in my mind today?"
+  ],
+  "light_texts": [
+   "Tea's warm. House is quiet. Write this. / What made today feel a little like December?"
+  ],
+  "scheduled_for": "2026-12-08 America/New_York: 07:30 carousel, 09:00 Reel 1 (Instagram + Threads); Reels 2-3, story and Threads text paused per CURRENT SCHEDULE",
+  "buffer_post_id": "6b1793f68f7a00e624f9acb5",
+  "buffer_threads_post_id": "6b1793f72b7208a7614ca937",
+  "reels": [
+   {
+    "n": 1,
+    "slot": "09:00",
+    "source": "stock",
+    "pexels_ids": [
+     "34993447"
+    ],
+    "hook": "Tea's warm. House is quiet. Write this.",
+    "hook_type": "story",
+    "prompt": "What made today feel a little like December?",
+    "music": "track_03",
+    "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796707256/flavorofinks/reels/2026-12-08-r1.mp4",
+    "buffer_instagram_post_id": "6b1793f9b0e92e6cb1c74561",
+    "buffer_threads_post_id": "6b1793fa633bd0885bb69897"
+   }
+  ],
+  "music_tracks": [
+   "track_03"
+  ],
+  "commit": "1745a961aebb561e9cab9825c08a65966475c807"
  }
 ]
