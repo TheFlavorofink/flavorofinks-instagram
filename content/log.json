@@ -466,5 +466,49 @@
    "track_03"
   ],
   "commit": "1745a961aebb561e9cab9825c08a65966475c807"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "prompts",
+  "pillar": "Self-love & confidence",
+  "topic": "being kind to myself (31 Days of Gentle Journaling, Day 9)",
+  "challenge_day": 9,
+  "cover_hook": "Go a little easier on yourself",
+  "hook_type": "emotional",
+  "book_id": null,
+  "items": [
+   "Where have I been asking too much of myself lately?",
+   "What would being on my own side look like this week?",
+   "Which comfort have I been saving for “later” that I could enjoy now?",
+   "Which of my own rules could use a little softening?",
+   "What is one kind thing I can do for myself before today ends?"
+  ],
+  "light_texts": [
+   "Phone down. One line before bed. / What made me laugh today, and who was with me?"
+  ],
+  "scheduled_for": "2026-12-09 America/New_York: 07:30 carousel, 09:00 Reel 1 (Instagram + Threads); Reels 2-3, story and Threads text paused per CURRENT SCHEDULE",
+  "buffer_post_id": "6b18e5716c8b830c75001f7e",
+  "buffer_threads_post_id": "6b18e582e1411cd0877c8de4",
+  "reels": [
+   {
+    "n": 1,
+    "slot": "09:00",
+    "source": "stock",
+    "pexels_ids": [
+     "32421244"
+    ],
+    "hook": "Phone down. One line before bed.",
+    "hook_type": "pattern_interrupt",
+    "prompt": "What made me laugh today, and who was with me?",
+    "music": "track_06",
+    "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796793656/flavorofinks/reels/2026-12-09-r1.mp4",
+    "buffer_instagram_post_id": "6b18e583ee4647a4ea5ec752",
+    "buffer_threads_post_id": "6b18e5849deff8d778ede3ee"
+   }
+  ],
+  "music_tracks": [
+   "track_06"
+  ],
+  "commit": "123e679457f9c4101087604e3796dae8894df1e5"
  }
 ]
