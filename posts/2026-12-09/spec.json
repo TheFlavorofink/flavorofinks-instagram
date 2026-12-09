@@ -1,0 +1,55 @@
+{
+ "cover": {
+  "kicker": "31 days of gentle journaling",
+  "badge": "Day 9 / 31",
+  "title": "Go a little easier",
+  "script": "on yourself",
+  "sub": "5 gentle prompts for the days you're the hardest on yourself."
+ },
+ "slides": [
+  {
+   "kind": "prompt",
+   "text": "Where have I been asking too much of myself lately?",
+   "hint": "Lately I've been expecting..."
+  },
+  {
+   "kind": "prompt",
+   "text": "What would being on my own side look like this week?",
+   "hint": "Being on my side means..."
+  },
+  {
+   "kind": "prompt",
+   "text": "Which comfort have I been saving for “later” that I could enjoy now?",
+   "hint": "I've been saving ... for later."
+  },
+  {
+   "kind": "prompt",
+   "text": "Which of my own rules could use a little softening?",
+   "hint": "I could go easier on..."
+  },
+  {
+   "kind": "prompt",
+   "label": "Today's challenge",
+   "text": "What is one kind thing I can do for myself before today ends?",
+   "hint": "Before bed, I'll..."
+  }
+ ],
+ "cta": {
+  "title": "Save this for",
+  "script": "hard days",
+  "items": [
+   [
+    "Save it",
+    " for the days you're hard on yourself."
+   ],
+   [
+    "Send it",
+    " to the friend who's kind to everyone else."
+   ],
+   [
+    "Follow",
+    " so you don't miss Day 10."
+   ]
+  ]
+ }
+}

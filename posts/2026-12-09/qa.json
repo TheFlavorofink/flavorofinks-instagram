@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-09",
+ "carousel": {
+  "hook": 8,
+  "saveability": 9,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Emotional cover (Go a little easier / on yourself) for Day 9 'Being kind to myself'; 4 fresh self-kindness prompts + today's challenge on slide 6; avoided 2026-12-02 'kind words to myself' and 2026-12-07 'good enough' prompts; caption opens with Day 9/31 + keyword (self-love journal prompts), 5 hashtags incl. #31gentledays, ends with a one-word question"
+ },
+ "reel1": {
+  "hook": 8,
+  "saveability": 8,
+  "originality": 9,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Pattern-interrupt hook (Phone down. One line before bed.), native portrait clip of a hand writing at a desk, light laughter prompt different from the carousel and all past prompts (first draft repeated 2026-12-04 'Who made my day a little easier?' and was rewritten); send line at the end"
+ },
+ "checks": "Caption 131 words, 5 unique hashtags, 2 emojis, CTA and question present; Threads 478 chars, no hashtags; 7 slides = 7 alt texts, all 1080x1350; Reel 1080x1920, 10.0 s, h264+aac, 1.1 MB, track 06; Reel caption 74 words, 4 hashtags; no prompt repeats (recent.py 365); no BRAND.md Never items; no book mentions. Story, Threads text and Reels 2-3 paused per CURRENT SCHEDULE."
+}
