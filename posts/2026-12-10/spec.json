@@ -1,0 +1,11 @@
+{
+  "cover": {"kicker": "31 days of gentle journaling", "badge": "Day 10 / 31", "title": "Photos miss the", "script": "best part", "sub": "4 simple ways to write a moment down so it stays with you."},
+  "slides": [
+    {"kind": "tip", "title": "Write it the same day", "text": "Details fade fast. A few lines tonight will hold more than a long page next month, so catch it while it's warm.", "try": "Before bed, jot three words: who, where, what."},
+    {"kind": "tip", "title": "Tell a photo's story", "text": "Pick one photo from this week and write what the camera missed: the joke just before, the cold air, who was just out of frame.", "try": "Choose one photo on your phone and tell its story."},
+    {"kind": "tip", "title": "Note the ordinary details", "text": "The date, the weather, what you wore, the song in the car. They seem boring now and turn precious later.", "try": "Add today's date and the weather to your page."},
+    {"kind": "tip", "title": "Tape in a keepsake", "text": "A ticket stub, a receipt, a pressed leaf, a note in someone's handwriting. One small thing turns a page into a time capsule.", "try": "Tape in one small thing from this week."},
+    {"kind": "prompt", "label": "Today's challenge", "text": "If I could keep one moment from this week in a jar, which would I choose?", "hint": "I'd keep the moment when..."}
+  ],
+  "cta": {"title": "Save this for", "script": "quiet nights", "items": [["Save it", " for the next moment you want to keep."], ["Send it", " to the friend who takes all the photos."], ["Follow", " so you don't miss Day 11."]]}
+}

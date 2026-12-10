@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-10",
+ "carousel": {
+  "hook": 8,
+  "saveability": 9,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Unexpected-truth tip cover (Photos miss the best part) delivered by 4 fresh memory-keeping tips: same day, a photo's story, ordinary details, a taped keepsake; jar prompt as today's challenge on slide 6; slide 3 title shortened to one line; caption opens with Day 10/31 + keyword (memory keeping journal), 5 hashtags incl. #31gentledays, send line to the friend who takes all the photos"
+ },
+ "reel1": {
+  "hook": 8,
+  "saveability": 8,
+  "originality": 9,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Question_comment hook (not used in the last 5 days) on a native portrait clip of hands writing in a notebook; hobby prompt differs from the carousel and every past prompt; no guilt (could, not should); save + one-word comment line at the end"
+ },
+ "checks": "Caption 138 words, 5 unique hashtags, 2 emojis, CTA and question present; Threads 447 chars, no hashtags; 7 slides = 7 alt texts, all 1080x1350; Reel 1080x1920, 10.0 s, h264+aac, 0.8 MB; Reel caption 94 words, 4 hashtags; no prompt or tip repeats (recent.py 365); no BRAND.md Never items; no book mentions. Story, Threads text and Reels 2-3 paused per CURRENT SCHEDULE."
+}
