@@ -29,9 +29,9 @@
    ]
   },
   "light_texts": [
-   "Morning journal prompt 🌸\nWhat would make today feel gentle, even if it's busy?\n\nWrite one line before you open your messages.",
+   "Morning journal prompt \ud83c\udf38\nWhat would make today feel gentle, even if it's busy?\n\nWrite one line before you open your messages.",
    "A small journaling tip for December: you don't need a new notebook or a perfect quiet evening. Five honest minutes with whatever paper you have still counts.\n\nWhen do you like to write: morning or night?",
-   "Before you sleep tonight: what's one thing you're ready to leave behind in 2026? 🤍\n\nNo need to explain. One word is enough."
+   "Before you sleep tonight: what's one thing you're ready to leave behind in 2026? \ud83e\udd0d\n\nNo need to explain. One word is enough."
   ]
  },
  {
@@ -65,9 +65,9 @@
    ]
   },
   "light_texts": [
-   "Morning journal prompt 🌸\nWhat's one small thing I'm bringing with me into December?\n\nDay 1 of our 31 days of gentle journaling. One line is enough.",
+   "Morning journal prompt \ud83c\udf38\nWhat's one small thing I'm bringing with me into December?\n\nDay 1 of our 31 days of gentle journaling. One line is enough.",
    "A gentle journaling tip: keep your journal where you'll see it. On your pillow, next to the kettle, beside your keys. A notebook you can see is a notebook you'll open.\n\nWhere does your journal live?",
-   "Before you sleep tonight: which moment today felt most like you? 🤍\n\nA few words is plenty."
+   "Before you sleep tonight: which moment today felt most like you? \ud83e\udd0d\n\nA few words is plenty."
   ],
   "reel": null,
   "commit": "a71266613fd62ff9c0037b38bdb59b3426ca1fe5"
@@ -109,7 +109,7 @@
    ]
   },
   "light_texts": [
-   "The other half of today's question 🤍\nWhat's one thing I'd like a little less of this December?\n\nA plan, a habit, a yes I don't really mean. Name it in one line. Nothing has to change yet."
+   "The other half of today's question \ud83e\udd0d\nWhat's one thing I'd like a little less of this December?\n\nA plan, a habit, a yes I don't really mean. Name it in one line. Nothing has to change yet."
   ],
   "reel": {
    "style": "journal_with_me",
@@ -479,7 +479,7 @@
   "items": [
    "Where have I been asking too much of myself lately?",
    "What would being on my own side look like this week?",
-   "Which comfort have I been saving for “later” that I could enjoy now?",
+   "Which comfort have I been saving for \u201clater\u201d that I could enjoy now?",
    "Which of my own rules could use a little softening?",
    "What is one kind thing I can do for myself before today ends?"
   ],
@@ -510,5 +510,49 @@
    "track_06"
   ],
   "commit": "123e679457f9c4101087604e3796dae8894df1e5"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "tips",
+  "pillar": "Journal ideas: layouts, lists, trackers, creative techniques",
+  "topic": "memory keeping: how to write down a moment so it stays (31 Days of Gentle Journaling, Day 10)",
+  "challenge_day": 10,
+  "cover_hook": "Photos miss the best part",
+  "hook_type": "unexpected_truth",
+  "book_id": null,
+  "items": [
+   "Write it the same day",
+   "Tell a photo's story",
+   "Note the ordinary details",
+   "Tape in a keepsake",
+   "If I could keep one moment from this week in a jar, which would I choose?"
+  ],
+  "light_texts": [
+   "Which hobby did you quietly give up? / Which hobby did I quietly give up, what did it give me, and could I make room for it again?"
+  ],
+  "scheduled_for": "2026-12-10 America/New_York: 07:30 carousel, 09:00 Reel 1 (Instagram + Threads); Reels 2-3, story and Threads text paused per CURRENT SCHEDULE",
+  "buffer_post_id": "6b1a3732563a660e279d0fa6",
+  "buffer_threads_post_id": "6b1a3733c0e3979f17c9283c",
+  "reels": [
+   {
+    "n": 1,
+    "slot": "09:00",
+    "source": "stock",
+    "pexels_ids": [
+     "5191393"
+    ],
+    "hook": "Which hobby did you quietly give up?",
+    "hook_type": "question_comment",
+    "prompt": "Which hobby did I quietly give up, what did it give me, and could I make room for it again?",
+    "music": "track_07",
+    "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1796880108/flavorofinks/reels/2026-12-10-r1.mp4",
+    "buffer_instagram_post_id": "6b1a373b263843d08b418e90",
+    "buffer_threads_post_id": "6b1a373ceaf8fcd7aca75e30"
+   }
+  ],
+  "music_tracks": [
+   "track_07"
+  ],
+  "commit": "c58059fb42e3c9ececd26f463a8ff22468f406b7"
  }
 ]
