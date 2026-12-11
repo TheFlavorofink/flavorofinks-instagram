@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-11",
+ "carousel": {
+  "hook": 8,
+  "saveability": 9,
+  "originality": 8,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Question cover (Who made 2026 / brighter?) for Day 11 'The people who made my year'. Four fresh people-gratitude prompts, plus today's thank-you challenge on slide 6. Checked against 2026-12-04 'Who made my day a little easier?' and the 2026-12-05 'people who shaped me' prompts with no overlap. Caption opens with Day 11/31 and the keyword (gratitude journal prompts), uses 5 hashtags including #31gentledays, and ends with a one-initial question. CTA asks readers to send it to a specific person."
+ },
+ "reel1": {
+  "hook": 8,
+  "saveability": 8,
+  "originality": 9,
+  "voice": 9,
+  "accuracy": 10,
+  "notes": "Contrarian hook (Your 'silly' wish isn't silly) on a native portrait clip of a hand writing. The self-worth prompt differs from the carousel and from all past prompts. My first Reel idea (skip the gratitude list) repeated the Day 4 'gratitude without pressure' angle, so I replaced it. Ends with a share line to a specific friend."
+ },
+ "checks": "Caption 125 words, 5 unique hashtags, 2 emojis, CTA and question present. Threads carousel text 480 chars, no hashtags, different opening and wording from Instagram. 7 slides = 7 alt texts, all 1080x1350. Reel 1080x1920, 9.95 s, h264+aac, 1.6 MB, track 02. Reel caption 86 words, 4 hashtags. Reel Threads caption written separately, no hashtags. No prompt repeats (recent.py 365), no BRAND.md Never items, no book mentions. Story, Threads text and Reels 2-3 are paused per CURRENT SCHEDULE."
+}
