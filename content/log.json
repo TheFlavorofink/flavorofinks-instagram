@@ -29,9 +29,9 @@
    ]
   },
   "light_texts": [
-   "Morning journal prompt 🌸\nWhat would make today feel gentle, even if it's busy?\n\nWrite one line before you open your messages.",
+   "Morning journal prompt \ud83c\udf38\nWhat would make today feel gentle, even if it's busy?\n\nWrite one line before you open your messages.",
    "A small journaling tip for December: you don't need a new notebook or a perfect quiet evening. Five honest minutes with whatever paper you have still counts.\n\nWhen do you like to write: morning or night?",
-   "Before you sleep tonight: what's one thing you're ready to leave behind in 2026? 🤍\n\nNo need to explain. One word is enough."
+   "Before you sleep tonight: what's one thing you're ready to leave behind in 2026? \ud83e\udd0d\n\nNo need to explain. One word is enough."
   ]
  },
  {
@@ -65,9 +65,9 @@
    ]
   },
   "light_texts": [
-   "Morning journal prompt 🌸\nWhat's one small thing I'm bringing with me into December?\n\nDay 1 of our 31 days of gentle journaling. One line is enough.",
+   "Morning journal prompt \ud83c\udf38\nWhat's one small thing I'm bringing with me into December?\n\nDay 1 of our 31 days of gentle journaling. One line is enough.",
    "A gentle journaling tip: keep your journal where you'll see it. On your pillow, next to the kettle, beside your keys. A notebook you can see is a notebook you'll open.\n\nWhere does your journal live?",
-   "Before you sleep tonight: which moment today felt most like you? 🤍\n\nA few words is plenty."
+   "Before you sleep tonight: which moment today felt most like you? \ud83e\udd0d\n\nA few words is plenty."
   ],
   "reel": null,
   "commit": "a71266613fd62ff9c0037b38bdb59b3426ca1fe5"
@@ -109,7 +109,7 @@
    ]
   },
   "light_texts": [
-   "The other half of today's question 🤍\nWhat's one thing I'd like a little less of this December?\n\nA plan, a habit, a yes I don't really mean. Name it in one line. Nothing has to change yet."
+   "The other half of today's question \ud83e\udd0d\nWhat's one thing I'd like a little less of this December?\n\nA plan, a habit, a yes I don't really mean. Name it in one line. Nothing has to change yet."
   ],
   "reel": {
    "style": "journal_with_me",
@@ -479,7 +479,7 @@
   "items": [
    "Where have I been asking too much of myself lately?",
    "What would being on my own side look like this week?",
-   "Which comfort have I been saving for “later” that I could enjoy now?",
+   "Which comfort have I been saving for \u201clater\u201d that I could enjoy now?",
    "Which of my own rules could use a little softening?",
    "What is one kind thing I can do for myself before today ends?"
   ],
@@ -572,7 +572,7 @@
    "Who deserves a thank-you from me before the year ends, and what will I say?"
   ],
   "light_texts": [
-   "Your “silly” wish isn't silly / What do I want that I keep calling silly?"
+   "Your \u201csilly\u201d wish isn't silly / What do I want that I keep calling silly?"
   ],
   "scheduled_for": "2026-12-11 America/New_York: 07:30 carousel, 09:00 Reel 1 (Instagram + Threads); Reels 2-3, story and Threads text paused per CURRENT SCHEDULE",
   "buffer_post_id": "6b1b8907f8a960ad80ec47d8",
@@ -585,7 +585,7 @@
     "pexels_ids": [
      "8141345"
     ],
-    "hook": "Your “silly” wish isn't silly",
+    "hook": "Your \u201csilly\u201d wish isn't silly",
     "hook_type": "contrarian",
     "prompt": "What do I want that I keep calling silly?",
     "music": "track_02",
@@ -599,5 +599,52 @@
   ],
   "competitor_check": "posts/2026-12-11/competitors.md (search-result titles only; page fetching blocked this run)",
   "commit": "667e9b5d80c0e72557095e590d6cbb0646baf2c8"
+ },
+ {
+  "date": "2026-12-12",
+  "type": "tips",
+  "pillar": "Journal ideas: writing down your own stories to pass down",
+  "topic": "how to write down the stories worth passing down (31 Days of Gentle Journaling, Day 12)",
+  "challenge_day": 12,
+  "cover_hook": "The stories only you can tell",
+  "hook_type": "curiosity",
+  "book_id": null,
+  "items": [
+   "Write it like you'd tell it",
+   "Keep your own words",
+   "Small stories count",
+   "Say why it stayed",
+   "Which small story from my life would I love someone to still be telling one day?"
+  ],
+  "note": "Saturday promo slot became tips: no live book in books.json and the autopilot does not mention Family Story books.",
+  "light_texts": [
+   "You\u2019re allowed to outgrow things / What have I outgrown this year, and what do I want to grow into?"
+  ],
+  "scheduled_for": "2026-12-12 America/New_York: 07:30 carousel, 09:00 Reel 1 (Instagram + Threads); Reels 2-3, story and Threads text paused per CURRENT SCHEDULE",
+  "buffer_post_id": "6b1cda71bc9ba00e324a78de",
+  "buffer_threads_post_id": "6b1cda72f30f22d706a9a7b1",
+  "reels": [
+   {
+    "n": 1,
+    "slot": "09:00",
+    "source": "stock",
+    "pexels_ids": [
+     "10596159"
+    ],
+    "hook": "You\u2019re allowed to outgrow things",
+    "hook_type": "emotional",
+    "prompt": "What have I outgrown this year, and what do I want to grow into?",
+    "music": "track_04",
+    "cloudinary_url": "https://res.cloudinary.com/xwyenxx1/video/upload/v1797052934/flavorofinks/reels/2026-12-12-r1.mp4",
+    "buffer_instagram_post_id": "6b1cda726424bceeb2fb82d9",
+    "buffer_threads_post_id": "6b1cda73f30f22d706a9a7d6"
+   }
+  ],
+  "music_tracks": [
+   "track_04"
+  ],
+  "competitor_check": "posts/2026-12-12/competitors.md (search-result titles only; page fetching blocked this run)",
+  "duplicate_guard": "Checked 6 drafts/errors and 81 sent posts (5-13 Dec): no matching caption opening or media. After scheduling: 4 scheduled in total, one carousel and one Reel per channel.",
+  "commit": "d873a484b62230e14e75ecb7176fc065cdd88c73"
  }
 ]
