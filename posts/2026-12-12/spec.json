@@ -1,0 +1,11 @@
+{
+  "cover": {"kicker": "31 days of gentle journaling", "badge": "Day 12 / 31", "title": "The stories only", "script": "you can tell", "sub": "4 gentle ways to write down the stories worth passing down."},
+  "slides": [
+    {"kind": "tip", "title": "Write it like you'd tell it", "text": "Picture telling it over dinner, with the pauses and the funny bits. It doesn't need to sound like a book. It needs to sound like you.", "try": "Start your page with: \"The time I...\""},
+    {"kind": "tip", "title": "Keep your own words", "text": "Your sayings, your nicknames for people, the way you always begin a story. One day someone will love hearing your voice in them.", "try": "Add one phrase you say all the time."},
+    {"kind": "tip", "title": "Small stories count", "text": "The first cake you burned, the wrong bus, the snow day off school. Small stories often say more about who you are than the big ones.", "try": "Write one small story from when you were little."},
+    {"kind": "tip", "title": "Say why it stayed", "text": "End with a line about why you still remember it. That one line turns a memory into something worth passing down.", "try": "Finish with: \"I still think of this when...\""},
+    {"kind": "prompt", "label": "Today's challenge", "text": "Which small story from my life would I love someone to still be telling one day?", "hint": "The one about the time I..."}
+  ],
+  "cta": {"title": "Save this for", "script": "a quiet hour", "items": [["Save it", " for a quiet hour with your journal."], ["Send it", " to the friend who tells the best stories."], ["Follow", " so you don't miss Day 13."]]}
+}
