@@ -1,0 +1,56 @@
+{
+ "cover": {
+  "kicker": "31 days of gentle journaling",
+  "badge": "Day 13 / 31",
+  "title": "You don't have to",
+  "script": "earn your rest",
+  "sub": "5 gentle Sunday prompts for slowing down, no reason needed."
+ },
+ "slides": [
+  {
+   "kind": "prompt",
+   "text": "What am I still carrying from this week that I could set down tonight?",
+   "hint": "Tonight I can put down..."
+  },
+  {
+   "kind": "prompt",
+   "text": "What does real rest look like for me, beyond just stopping?",
+   "hint": "Real rest, for me, is..."
+  },
+  {
+   "kind": "prompt",
+   "text": "Where do I feel I have to earn a break before I take one?",
+   "hint": "I only let myself rest after..."
+  },
+  {
+   "kind": "prompt",
+   "text": "When this week could I give myself ten quiet minutes, no reason needed?",
+   "hint": "My ten minutes: ..."
+  },
+  {
+   "kind": "prompt",
+   "label": "This week's deep question",
+   "text": "What would I do with a whole day that asked nothing of me?",
+   "hint": "I'd start the day by...",
+   "lines": 5
+  }
+ ],
+ "cta": {
+  "title": "Save this for",
+  "script": "slow Sundays",
+  "items": [
+   [
+    "Save it",
+    " for nights you forget you're allowed to stop."
+   ],
+   [
+    "Send it",
+    " to the friend who always rests last."
+   ],
+   [
+    "Follow",
+    " so you don't miss Day 14."
+   ]
+  ]
+ }
+}
