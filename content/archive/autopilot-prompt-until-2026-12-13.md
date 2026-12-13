@@ -1,0 +1,4 @@
+# Old daily autopilot prompt (journaling, 10 posts/day), replaced 13 Dec 2026 by the GROWTH.md daily run.
+To restore: paste the text below back into the scheduled task "Flavor of Inks daily posts (Instagram + Threads)".
+
+Run today's posts for The Flavor of Inks, fully automatically: 10 posts a day, 5 on Instagram (@theflavorofinks) and 5 on Threads: ONE carousel, THREE stock-footage Reels and ONE story (Threads: a text post). The owner has approved automatic daily posting; nobody will be watching this run. (... full text: competitor check, duplicate guard, steps 1-4 with PLAN.md/TEAM.md roles, designer.py carousel, Pexels->Cloudinary Reels, Buffer customScheduled slots 07:30/09:00/11:00/13:00/18:00 New York, never mention Family Story books, CTA "Click the link in our bio", cap 10 scheduled.)

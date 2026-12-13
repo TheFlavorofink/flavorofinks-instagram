@@ -6,7 +6,9 @@
   "dueAt": "2026-12-14T19:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "What's the one question you wish you'd asked a grandparent while you still could?"
+  "text": "What's the one question you wish you'd asked a grandparent while you still could?",
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b1ef11e5764005428978ac3"
  },
  {
   "ny_day": "2026-12-14",
@@ -16,7 +18,10 @@
   "channel": "instagram",
   "type": "reel",
   "text": "What do Smith, Johnson and Williams actually mean? The three most common last names in America, decoded.\n\nSmith: someone who worked metal (Old English smitan, \"to strike\").\nJohnson: \"son of John.\"\nWilliams: from William, \"resolute protector.\"\n\nEach one has its own family history book, The Family Story: a four-generation tree, recipe cards, photo pages and letters. $14.99 printable PDF. Hardcover on Amazon for Smith, Williams, Brown and Johnson.\n\nClick the link in the bio.\n\nSend this to a Smith, a Johnson or a Williams.\n\n#surnames #lastname #familyhistory #genealogy #namemeaning",
-  "media": "reel-d1.mp4"
+  "media": "reel-d1.mp4",
+  "buffer_asset_id": "6b1ef0f5485fe0072f20e799",
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b1ef11ebee0e9daaefc8772"
  },
  {
   "ny_day": "2026-12-14",
@@ -25,7 +30,9 @@
   "dueAt": "2026-12-14T23:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Smith comes from the Old English word for \"to strike.\" Somewhere back there, a Smith was hammering metal all day. What does your last name mean? I'll look it up."
+  "text": "Smith comes from the Old English word for \"to strike.\" Somewhere back there, a Smith was hammering metal all day. What does your last name mean? I'll look it up.",
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b1ef11f409ff957988bb541"
  },
  {
   "ny_day": "2026-12-14",
@@ -35,7 +42,20 @@
   "channel": "instagram",
   "type": "post",
   "text": "Questions to ask Grandma this Christmas, before the dishes are done 🤍\n\nPick one. Ask it at the table. Write the answer down tonight, because voice notes get lost and paper stays.\n\nOur favourite is number 4.\n\nThe Family Story has a page for every one of these answers: 150 pages, a four-generation tree, 7 recipe cards and 6 letter pages. 20 family names, $14.99 printable PDF. Hardcover on Amazon for Smith, Williams, Brown and Johnson.\n\nClick the link in the bio.\n\nSend this to whoever is sitting next to Grandma on the 25th.\n\n#questionsforgrandparents #grandma #familyhistory #christmas #memorykeeping",
-  "media": "car-d1/"
+  "media": "car-d1/",
+  "image_urls": [
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/01.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/02.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/03.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/04.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/05.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/06.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/07.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/08.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/09.jpg"
+  ],
+  "buffer_status": "draft",
+  "buffer_post_id": "6b1ef127409ff957988bb54d"
  },
  {
   "ny_day": "2026-12-14",
@@ -44,7 +64,9 @@
   "dueAt": "2026-12-15T07:00:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Christmas dinner idea: before dessert, everyone answers one question. \"What did Christmas morning look like when you were eight?\" The oldest person goes first. Trust me."
+  "text": "Christmas dinner idea: before dessert, everyone answers one question. \"What did Christmas morning look like when you were eight?\" The oldest person goes first. Trust me.",
+  "buffer_status": "draft",
+  "buffer_post_id": "6b1ef12e4e5641fbccdf3200"
  },
  {
   "ny_day": "2026-12-15",
@@ -53,7 +75,9 @@
   "dueAt": "2026-12-15T19:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Hot take: the best family heirloom isn't jewellery. It's a recipe card in someone's handwriting."
+  "text": "Hot take: the best family heirloom isn't jewellery. It's a recipe card in someone's handwriting.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-15",
@@ -63,7 +87,10 @@
   "channel": "instagram",
   "type": "reel",
   "text": "Last name meanings: Brown, Jones and Garcia.\n\nBrown: a nickname for brown hair, eyes or clothing.\nJones: the Welsh form of \"John's son.\"\nGarcia: from the Basque region of Spain, often read as \"bear\" (historians still debate it).\n\nYour name is the first line of your family's story. The rest is yours to write down.\n\nClick the link in the bio.\n\nSend this to a Brown, a Jones or a Garcia.\n\n#surnames #lastname #familyhistory #hispanicheritage #genealogy",
-  "media": "reel-d2.mp4"
+  "media": "reel-d2.mp4",
+  "buffer_asset_id": "6b1ef0f675ca88f1d01cbb75",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-15",
@@ -72,7 +99,9 @@
   "dueAt": "2026-12-15T23:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Garcia is one of the most common last names in America, and historians still argue about what it means. Some say \"bear,\" some say it's older than Spanish itself. Anyone here a Garcia?"
+  "text": "Garcia is one of the most common last names in America, and historians still argue about what it means. Some say \"bear,\" some say it's older than Spanish itself. Anyone here a Garcia?",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-15",
@@ -82,7 +111,18 @@
   "channel": "instagram",
   "type": "post",
   "text": "What does your last name mean? 20 of America's most common surnames, from Smith to Wilson.\n\nSome were jobs. Some were nicknames. Most were \"son of\" someone.\n\nMeanings come from FamilySearch, HowStuffWorks and FamilyEducation surname guides; some origins (like Garcia) are still debated.\n\nEvery name here has its own family history book. Click the link in the bio.\n\nSend this to the cousin who thinks they know everything about your family.\n\n#surnames #lastname #familyhistory #genealogy #namemeaning",
-  "media": "car-d2/"
+  "media": "car-d2/",
+  "image_urls": [
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d2/01.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d2/02.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d2/03.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d2/04.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d2/05.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d2/06.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d2/07.jpg"
+  ],
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-15",
@@ -91,7 +131,9 @@
   "dueAt": "2026-12-16T07:00:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "If you only ask your grandparents one thing this Christmas, make it: \"Who taught you to cook?\" The recipe is good. The story is better."
+  "text": "If you only ask your grandparents one thing this Christmas, make it: \"Who taught you to cook?\" The recipe is good. The story is better.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-16",
@@ -100,7 +142,9 @@
   "dueAt": "2026-12-16T19:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Grandpas who say \"nothing much happened\" usually have the best stories. You just have to ask the right question. What's yours?"
+  "text": "Grandpas who say \"nothing much happened\" usually have the best stories. You just have to ask the right question. What's yours?",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-16",
@@ -110,7 +154,10 @@
   "channel": "instagram",
   "type": "reel",
   "text": "Your last name might be your ancestor's job title. Or their dad's name.\n\nMiller: the person who ground the village grain.\nDavis: \"son of David,\" from the Welsh tradition.\nRodriguez: \"son of Rodrigo,\" a name tied to fame.\n\nAsk the oldest person at your Christmas table what they know about where your name came from. Then write it down.\n\nClick the link in the bio.\n\nSend this to a Miller, a Davis or a Rodriguez.\n\n#surnames #lastname #familyhistory #genealogy #ancestry",
-  "media": "reel-d3.mp4"
+  "media": "reel-d3.mp4",
+  "buffer_asset_id": "6b1ef0f7936793d3fd2a67c2",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-16",
@@ -119,7 +166,9 @@
   "dueAt": "2026-12-16T23:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Rodriguez means \"son of Rodrigo.\" Davis means \"son of David.\" Half of America is walking around named after one person's dad."
+  "text": "Rodriguez means \"son of Rodrigo.\" Davis means \"son of David.\" Half of America is walking around named after one person's dad.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-16",
@@ -129,7 +178,20 @@
   "channel": "instagram",
   "type": "post",
   "text": "Questions to ask Grandpa before New Year. Most grandpas say \"nothing much happened.\" Then you ask question 4.\n\nWrite his answers down the way he says them. Better yet, hand him the pen.\n\nThe Family Story: 20 family names, $14.99 printable PDF. Hardcover on Amazon for Smith, Williams, Brown and Johnson.\n\nClick the link in the bio.\n\nSend this to the grandkid who always gets Grandpa talking.\n\n#questionsforgrandparents #grandpa #familyhistory #familystories #christmas",
-  "media": "car-d3/"
+  "media": "car-d3/",
+  "image_urls": [
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/01.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/02.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/03.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/04.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/05.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/06.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/07.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/08.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/09.jpg"
+  ],
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-16",
@@ -138,7 +200,9 @@
   "dueAt": "2026-12-17T07:00:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Shipping cutoffs are this week. If you're still stuck on a gift for a grandparent, something they fill in beats something they unwrap and forget. A printable family history book is $14.99 on our profile, no shipping."
+  "text": "Shipping cutoffs are this week. If you're still stuck on a gift for a grandparent, something they fill in beats something they unwrap and forget. A printable family history book is $14.99 on our profile, no shipping.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-17",
@@ -147,7 +211,9 @@
   "dueAt": "2026-12-17T19:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "-son and -ez mean the same thing. Anderson, Martinez, Gonzalez: all \"son of.\" What's the oldest name you know in your family tree?"
+  "text": "-son and -ez mean the same thing. Anderson, Martinez, Gonzalez: all \"son of.\" What's the oldest name you know in your family tree?",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-17",
@@ -157,7 +223,10 @@
   "channel": "instagram",
   "type": "reel",
   "text": "Anderson, Martinez, Gonzalez: three last names that all mean \"son of.\"\n\n-son is the English and Scandinavian way. -ez is the Spanish way.\nAnderson: son of Andrew. Martinez: son of Martin. Gonzalez: son of Gonzalo.\n\nSomewhere back there is the one person your whole family is named after.\n\nClick the link in the bio.\n\nSend this to an Anderson, a Martinez or a Gonzalez.\n\n#surnames #lastname #familyhistory #hispanicheritage #genealogy",
-  "media": "reel-d4.mp4"
+  "media": "reel-d4.mp4",
+  "buffer_asset_id": "6b1ef0f8936793d3fd2a67c3",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-17",
@@ -166,7 +235,9 @@
   "dueAt": "2026-12-17T23:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "The thing nobody tells you about family history: the questions get harder to ask every year you wait."
+  "text": "The thing nobody tells you about family history: the questions get harder to ask every year you wait.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-17",
@@ -176,7 +247,18 @@
   "channel": "instagram",
   "type": "post",
   "text": "US shipping cutoffs are this week. Here's how to turn a printable PDF into a Christmas gift that looks shop-bought.\n\n1. Print it at home or send the file to a print shop.\n2. Bind it: ring binder, disc binder or spiral.\n3. Write the family name and year on page one.\n4. Wrap it with a tag: \"To be filled in together.\"\n5. Tell them to start with the family tree.\n\nSave this for the night before Christmas Eve.\n\nThe Family Story: 150 pages, 13 sections, 20 family names, $14.99 printable PDF.\n\nClick the link in the bio.\n\nSend this to your friend who still hasn't bought a single gift.\n\n#lastminutegifts #christmasgiftideas #diygifts #familyhistory #giftsforgrandparents",
-  "media": "car-d4/"
+  "media": "car-d4/",
+  "image_urls": [
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d4/01.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d4/02.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d4/03.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d4/04.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d4/05.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d4/06.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d4/07.jpg"
+  ],
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-17",
@@ -185,7 +267,9 @@
   "dueAt": "2026-12-18T07:00:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "A printed PDF in a binder with a handwritten tag is a real gift. Fight me."
+  "text": "A printed PDF in a binder with a handwritten tag is a real gift. Fight me.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-18",
@@ -194,7 +278,9 @@
   "dueAt": "2026-12-18T19:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Lopez comes from the Latin word for wolf. That's it. That's the post. (Lopezes, you're welcome.)"
+  "text": "Lopez comes from the Latin word for wolf. That's it. That's the post. (Lopezes, you're welcome.)",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-18",
@@ -204,7 +290,10 @@
   "channel": "instagram",
   "type": "reel",
   "text": "Which last name comes from a wolf? Lopez.\n\nLopez: \"son of Lope,\" from the Latin lupus, wolf.\nHernandez: \"son of Hernando\" (Fernando), often read as \"bold voyager.\"\nJackson: \"son of Jack,\" and Jack came from John.\n\nClick the link in the bio.\n\nSend this to a Lopez, a Hernandez or a Jackson.\n\n#surnames #lastname #familyhistory #genealogy #namemeaning",
-  "media": "reel-d5.mp4"
+  "media": "reel-d5.mp4",
+  "buffer_asset_id": "6b1ef0f975ca88f1d01cbb7b",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-18",
@@ -213,7 +302,9 @@
   "dueAt": "2026-12-18T23:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Ask your mom what she wanted to be when she was ten. Then ask what changed. Report back."
+  "text": "Ask your mom what she wanted to be when she was ten. Then ask what changed. Report back.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-18",
@@ -223,7 +314,19 @@
   "channel": "instagram",
   "type": "post",
   "text": "Questions to ask your parents while they're home for Christmas: the ones from before they were Mom and Dad.\n\nNumber 4 is the one people tell us they wish they had asked sooner.\n\nWe wrote two books for exactly this: The Woman Behind the Word Mom and The Man Behind the Word Dad, plus The Family Story in 20 family names. All $14.99 printable PDF.\n\nClick the link in the bio.\n\nSend this to your sibling and split the questions.\n\n#questionsforparents #mom #dad #familyhistory #memorykeeping",
-  "media": "car-d5/"
+  "media": "car-d5/",
+  "image_urls": [
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d5/01.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d5/02.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d5/03.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d5/04.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d5/05.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d5/06.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d5/07.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d5/08.jpg"
+  ],
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-18",
@@ -232,7 +335,9 @@
   "dueAt": "2026-12-19T07:00:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Things you can't buy back later: your grandmother's voice telling the story, and the exact way she wrote her recipes."
+  "text": "Things you can't buy back later: your grandmother's voice telling the story, and the exact way she wrote her recipes.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-19",
@@ -241,7 +346,9 @@
   "dueAt": "2026-12-19T19:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Smith, Miller, Taylor were jobs. Moore was a place. Brown was a nickname. Johnson was \"son of John.\" Which kind is your last name?"
+  "text": "Smith, Miller, Taylor were jobs. Moore was a place. Brown was a nickname. Johnson was \"son of John.\" Which kind is your last name?",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-19",
@@ -251,7 +358,10 @@
   "channel": "instagram",
   "type": "reel",
   "text": "Which last name comes from a Roman god? Martin.\n\nMartin: from Martinus, \"of Mars,\" the Roman god of war.\nMoore: someone who lived near a moor or marshland.\nTaylor: the tailor, the one who cut and sewed the clothes.\n\nEvery family book in our collection starts with the name on the cover and a four-generation tree inside.\n\nClick the link in the bio.\n\nSend this to a Martin, a Moore or a Taylor.\n\n#surnames #lastname #familyhistory #genealogy #ancestry",
-  "media": "reel-d6.mp4"
+  "media": "reel-d6.mp4",
+  "buffer_asset_id": "6b1ef0fb27e599f27e681188",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-19",
@@ -260,7 +370,9 @@
   "dueAt": "2026-12-19T23:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Martin comes from Mars, the Roman god of war. Every Martin you know is, technically, named after a war god."
+  "text": "Martin comes from Mars, the Roman god of war. Every Martin you know is, technically, named after a war god.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-19",
@@ -270,7 +382,17 @@
   "channel": "instagram",
   "type": "post",
   "text": "Most last names began as one of four things: a job, a place, a nickname, or a father's name.\n\nSmith, Miller and Taylor were jobs. Moore was a place. Brown was a nickname. Johnson, Davis and Lopez were all \"son of\" someone.\n\nWhich type is yours?\n\nClick the link in the bio.\n\nSend this to the cousin who will argue about it at Christmas dinner.\n\n#surnames #lastname #familyhistory #genealogy #ancestry",
-  "media": "car-d6/"
+  "media": "car-d6/",
+  "image_urls": [
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d6/01.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d6/02.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d6/03.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d6/04.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d6/05.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d6/06.jpg"
+  ],
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-19",
@@ -279,7 +401,9 @@
   "dueAt": "2026-12-20T07:00:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Six days to Christmas. If someone at your table is over 80, ask them one question and write the answer down. That's the whole gift."
+  "text": "Six days to Christmas. If someone at your table is over 80, ask them one question and write the answer down. That's the whole gift.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-20",
@@ -288,7 +412,9 @@
   "dueAt": "2026-12-20T19:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Four generations at one table this Christmas? Ask each one a single question and keep the answers in one place. You'll read them for decades."
+  "text": "Four generations at one table this Christmas? Ask each one a single question and keep the answers in one place. You'll read them for decades.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-20",
@@ -298,7 +424,10 @@
   "channel": "instagram",
   "type": "reel",
   "text": "Thomas comes from an Aramaic word for \"twin.\" Wilson simply means \"son of Will.\"\n\nThat's 20 of America's most common last names decoded this week. If yours was one of them, The Family Story has a book with your name on the cover: tree, recipes, photos, letters. $14.99 printable PDF, ready to print before Christmas.\n\nClick the link in the bio.\n\nSend this to a Thomas or a Wilson.\n\n#surnames #lastname #familyhistory #genealogy #christmasgiftideas",
-  "media": "reel-d7.mp4"
+  "media": "reel-d7.mp4",
+  "buffer_asset_id": "6b1ef0fc199b1d116ca214f4",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-20",
@@ -307,7 +436,9 @@
   "dueAt": "2026-12-20T23:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Thomas means \"twin\" in Aramaic. Wilson means \"son of Will.\" That's 20 last names decoded this week. Which one should we do next?"
+  "text": "Thomas means \"twin\" in Aramaic. Wilson means \"son of Will.\" That's 20 last names decoded this week. Which one should we do next?",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-20",
@@ -317,7 +448,17 @@
   "channel": "instagram",
   "type": "post",
   "text": "Christmas is in five days. If four generations will be at one table, ask each of them one question.\n\nGreat-grandparents (or the oldest person there): what do you remember about your grandparents?\nGrandparents: what was Christmas like when you were a kid?\nParents: which tradition did you start on purpose?\nKids: what do you hope our family still does in 30 years?\n\nThe Family Story opens with a four-generation tree plus maternal and paternal trees. 20 family names, $14.99 printable PDF.\n\nClick the link in the bio.\n\nSend this to the person hosting Christmas this year.\n\n#familytree #familyhistory #generations #christmas #familytraditions",
-  "media": "car-d7/"
+  "media": "car-d7/",
+  "image_urls": [
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d7/01.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d7/02.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d7/03.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d7/04.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d7/05.jpg",
+   "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d7/06.jpg"
+  ],
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  },
  {
   "ny_day": "2026-12-20",
@@ -326,6 +467,8 @@
   "dueAt": "2026-12-21T07:00:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Last call for gifts that need no shipping: our family history book is a printable PDF, $14.99, 20 family names. Link on our profile."
+  "text": "Last call for gifts that need no shipping: our family history book is a printable PDF, $14.99, 20 family names. Link on our profile.",
+  "buffer_status": "not_created",
+  "buffer_post_id": null
  }
 ]
