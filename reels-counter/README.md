@@ -1,69 +1,114 @@
 # Reels Counter (Android)
 
-A small Android app that counts the Instagram Reels you watch, how long you watch them,
-and shows a floating counter over Instagram while you're on the Reels tab.
+Counts the Instagram Reels you watch, how long you watch them, and shows a small floating
+counter over Instagram while you're on the Reels tab.
 
 ## Features
 
-- **Automatic counting.** Each swipe to a new reel in Instagram is one reel.
-- **Watch time.** Time per reel runs until your next swipe (capped at 10 minutes).
-- **Time views.**
-  - Today: reel count and minutes watched.
-  - Last 7 days: reels per day.
-  - Today by hour.
-- **Daily limit.** Set a number of reels per day. A notification appears when you reach it.
-- **Floating counter.** A small badge reading "Reels today: N" is shown over Instagram
-  while the Reels tab is open. You can turn it off in the app.
-- **Private.** All data is stored on the phone in app storage. Nothing is uploaded.
-  Records older than 60 days are deleted automatically.
+- **Automatic counting.** Each swipe to a new reel counts as one.
+- **Watch time.** Time from when a reel appears until your next swipe. A reel with no swipe
+  for 3 minutes stops its timer, so idle time doesn't count.
+- **Time views.** Today (reels and minutes), the last 7 days (reels per day, average watch
+  time per reel), and today by hour.
+- **Daily limit.** Set a number of reels per day. A notification appears once per day when
+  you reach it.
+- **Floating counter.** A "Reels today" badge over Instagram. Drag it anywhere; the position
+  is remembered. It can be switched off in the app.
+- **Interruptions don't inflate the count.** Pulling down the notification shade, switching
+  apps briefly, or the keyboard appearing does not count a reel again. Returning to Reels within
+  10 minutes resumes the same session.
+- **Private.** Data is stored on the phone in a local database. Nothing is uploaded. Records
+  older than 60 days are deleted.
 
 ## Build and install
 
-1. Open the `reels-counter/` folder in **Android Studio** (Koala or newer).
-   Android Studio will create the Gradle wrapper and download the SDK for you.
-2. Run the `app` configuration on an Android phone (Android 8.0 / API 26 or newer),
-   or build an APK with *Build > Build APK(s)*.
+Requirements: Android Studio (Koala or newer), or JDK 17 and the Android SDK for command line.
+
+```
+./gradlew testDebugUnitTest assembleDebug     # tests + debug APK
+```
+
+The APK is in `app/build/outputs/apk/debug/`. Android 8.0 (API 26) or newer.
+
+A GitHub Actions workflow (`.github/workflows/reels-counter.yml`) runs the same two commands
+on every change to this folder and uploads the APK as a build artifact.
 
 ## First-time setup
 
-1. Open **Reels Counter**.
-2. Tap **Turn on accessibility access**, then enable **Reels Counter** in the list.
-   Android needs this to see which screen Instagram is showing. The app does not read
-   messages, photos or passwords.
-3. Tap **Allow notifications** (Android 13+) if you want the daily-limit alert.
-4. Optionally set a daily limit and save it.
+1. Open the app and tap **Turn on accessibility access**, then enable **Reels Counter**.
+   Android needs this to see which screen Instagram is showing. The app reads no messages,
+   photos or passwords and sends nothing anywhere.
+2. Allow notifications when asked (Android 13+), for the daily-limit alert.
+3. Optionally set a daily limit.
+4. Open Instagram's Reels tab. The app shows "Reels last seen" once it detects the tab, which
+   is the quickest way to confirm detection works on your phone.
 
-## How detection works
+## How it works
 
-The accessibility service watches Instagram's screen events:
+`ReelAccessibilityService` receives Instagram's screen events and asks `ReelTracker` what
+happened. The tracker is a pure state machine, with no Android code, and holds the rules:
 
-- It treats the Reels tab as open when the bottom tab labelled "Reels" is selected.
-- While that tab is open, a new reel is counted each time the feed moves to a new item.
-  When Instagram does not report the item position, a burst of scroll events counts as one swipe.
-- Leaving Instagram, or going 3 minutes without a swipe, ends the current reel's timer.
+| Situation | Result |
+|---|---|
+| Reels tab opens (not seen in the last 10 min) | +1 reel |
+| Reels tab reopens within 10 min | no change (same session) |
+| Swipe to a different item | +1 reel, previous reel's time saved |
+| Shade, keyboard or app switch shorter than 2 s | no change |
+| Tab bar missing for longer than 2 s | session ends, time saved |
+| No swipe for 3 min | reel's timer stops |
+| Leaving Instagram | session ends, time saved |
 
-**Limitations to know about:**
+Reels tab detection looks for an element labelled exactly "Reels" in the bottom bar that is
+selected. This avoids matching captions or other text.
 
-- Instagram's screen layout is not a public API. Instagram updates can change the
-  labels or events this app relies on. If the count stops working after an update,
-  the detection code in `ReelAccessibilityService.kt` (`isOnReelsTab` and `onScrolled`)
-  is where to adjust it.
-- Reels opened from a profile or the Explore page, outside the Reels tab, are not counted.
-- Watch time is an estimate: time from one swipe to the next, not video playback time.
-- Android only. iPhone does not allow apps to watch other apps' screens, so it cannot count
-  Instagram reels automatically.
+`ReelRepository` stores the data in Room (SQLite). All writes go through one ordered queue on a
+background thread. `StatsCalc` builds the statistics with `java.time`, so day boundaries follow
+the phone's time zone, including daylight-saving changes.
+
+## Known limitations
+
+- **Instagram's layout isn't a public API.** Updates can rename or move the Reels tab. If
+  "Reels last seen" stops updating, the detection is in `isReelsTabSelected()` in
+  `ReelAccessibilityService.kt`. This is the biggest risk and must be checked on your phone.
+- **Full-screen Reels may hide the bottom bar.** If Instagram hides the tab bar while you
+  watch, the session ends after 2 seconds and counting stops until the bar returns. Test this
+  on your Instagram version.
+- **Reels opened outside the Reels tab** (from a profile or Explore) are not counted.
+- **Watch time is an estimate**: time from one swipe to the next, not video playback time.
+- **The badge intercepts touches in its own small area** because it can be dragged.
+- **Android only.** iPhone does not allow apps to observe other apps, so it cannot count
+  Instagram Reels automatically.
+- **Google Play policy.** Play allows accessibility services only for assistive purposes, so
+  usage tracking like this would likely be rejected. It is intended for personal use or
+  sideloading.
+
+## Tests
+
+`app/src/test/` holds 19 JVM unit tests for the counting rules (`ReelTrackerTest`) and the
+statistics (`StatsCalcTest`). They cover shade flicker, returning to Reels, tab-bar flicker,
+repeated scroll events during one swipe, idle timeout, midnight, and daylight-saving changes.
 
 ## Project layout
 
 ```
 app/src/main/java/com/example/reelscounter/
-  ReelAccessibilityService.kt  detects Reels, counts swipes, times watching, draws the badge
-  ReelStats.kt                 stores reels (JSON in SharedPreferences) and builds the stats
-  MainActivity.kt              setup screen, stats, daily limit
-app/src/main/res/                icons, strings, accessibility config
+  ReelAccessibilityService.kt  Instagram screen events -> tracker; tab detection
+  ReelTracker.kt               pure counting rules (state machine)
+  ReelRepository.kt            Room storage, ordered write queue, daily-limit notification
+  ReelDatabase.kt              Room entity, DAO and database
+  StatsCalc.kt                 pure statistics (day buckets, weekly averages, hourly)
+  ReelBadge.kt                 floating draggable counter
+  AppSettings.kt               SharedPreferences settings
+  MainActivity.kt              setup, statistics, daily limit
+app/src/test/java/...          unit tests for ReelTracker and StatsCalc
 ```
 
 ## Status
 
-The code has been written but not yet compiled or run on a device. Build it, then test
-the accessibility detection with Instagram before relying on the numbers.
+- **Verified here:** the counting rules and statistics, using the same Kotlin compiler as the
+  build, and all 19 unit tests pass.
+- **Not yet verified:** the Android code (service, Room, badge, UI). This environment can't
+  reach Google's Maven repository, so the Android build has not been run. The first CI run
+  or local build will show any compile errors.
+- **Not yet verified on a device:** Instagram's Reels detection. Test on a real phone before
+  relying on the numbers.

@@ -2,4 +2,23 @@
 <resources>
     <string name="app_name">Reels Counter</string>
     <string name="a11y_description">Counts the Instagram Reels you watch and how long you watch them. Everything stays on this phone.</string>
+
+    <string name="open_accessibility">Turn on accessibility access</string>
+    <string name="status_on">Status: on. Counting Instagram Reels.</string>
+    <string name="status_off">Status: off. Turn on Reels Counter in accessibility settings to start counting.</string>
+
+    <string name="today_line">Today: %1$d%2$s reels · %3$s watched</string>
+    <string name="week_line">Last 7 days: %1$d reels · average %2$s per reel</string>
+    <string name="last_seen_line">Reels last seen: %1$s</string>
+    <string name="last_seen_never">Reels not detected yet. Open the Reels tab in Instagram to test.</string>
+
+    <string name="section_last_7_days">Reels per day</string>
+    <string name="section_today_by_hour">Today by hour</string>
+    <string name="no_reels_today">No reels yet today.</string>
+
+    <string name="daily_limit_hint">Daily reel limit (0 or empty = off)</string>
+    <string name="save_limit">Save limit</string>
+    <string name="limit_saved">Limit saved</string>
+    <string name="show_badge">Show floating counter over Instagram</string>
+    <string name="allow_notifications">Allow notifications</string>
 </resources>
