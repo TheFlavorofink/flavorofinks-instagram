@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reels Counter</string>
+    <string name="a11y_description">Counts the Instagram Reels you watch and how long you watch them. Everything stays on this phone.</string>
+</resources>
