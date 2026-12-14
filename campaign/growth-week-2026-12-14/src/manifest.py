@@ -93,7 +93,7 @@ car={
 
 Pick one. Ask it at the table. Write the answer down tonight, because voice notes get lost and paper stays.
 
-Our favourite is number 4.
+Our favorite is number 4.
 
 The Family Story has a page for every one of these answers: 150 pages, a four-generation tree, 7 recipe cards and 6 letter pages. 20 family names, $14.99 printable PDF. """+HC+"""
 
@@ -182,7 +182,7 @@ threads={
 'd1':["What's the one question you wish you'd asked a grandparent while you still could?",
       "Smith comes from the Old English word for \"to strike.\" Somewhere back there, a Smith was hammering metal all day. What does your last name mean? I'll look it up.",
       "Christmas dinner idea: before dessert, everyone answers one question. \"What did Christmas morning look like when you were eight?\" The oldest person goes first. Trust me."],
-'d2':["Hot take: the best family heirloom isn't jewellery. It's a recipe card in someone's handwriting.",
+'d2':["Hot take: the best family heirloom isn't jewelry. It's a recipe card in someone's handwriting.",
       "Garcia is one of the most common last names in America, and historians still argue about what it means. Some say \"bear,\" some say it's older than Spanish itself. Anyone here a Garcia?",
       "If you only ask your grandparents one thing this Christmas, make it: \"Who taught you to cook?\" The recipe is good. The story is better."],
 'd3':["Grandpas who say \"nothing much happened\" usually have the best stories. You just have to ask the right question. What's yours?",

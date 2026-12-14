@@ -41,7 +41,7 @@
   "dueAt": "2026-12-15T05:30:00+05:30",
   "channel": "instagram",
   "type": "post",
-  "text": "Questions to ask Grandma this Christmas, before the dishes are done 🤍\n\nPick one. Ask it at the table. Write the answer down tonight, because voice notes get lost and paper stays.\n\nOur favourite is number 4.\n\nThe Family Story has a page for every one of these answers: 150 pages, a four-generation tree, 7 recipe cards and 6 letter pages. 20 family names, $14.99 printable PDF. Hardcover on Amazon for Smith, Williams, Brown and Johnson.\n\nClick the link in the bio.\n\nSend this to whoever is sitting next to Grandma on the 25th.\n\n#questionsforgrandparents #grandma #familyhistory #christmas #memorykeeping",
+  "text": "Questions to ask Grandma this Christmas, before the dishes are done 🤍\n\nPick one. Ask it at the table. Write the answer down tonight, because voice notes get lost and paper stays.\n\nOur favorite is number 4.\n\nThe Family Story has a page for every one of these answers: 150 pages, a four-generation tree, 7 recipe cards and 6 letter pages. 20 family names, $14.99 printable PDF. Hardcover on Amazon for Smith, Williams, Brown and Johnson.\n\nClick the link in the bio.\n\nSend this to whoever is sitting next to Grandma on the 25th.\n\n#questionsforgrandparents #grandma #familyhistory #christmas #memorykeeping",
   "media": "car-d1/",
   "image_urls": [
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/01.jpg",
@@ -54,7 +54,7 @@
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/08.jpg",
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d1/09.jpg"
   ],
-  "buffer_status": "draft",
+  "buffer_status": "scheduled",
   "buffer_post_id": "6b1ef127409ff957988bb54d"
  },
  {
@@ -65,7 +65,7 @@
   "channel": "threads",
   "type": "post",
   "text": "Christmas dinner idea: before dessert, everyone answers one question. \"What did Christmas morning look like when you were eight?\" The oldest person goes first. Trust me.",
-  "buffer_status": "draft",
+  "buffer_status": "scheduled",
   "buffer_post_id": "6b1ef12e4e5641fbccdf3200"
  },
  {
@@ -75,9 +75,9 @@
   "dueAt": "2026-12-15T19:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Hot take: the best family heirloom isn't jewellery. It's a recipe card in someone's handwriting.",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "text": "Hot take: the best family heirloom isn't jewelry. It's a recipe card in someone's handwriting.",
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b1f7c6ecc218f1d97eabfb4"
  },
  {
   "ny_day": "2026-12-15",
@@ -89,8 +89,8 @@
   "text": "Last name meanings: Brown, Jones and Garcia.\n\nBrown: a nickname for brown hair, eyes or clothing.\nJones: the Welsh form of \"John's son.\"\nGarcia: from the Basque region of Spain, often read as \"bear\" (historians still debate it).\n\nYour name is the first line of your family's story. The rest is yours to write down.\n\nClick the link in the bio.\n\nSend this to a Brown, a Jones or a Garcia.\n\n#surnames #lastname #familyhistory #hispanicheritage #genealogy",
   "media": "reel-d2.mp4",
   "buffer_asset_id": "6b1ef0f675ca88f1d01cbb75",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b1f7c6e5764005428bf002c"
  },
  {
   "ny_day": "2026-12-15",
@@ -100,8 +100,8 @@
   "channel": "threads",
   "type": "post",
   "text": "Garcia is one of the most common last names in America, and historians still argue about what it means. Some say \"bear,\" some say it's older than Spanish itself. Anyone here a Garcia?",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b1f7c6fbee0e9daae235cd5"
  },
  {
   "ny_day": "2026-12-15",
@@ -121,8 +121,17 @@
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d2/06.jpg",
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d2/07.jpg"
   ],
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b1f7c884e5641fbcc05dc68",
+  "buffer_asset_ids": [
+   "6b1f7c7a485fe0072f215484",
+   "6b1f7c7a199b1d116ca2822f",
+   "6b1f7c7b199b1d116ca28230",
+   "6b1f7c7c199b1d116ca28233",
+   "6b1f7c7d936793d3fd2ad3ff",
+   "6b1f7c7e2fc1563b904b416c",
+   "6b1f7c7f27e599f27e687e56"
+  ]
  },
  {
   "ny_day": "2026-12-15",
