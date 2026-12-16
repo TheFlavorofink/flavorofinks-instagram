@@ -121,7 +121,7 @@
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d2-pm/06.jpg",
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d2-pm/07.jpg"
   ],
-  "buffer_status": "scheduled",
+  "buffer_status": "error",
   "buffer_post_id": "6b2179defa8d7040bdd4fa9a",
   "buffer_asset_ids": [
    "6b2179c6f20e5f2cbc820781",
@@ -131,7 +131,8 @@
    "6b2179ca1d2fece1d7c99996",
    "6b2179cb20e6389ac9139748",
    "6b2179cd8261fb507bbc25a3"
-  ]
+  ],
+  "note": "Buffer shows error 'Instagram flagged this post as potential spam', but Buffer also lists the same caption as published on Instagram (network post 6b2210f31e00724af5ad094d, 20:31 UTC 15 Dec)."
  },
  {
   "ny_day": "2026-12-15",
@@ -176,7 +177,7 @@
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d2/06.jpg",
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d2/07.jpg"
   ],
-  "buffer_status": "scheduled",
+  "buffer_status": "error",
   "buffer_post_id": "6b1f7c884e5641fbcc05dc68",
   "buffer_asset_ids": [
    "6b1f7c7a485fe0072f215484",
@@ -186,7 +187,8 @@
    "6b1f7c7d936793d3fd2ad3ff",
    "6b1f7c7e2fc1563b904b416c",
    "6b1f7c7f27e599f27e687e56"
-  ]
+  ],
+  "note": "Buffer shows error 'Instagram flagged this post as potential spam', but Buffer also lists the same caption as published on Instagram (network post 6b2210f31e00724af5ad094c, 00:10 UTC 16 Dec)."
  },
  {
   "ny_day": "2026-12-15",
@@ -228,8 +230,26 @@
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d3-am/06.jpg",
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d3-am/07.jpg"
   ],
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b2220263bd148c2c9ae2d9a",
+  "alt_texts": [
+   "How to start a family tree in one evening: paper, a pen and one phone call to the oldest relative.",
+   "Step 1: Start with you. Your name, birthday and birthplace, then your brothers and sisters. Johnson Family Story cover.",
+   "Step 2: Add your parents. Full names, including your mom's maiden name. Hernandez Family Story cover.",
+   "Step 3: Add all four grandparents. Write what you know and leave blanks for what you don't. Taylor Family Story cover.",
+   "Step 4: Call the oldest relative. Read them the blanks and let them fill in what they can. Moore Family Story cover.",
+   "Step 5: Write a question mark instead of guessing, and note who told you each fact. Davis Family Story cover.",
+   "Four generations on one page. Johnson, Hernandez and Taylor Family Story covers. 20 family names, $14.99 printable PDF. Hardcover on Amazon for Smith, Williams, Brown and Johnson."
+  ],
+  "buffer_asset_ids": [
+   "6b221fdf5e33605139d31f77",
+   "6b221fe03d356720894992ef",
+   "6b221fe1cf7ca8bfdadb6516",
+   "6b221fe2f1d901741d9b5402",
+   "6b221fe35e33605139d31f7b",
+   "6b221fe49bcbd76a046b695d",
+   "6b221fe53d356720894992f3"
+  ]
  },
  {
   "ny_day": "2026-12-16",
@@ -239,8 +259,8 @@
   "channel": "threads",
   "type": "post",
   "text": "Grandpas who say \"nothing much happened\" usually have the best stories. You just have to ask the right question. What's yours?",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b2220307015302f331dc912"
  },
  {
   "ny_day": "2026-12-16",
@@ -252,8 +272,8 @@
   "text": "Your last name might be your ancestor's job title. Or their dad's name.\n\nMiller: the person who ground the village grain.\nDavis: \"son of David,\" from the Welsh tradition.\nRodriguez: \"son of Rodrigo,\" a name tied to fame.\n\nAsk the oldest person at your Christmas table what they know about where your name came from. Then write it down.\n\nClick the link in the bio.\n\nSend this to a Miller, a Davis or a Rodriguez.\n\n#surnames #lastname #familyhistory #genealogy #ancestry",
   "media": "reel-d3.mp4",
   "buffer_asset_id": "6b1ef0f7936793d3fd2a67c2",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b222030ff6a6920646f8ab1"
  },
  {
   "ny_day": "2026-12-16",
@@ -262,9 +282,10 @@
   "dueAt": "2026-12-16T23:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Rodriguez means \"son of Rodrigo.\" Davis means \"son of David.\" Half of America is walking around named after one person's dad.",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "text": "Rodriguez means \"son of Rodrigo.\" Davis means \"son of David.\" A lot of us are walking around named after one person's dad.",
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b222031ff6a6920646f8ab2",
+  "note": "2026-12-16 run: 'Half of America' replaced with 'A lot of us' (no unsourced numbers)."
  },
  {
   "ny_day": "2026-12-16",
@@ -273,7 +294,7 @@
   "dueAt": "2026-12-17T02:00:00+05:30",
   "channel": "instagram",
   "type": "post",
-  "text": "Recipe cards are family history. Here's how to write the family recipe the way Grandma actually makes it.\n\nCook it with her, measure her pinch, write down who taught her, note when it gets made, and add a photo.\n\nThe Family Story has 7 recipe cards for the dishes your family can't do without.\n\nClick the link in the bio.\n\nSend this to whoever has Grandma's best recipe.\n\n#familyrecipes #grandmasrecipe #familyhistory #recipecards #memorykeeping",
+  "text": "Recipe cards are family history. Here's how to write the family recipe the way Grandma actually makes it.\n\nCook it with her, measure her pinch, write down who taught her, note when it gets made, and add a photo.\n\nClick the link in the bio.\n\nSend this to whoever has Grandma's best recipe.\n\n#familyrecipes #grandmasrecipe #familyhistory #recipecards #memorykeeping",
   "media": "car-d3-pm/",
   "image_urls": [
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d3-pm/01.jpg",
@@ -284,8 +305,27 @@
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d3-pm/06.jpg",
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d3-pm/07.jpg"
   ],
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b2220417015302f331dca80",
+  "alt_texts": [
+   "Write the family recipe the way Grandma actually makes it. The card in her handwriting is worth more than any printed copy.",
+   "Step 1: Cook it with her. Don't ask for the recipe, ask to help make it. Garcia Family Story cover.",
+   "Step 2: Measure her pinch. Catch it in a spoon before it goes in and write the real amount. Miller Family Story cover.",
+   "Step 3: Write who taught her. A recipe has a family tree, too. Lopez Family Story cover.",
+   "Step 4: Note when it's made: Christmas Eve, Sunday dinner, or only when someone is sick. Brown Family Story cover.",
+   "Step 5: Add a photo of the dish, the cook and the kitchen. Smith Family Story cover.",
+   "Keep it with the family story. Garcia, Miller and Lopez Family Story covers. 20 family names, $14.99 printable PDF."
+  ],
+  "note": "2026-12-16 run: product line cut from caption (owner rule: product in at most 1 of 3 carousel captions a day).",
+  "buffer_asset_ids": [
+   "6b221ff406756dc2227490cd",
+   "6b221ff5793e3a8e1b675ee7",
+   "6b221ff65e33605139d31f89",
+   "6b221ff73d35672089499302",
+   "6b221ff8cf7ca8bfdadb6528",
+   "6b221ff9793e3a8e1b675eeb",
+   "6b221ffa050c50a4e49eb841"
+  ]
  },
  {
   "ny_day": "2026-12-16",
@@ -295,8 +335,8 @@
   "channel": "threads",
   "type": "post",
   "text": "Unpopular opinion: the family group chat is not a family archive. Nobody is scrolling back four years to find Grandpa's story.",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b2220421052e0dcc41bc03b"
  },
  {
   "ny_day": "2026-12-16",
@@ -308,8 +348,9 @@
   "text": "3 family details to write down this Christmas, before anyone forgets.\n\nGrandma's maiden name. The real measurements in the family recipe. The town where your great-grandparents were born.\n\nNone of them take long to ask. All of them are hard to find later.\n\nClick the link in the bio.\n\nSend this to your family's unofficial historian.\n\n#familyhistory #genealogy #familytree #memorykeeping #ancestry",
   "media": "reel2-d3.mp4",
   "video_url": "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/reel2-d3.mp4",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b2220423bd148c2c9ae3439",
+  "buffer_asset_id": "6b221fe65e33605139d31f7e"
  },
  {
   "ny_day": "2026-12-16",
@@ -318,7 +359,7 @@
   "dueAt": "2026-12-17T05:30:00+05:30",
   "channel": "instagram",
   "type": "post",
-  "text": "Questions to ask Grandpa before New Year. Most grandpas say \"nothing much happened.\" Then you ask question 4.\n\nWrite his answers down the way he says them. Better yet, hand him the pen.\n\nThe Family Story: 20 family names, $14.99 printable PDF. Hardcover on Amazon for Smith, Williams, Brown and Johnson.\n\nClick the link in the bio.\n\nSend this to the grandkid who always gets Grandpa talking.\n\n#questionsforgrandparents #grandpa #familyhistory #familystories #christmas",
+  "text": "7 questions to ask Grandpa before New Year. Most grandpas say \"nothing much happened.\" Then you ask question 4.\n\nWrite his answers down the way he says them. Better yet, hand him the pen.\n\nClick the link in the bio.\n\nSend this to the grandkid who always gets Grandpa talking.\n\n#questionsforgrandparents #grandpa #familyhistory #familystories #christmas",
   "media": "car-d3/",
   "image_urls": [
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/01.jpg",
@@ -331,8 +372,31 @@
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/08.jpg",
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d3/09.jpg"
   ],
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b2220503926306790436c6e",
+  "alt_texts": [
+   "7 questions to ask Grandpa before New Year. Most grandpas say nothing much happened. Then you ask question four.",
+   "Question 1: What was your first job, and what did it pay? Lines for his answer.",
+   "Question 2: What car did you learn to drive in? Ask who taught him, too.",
+   "Question 3: Who was your best friend at fifteen? And where are they now?",
+   "Question 4: What did your dad do for work? This is how you meet your great-grandfather.",
+   "Question 5: What is the bravest thing you ever did? He will say nothing. Wait.",
+   "Question 6: What advice would you give me at my age? Write it exactly how he says it.",
+   "Question 7: What should our family never forget? Ask it last.",
+   "His handwriting belongs in it too. Miller, Brown and Davis Family Story covers. 20 family names, $14.99 printable PDF. Hardcover on Amazon for Smith, Williams, Brown and Johnson."
+  ],
+  "note": "2026-12-16 run: product line cut from caption (owner rule), hook numbered to match slide 1 (competitor check).",
+  "buffer_asset_ids": [
+   "6b22200a793e3a8e1b675ef4",
+   "6b22200bcf7ca8bfdadb6538",
+   "6b22200c5e33605139d31f96",
+   "6b22200d3d35672089499314",
+   "6b22200e9bcbd76a046b697d",
+   "6b22200f3d35672089499315",
+   "6b22201006756dc2227490e5",
+   "6b222010793e3a8e1b675f02",
+   "6b2220115e33605139d31f9e"
+  ]
  },
  {
   "ny_day": "2026-12-16",
@@ -342,8 +406,8 @@
   "channel": "threads",
   "type": "post",
   "text": "Shipping cutoffs are this week. If you're still stuck on a gift for a grandparent, something they fill in beats something they unwrap and forget. A printable family history book is $14.99 on our profile, no shipping.",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b2220503bd148c2c9ae35eb"
  },
  {
   "ny_day": "2026-12-16",
@@ -353,8 +417,8 @@
   "channel": "threads",
   "type": "post",
   "text": "Which relative tells the same story every Christmas? Write it down this year. One day you'll want the exact words.",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b2220507015302f331dcffb"
  },
  {
   "ny_day": "2026-12-17",
