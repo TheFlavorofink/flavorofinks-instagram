@@ -605,7 +605,7 @@
   "dueAt": "2026-12-18T19:00:00+05:30",
   "channel": "instagram",
   "type": "post",
-  "text": "How to label old family photos before nobody remembers who's in them.\n\nOn the back, in soft pencil or a photo-safe pen: names left to right, the year (or \"about\"), the place, who took it, and one line about the day.\n\nThe Family Story has 20 photo spaces for the pictures that matter most.\n\nClick the link in the bio.\n\nSend this to whoever has the shoebox of old photos.\n\n#familyphotos #oldphotos #familyhistory #genealogy #memorykeeping",
+  "text": "How to label old family photos before nobody remembers who's in them.\n\nOn the back, in soft pencil or a photo-safe pen: names left to right, the year (or \"about\"), the place, who took it, and one line about the day.\n\nClick the link in the bio.\n\nSend this to whoever has the shoebox of old photos.\n\n#familyphotos #oldphotos #familyhistory #genealogy #memorykeeping",
   "media": "car-d5-am/",
   "image_urls": [
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d5-am/01.jpg",
@@ -616,8 +616,26 @@
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d5-am/06.jpg",
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d5-am/07.jpg"
   ],
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b24c32e9ad967ec1ef30a0c",
+  "alt_text": [
+   "How to label old family photos before nobody remembers. Five things to write on the back. Use a soft pencil or a photo-safe pen. Keep swiping.",
+   "Tip 1: Names, left to right. Write \"unknown\" for anyone nobody can name yet. Jackson Family Story book cover.",
+   "Tip 2: The year. Or your best guess, with \"about\" in front. Smith Family Story book cover.",
+   "Tip 3: The place. The town, the house, or whose backyard. Anderson Family Story book cover.",
+   "Tip 4: Who took it. Sometimes the photographer is the story. Rodriguez Family Story book cover.",
+   "Tip 5: One line about the day. A wedding? A Sunday? The new car? Martinez Family Story book cover.",
+   "20 photo spaces, waiting. The Family Story has 20 photo spaces for the pictures that matter most. Jackson, Smith and Anderson covers. 20 family names, $14.99 printable PDF. Hardcover on Amazon for Smith, Williams, Brown and Johnson. Click the link in the bio."
+  ],
+  "buffer_asset_ids": [
+   "6b24c2e5b6b411fed2f90efd",
+   "6b24c2e6331d97ed3434ff9e",
+   "6b24c2e7d0b93e2dd25f766c",
+   "6b24c2e8923ac06a0b17422e",
+   "6b24c2e9f99fd2bd79834377",
+   "6b24c2eab6b411fed2f90f01",
+   "6b24c2ead0b93e2dd25f766e"
+  ]
  },
  {
   "ny_day": "2026-12-18",
@@ -626,9 +644,9 @@
   "dueAt": "2026-12-18T19:30:00+05:30",
   "channel": "threads",
   "type": "post",
-  "text": "Lopez comes from the Latin word for wolf. That's it. That's the post. (Lopezes, you're welcome.)",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "text": "Lopez means \"son of Lope,\" and Lope comes from the Latin lupus: wolf. So somewhere back there, a Lopez had a dad who was basically named Wolf. (Lopezes, you're welcome.)",
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b24c32e1944729d88af2969"
  },
  {
   "ny_day": "2026-12-18",
@@ -640,8 +658,8 @@
   "text": "Which last name comes from a wolf? Lopez.\n\nLopez: \"son of Lope,\" from the Latin lupus, wolf.\nHernandez: \"son of Hernando\" (Fernando), often read as \"bold voyager.\"\nJackson: \"son of Jack,\" and Jack came from John.\n\nClick the link in the bio.\n\nSend this to a Lopez, a Hernandez or a Jackson.\n\n#surnames #lastname #familyhistory #genealogy #namemeaning",
   "media": "reel-d5.mp4",
   "buffer_asset_id": "6b1ef0f975ca88f1d01cbb7b",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b24c32f4487d8c96923b754"
  },
  {
   "ny_day": "2026-12-18",
@@ -651,8 +669,8 @@
   "channel": "threads",
   "type": "post",
   "text": "Ask your mom what she wanted to be when she was ten. Then ask what changed. Report back.",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b24c32f9ad967ec1ef30a0e"
  },
  {
   "ny_day": "2026-12-18",
@@ -672,8 +690,26 @@
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d5-pm/06.jpg",
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/car-d5-pm/07.jpg"
   ],
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b24c32f9ad967ec1ef30a0f",
+  "alt_text": [
+   "What is inside a family history book. One book. Your family's name on the cover. Four generations inside. Keep swiping.",
+   "Inside 1: A four-generation tree, plus a maternal tree and a paternal tree. Hernandez Family Story book cover.",
+   "Inside 2: 13 sections. Roots, important people, traditions, milestones and more. Smith Family Story book cover.",
+   "Inside 3: 7 recipe cards, for the dishes your family can't do without. Garcia Family Story book cover.",
+   "Inside 4: 20 photo spaces, for the pictures worth keeping. Moore Family Story book cover.",
+   "Inside 5: 6 letter pages, for the words you want to leave behind. Thomas Family Story book cover.",
+   "20 family names. Find yours. 150 pages. Print it at home or at a print shop. Rodriguez, Johnson and Lopez covers. 20 family names, $14.99 printable PDF. Hardcover on Amazon for Smith, Williams, Brown and Johnson. Click the link in the bio."
+  ],
+  "buffer_asset_ids": [
+   "6b24c300cd50b53ade9112bb",
+   "6b24c301f99fd2bd79834385",
+   "6b24c302923ac06a0b17423f",
+   "6b24c302eecd3567498114ea",
+   "6b24c303cd50b53ade9112bf",
+   "6b24c304d0b93e2dd25f767d",
+   "6b24c305eecd3567498114ef"
+  ]
  },
  {
   "ny_day": "2026-12-18",
@@ -683,8 +719,8 @@
   "channel": "threads",
   "type": "post",
   "text": "Label the back of your photos. Names, year, place. Future you, and every future cousin, will thank you.",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b24c3424487d8c96923b879"
  },
  {
   "ny_day": "2026-12-18",
@@ -696,8 +732,9 @@
   "text": "How to interview your family at Christmas dinner, in three steps.\n\nPick one easy question. Ask the oldest person first. Write the answers down that night, in their exact words.\n\nClick the link in the bio.\n\nSend this to whoever is hosting this year.\n\n#familyhistory #christmasdinner #familytraditions #familystories #memorykeeping",
   "media": "reel2-d5.mp4",
   "video_url": "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/ea7cf0c9b818ba0bf5aa174d0ba1c9e1303fd1cf/campaign/growth-week-2026-12-14/reel2-d5.mp4",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b24c3429ad967ec1ef30ce4",
+  "buffer_asset_id": "6b24c2d8f99fd2bd79834369"
  },
  {
   "ny_day": "2026-12-18",
@@ -706,7 +743,7 @@
   "dueAt": "2026-12-19T05:30:00+05:30",
   "channel": "instagram",
   "type": "post",
-  "text": "Questions to ask your parents while they're home for Christmas: the ones from before they were Mom and Dad.\n\nNumber 4 is the one people tell us they wish they had asked sooner.\n\nWe wrote two books for exactly this: The Woman Behind the Word Mom and The Man Behind the Word Dad, plus The Family Story in 20 family names. All $14.99 printable PDF.\n\nClick the link in the bio.\n\nSend this to your sibling and split the questions.\n\n#questionsforparents #mom #dad #familyhistory #memorykeeping",
+  "text": "Questions to ask your parents while they're home for Christmas: the ones from before they were Mom and Dad.\n\nYou've heard the stories about you. Start with number 4: what were they scared of the year you were born?\n\nClick the link in the bio.\n\nSend this to your sibling and split the questions.\n\n#questionsforparents #mom #dad #familyhistory #memorykeeping",
   "media": "car-d5/",
   "image_urls": [
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d5/01.jpg",
@@ -718,8 +755,28 @@
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d5/07.jpg",
    "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/8bb432fae6d64d379a3652aebae25097ad8b86cd/campaign/growth-week-2026-12-14/car-d5/08.jpg"
   ],
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b24c343c0c7ba1de17b373d",
+  "alt_text": [
+   "Before they were Mom and Dad: 6 questions to ask your parents while they are home for Christmas. You have heard the stories about you. Ask for the ones from before you. Keep swiping.",
+   "Question 01: What did you want to be when you were ten? Then ask what changed. Lines to write their answer.",
+   "Question 02: Where was your first apartment? Ask what the rent was and who lived next door. Lines to write their answer.",
+   "Question 03: What did your first date look like? Their first date, not yours. Lines to write their answer.",
+   "Question 04: What were you scared of the year I was born? You will learn more from this one than any other. Lines to write their answer.",
+   "Question 05: Which song from your teens do you still know by heart? Ask them to sing it. Film it. Lines to write their answer.",
+   "Question 06: What do you wish you had asked your parents? Then ask them the answer, if they know it. Lines to write their answer.",
+   "Write it down before 2027. A family history book keeps their answers next to Grandma's and yours. Johnson, Hernandez and Taylor covers. The Family Story: 20 family names, $14.99 printable PDF. Also in our bio: The Woman Behind the Word Mom and The Man Behind the Word Dad. Click the link in the bio."
+  ],
+  "buffer_asset_ids": [
+   "6b24c306923ac06a0b174243",
+   "6b24c30714537338687fe310",
+   "6b24c308331d97ed3434ffb5",
+   "6b24c309cd50b53ade9112c4",
+   "6b24c30acd50b53ade9112c5",
+   "6b24c30b14537338687fe316",
+   "6b24c30c331d97ed3434ffba",
+   "6b24c30ccd50b53ade9112c6"
+  ]
  },
  {
   "ny_day": "2026-12-18",
@@ -729,8 +786,8 @@
   "channel": "threads",
   "type": "post",
   "text": "Things you can't buy back later: your grandmother's voice telling the story, and the exact way she wrote her recipes.",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b24c3439ad967ec1ef30ce5"
  },
  {
   "ny_day": "2026-12-18",
@@ -740,8 +797,8 @@
   "channel": "threads",
   "type": "post",
   "text": "What did your grandparents call each other? Not their names. The other thing.",
-  "buffer_status": "not_created",
-  "buffer_post_id": null
+  "buffer_status": "scheduled",
+  "buffer_post_id": "6b24c3434487d8c96923b884"
  },
  {
   "ny_day": "2026-12-19",
