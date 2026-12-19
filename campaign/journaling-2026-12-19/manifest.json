@@ -34,7 +34,17 @@
     "Journal page 06 in navy serif type: What do I want 2027 to feel like on an ordinary Tuesday? Not the big goals. The everyday feeling. Three ruled lines below, labeled \"my answer\" in handwriting.",
     "Navy closing page: Save this for the quiet week after Christmas. Which prompt are you starting with? Tell me in the comments."
    ],
-   "buffer_post_id": null
+   "buffer_post_id": "6b261548a35e6e409da1210c",
+   "buffer_asset_ids": [
+    "6b2615033178b18d77b4515c",
+    "6b26150416adc71f1b29cad6",
+    "6b26150471214e902cea06f4",
+    "6b261505443dbef9c09a9da7",
+    "6b2615067ca606f0dc9b4d58",
+    "6b2615077ca606f0dc9b4d59",
+    "6b261508269aecb79897d022",
+    "6b2615088802ed390b7de3ab"
+   ]
   },
   {
    "slot": "2026-12-19T19:30:00+05:30",
@@ -43,7 +53,7 @@
    "type": "threads_text",
    "caption": "Morning pages or bedtime journaling? Tell me which one actually stuck for you, and why.",
    "files": [],
-   "buffer_post_id": null
+   "buffer_post_id": "6b261567d0c4ec9f2a3b24a2"
   },
   {
    "slot": "2026-12-19T22:30:00+05:30",
@@ -62,7 +72,10 @@
     "campaign/journaling-2026-12-19/reelA-frames/4.jpg",
     "campaign/journaling-2026-12-19/reelA-frames/5.jpg"
    ],
-   "buffer_post_id": null
+   "buffer_post_id": "6b2615684d1fecd24a8a3fdc",
+   "buffer_asset_ids": [
+    "6b2614f27ca606f0dc9b4d4c"
+   ]
   },
   {
    "slot": "2026-12-19T23:30:00+05:30",
@@ -71,7 +84,7 @@
    "type": "threads_text",
    "caption": "Writing something down doesn't have to fix it. Sometimes it just moves it out of your head and onto the page, and that's enough for one night.",
    "files": [],
-   "buffer_post_id": null
+   "buffer_post_id": "6b261568d0c4ec9f2a3b24f7"
   },
   {
    "slot": "2026-12-20T02:00:00+05:30",
@@ -99,7 +112,17 @@
     "Journal page 06 in navy serif type: Missed a day? Just write today's date. No catching up, no guilt. The journal waits for you. Three ruled lines below, labeled \"try it here\" in handwriting.",
     "Navy closing page: Save this for January 1st. Send it to the friend who buys a new journal every year."
    ],
-   "buffer_post_id": null
+   "buffer_post_id": "6b261569a35e6e409da12872",
+   "buffer_asset_ids": [
+    "6b2615178802ed390b7de3b2",
+    "6b26151716adc71f1b29cae3",
+    "6b261518443dbef9c09a9db5",
+    "6b26151971214e902cea0703",
+    "6b26151a71214e902cea0704",
+    "6b26151b3178b18d77b4516a",
+    "6b26151b269aecb79897d02b",
+    "6b26151c6543c7db530ee7fb"
+   ]
   },
   {
    "slot": "2026-12-20T03:00:00+05:30",
@@ -108,7 +131,7 @@
    "type": "threads_text",
    "caption": "3 journal prompts for a slow Saturday:\n1. What did I do this week that I'm quietly proud of?\n2. What am I putting off, and what's the smallest first step?\n3. What would real rest look like this weekend?\n#journaling",
    "files": [],
-   "buffer_post_id": null
+   "buffer_post_id": "6b26156987352906be00a54b"
   },
   {
    "slot": "2026-12-20T04:00:00+05:30",
@@ -127,7 +150,10 @@
     "campaign/journaling-2026-12-19/reelB-frames/4.jpg",
     "campaign/journaling-2026-12-19/reelB-frames/5.jpg"
    ],
-   "buffer_post_id": null
+   "buffer_post_id": "6b26156987352906be00a54d",
+   "buffer_asset_ids": [
+    "6b2614f371214e902cea06e5"
+   ]
   },
   {
    "slot": "2026-12-20T05:30:00+05:30",
@@ -155,7 +181,17 @@
     "Journal page 06 in navy serif type: One word for how today felt: Circle it. Keep it. Three ruled lines below, labeled \"write it here\" in handwriting.",
     "Navy closing page: Save this page for the nights you don't know what to write. Send it to someone who journals."
    ],
-   "buffer_post_id": null
+   "buffer_post_id": "6b26156aa35e6e409da12876",
+   "buffer_asset_ids": [
+    "6b26152a6543c7db530ee803",
+    "6b26152b6543c7db530ee804",
+    "6b26152c443dbef9c09a9dbb",
+    "6b26152d7ca606f0dc9b4d70",
+    "6b26152e269aecb79897d032",
+    "6b26152f269aecb79897d033",
+    "6b26152f16adc71f1b29caf1",
+    "6b26153016adc71f1b29caf2"
+   ]
   },
   {
    "slot": "2026-12-20T07:00:00+05:30",
@@ -164,7 +200,7 @@
    "type": "threads_text",
    "caption": "Before bed, write down one thing that went right today. Just one. Small is fine.",
    "files": [],
-   "buffer_post_id": null
+   "buffer_post_id": "6b26156a4d1fecd24a8a3fe2"
   },
   {
    "slot": "2026-12-20T08:30:00+05:30",
@@ -173,7 +209,7 @@
    "type": "threads_text",
    "caption": "Less than a week until Christmas. Before it gets loud, write down what you want to remember about this December. Not the to-do list. The moments.",
    "files": [],
-   "buffer_post_id": null
+   "buffer_post_id": "6b26156aa35e6e409da12879"
   }
  ]
 }
