@@ -43,3 +43,14 @@ so the repository stays small.
 Buffer's free plan allows 10 scheduled posts per channel (Buffer FAQ, checked 20 Dec 2026), so
 Instagram and Threads can each hold about two days ahead. The daily run tops each channel back up to
 10 from this plan. Pinterest can hold 10 pins once Buffer shows the boards.
+
+## Variety (added 20 Dec 2026)
+- Carousels rotate 4 looks (ivory, navy, blush, notebook); a day's 3 carousels never share one.
+- About two thirds of "6 prompts for..." titles drop the number; the count moves to a small seal.
+- Captions rotate 4 shapes (full list, teaser + swipe, arrow list, short search-friendly) and never
+  repeat a call to action or closing card within a day.
+- Reels are animated (text reveals, progress bar, cross-fades) in 3 rotating formats: cards,
+  countdown, handwritten. Music is the brand's own original tracks in content/music/, baked in.
+  Covers: Buffer thumbnailOffset = manifest thumbnail_offset_ms.
+- Pins rotate 3 styles: list, checklist, single big question.
+- 21 Dec 2026 was scheduled before these changes and keeps the original look.
