@@ -14,8 +14,9 @@
    "key": "carA",
    "channel": "instagram",
    "type": "carousel",
-   "caption": "Journal prompts to discover your core values 📖\n\n1. When did I feel proud of a choice I made?\n2. What makes me angry about the world?\n3. What do I admire most in other people?\n4. What would I never compromise on?\n5. Where do I spend my free time and money?\n6. What does a meaningful life look like to me?\n7. Pick five values. Circle the top two.\n\nKeep it for later, and tell me which one surprised you.\n\n#journalprompts #journalinspiration #dailyjournal #journalinghabit",
+   "caption": "Journal prompts to discover your core values\nYour values are your compass. 📖\n\n→ When did I feel proud of a choice I made?\n→ What makes me angry about the world?\n→ What do I admire most in other people?\n→ What would I never compromise on?\n→ Where do I spend my free time and money?\n→ What does a meaningful life look like to me?\n→ Pick five values. Circle the top two.\n\nKeep it for later, and tell me which one surprised you.\n\n#journalprompts #journalinspiration #dailyjournal #journalinghabit",
    "buffer_post_id": null,
+   "look": "ivory",
    "files": [
     "campaign/3-month-plan/media/2027-01-18/carA/01.jpg",
     "campaign/3-month-plan/media/2027-01-18/carA/02.jpg",
@@ -28,15 +29,15 @@
     "campaign/3-month-plan/media/2027-01-18/carA/09.jpg"
    ],
    "alt_text": [
-    "Ivory title page with a brass border: 7 prompts to find what really matters to you. Your values are your compass. Keep swiping.",
-    "Journal page 01 in navy serif type: When did I feel proud of a choice I made? What value was behind it? Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Journal page 02 in navy serif type: What makes me angry about the world? The opposite is a value. Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Journal page 03 in navy serif type: What do I admire most in other people? You likely value it too. Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Journal page 04 in navy serif type: What would I never compromise on? Write it down. Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Journal page 05 in navy serif type: Where do I spend my free time and money? Does it match what I say matters? Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Journal page 06 in navy serif type: What does a meaningful life look like to me? In plain words. Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Journal page 07 in navy serif type: Pick five values. Circle the top two. Keep them close this year. Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Navy closing page: Keep this somewhere safe. Your future self will want to read it."
+    "Ivory page with a brass border, title: 7 prompts to find what really matters to you. Your values are your compass. Keep swiping.",
+    "Ivory page with a brass border, number 1 in serif type: When did I feel proud of a choice I made? What value was behind it? Space below to write, labeled \"my answer\".",
+    "Ivory page with a brass border, number 2 in serif type: What makes me angry about the world? The opposite is a value. Space below to write, labeled \"my answer\".",
+    "Ivory page with a brass border, number 3 in serif type: What do I admire most in other people? You likely value it too. Space below to write, labeled \"my answer\".",
+    "Ivory page with a brass border, number 4 in serif type: What would I never compromise on? Write it down. Space below to write, labeled \"my answer\".",
+    "Ivory page with a brass border, number 5 in serif type: Where do I spend my free time and money? Does it match what I say matters? Space below to write, labeled \"my answer\".",
+    "Ivory page with a brass border, number 6 in serif type: What does a meaningful life look like to me? In plain words. Space below to write, labeled \"my answer\".",
+    "Ivory page with a brass border, number 7 in serif type: Pick five values. Circle the top two. Keep them close this year. Space below to write, labeled \"my answer\".",
+    "Closing page: Keep this somewhere safe. Your future self will want to read it."
    ]
   },
   {
@@ -44,7 +45,7 @@
    "key": "thrA",
    "channel": "threads",
    "type": "threads_text",
-   "caption": "Writing down my values didn't change my life overnight, but it made saying no a lot easier. If it doesn't fit, it doesn't fit.",
+   "caption": "Writing down your values won't change your life overnight, but it makes saying no a lot easier. If it doesn't fit, it doesn't fit.",
    "buffer_post_id": null,
    "files": []
   },
@@ -53,7 +54,7 @@
    "key": "reelA",
    "channel": "instagram",
    "type": "reel",
-   "caption": "Journal prompts to figure out your values 📖\n\nWhat do I admire in others?\nWhen do I feel most like myself?\nWhat would I fight for?\nWhat can't I stand?\n\nSave this for your next quiet ten minutes.\n\n#journalprompts #journalwithme #journalinspo #journalinghabit",
+   "caption": "Journal prompts to figure out your values\nStart with these. 📖\n\nSave this for your next quiet ten minutes.\n\n#journalprompts #journalwithme #journalinspo #journalinghabit",
    "buffer_post_id": null,
    "files": [
     "campaign/3-month-plan/media/2027-01-18/reelA.mp4"
@@ -65,7 +66,11 @@
     "campaign/3-month-plan/media/2027-01-18/reelA-frames/3.jpg",
     "campaign/3-month-plan/media/2027-01-18/reelA-frames/4.jpg",
     "campaign/3-month-plan/media/2027-01-18/reelA-frames/5.jpg"
-   ]
+   ],
+   "format": "countdown",
+   "music": "content/music/track_01.mp3 (brand's own original track)",
+   "seconds": 16.2,
+   "thumbnail_offset_ms": 1200
   },
   {
    "slot": "2027-01-18T23:30:00+05:30",
@@ -81,8 +86,9 @@
    "key": "carB",
    "channel": "instagram",
    "type": "carousel",
-   "caption": "How to use your journal to make better decisions 🌙\n\n1. Write the decision at the top of the page.\n2. List your options.\n3. For each, write how it would feel in a year.\n4. Check each against your top values.\n5. Sleep on it.\n6. Write your choice and why.\n\nKeep this for the next time you fall off. No guilt needed.\n\n#journalprompts #journalcommunity #journalingroutine #journalinghabit",
+   "caption": "How to use your journal to make better decisions 🌙\n\n1. Write the decision at the top of the page.\n2. List your options.\n...and 4 more on the slides. Swipe 👉\n\nWhich step would you try first?\n\nSimple journaling ideas for a daily writing habit.\n#journalprompts #journalcommunity #journalingroutine #journalinghabit",
    "buffer_post_id": null,
+   "look": "navy",
    "files": [
     "campaign/3-month-plan/media/2027-01-18/carB/01.jpg",
     "campaign/3-month-plan/media/2027-01-18/carB/02.jpg",
@@ -94,14 +100,14 @@
     "campaign/3-month-plan/media/2027-01-18/carB/08.jpg"
    ],
    "alt_text": [
-    "Ivory title page with a brass border: How to make decisions with your journal. Let your values do the deciding. Keep swiping.",
-    "Journal page 01 in navy serif type: Write the decision at the top of the page. As a question. Three ruled lines below, labeled \"my version\" in handwriting.",
-    "Journal page 02 in navy serif type: List your options. Even the unlikely ones. Three ruled lines below, labeled \"my version\" in handwriting.",
-    "Journal page 03 in navy serif type: For each, write how it would feel in a year. Picture it. Three ruled lines below, labeled \"my version\" in handwriting.",
-    "Journal page 04 in navy serif type: Check each against your top values. Which fits? Three ruled lines below, labeled \"my version\" in handwriting.",
-    "Journal page 05 in navy serif type: Sleep on it. Then read it again in the morning. Three ruled lines below, labeled \"my version\" in handwriting.",
-    "Journal page 06 in navy serif type: Write your choice and why. Future you will want to know. Three ruled lines below, labeled \"my version\" in handwriting.",
-    "Navy closing page: Try one tonight. Tell me which one you're keeping."
+    "Dark navy page with a brass border, title: How to make decisions with your journal. Let your values do the deciding. Keep swiping.",
+    "Dark navy page with a brass border, number 1 in serif type: Write the decision at the top of the page. As a question. Space below to write, labeled \"my version\".",
+    "Dark navy page with a brass border, number 2 in serif type: List your options. Even the unlikely ones. Space below to write, labeled \"my version\".",
+    "Dark navy page with a brass border, number 3 in serif type: For each, write how it would feel in a year. Picture it. Space below to write, labeled \"my version\".",
+    "Dark navy page with a brass border, number 4 in serif type: Check each against your top values. Which fits? Space below to write, labeled \"my version\".",
+    "Dark navy page with a brass border, number 5 in serif type: Sleep on it. Then read it again in the morning. Space below to write, labeled \"my version\".",
+    "Dark navy page with a brass border, number 6 in serif type: Write your choice and why. Future you will want to know. Space below to write, labeled \"my version\".",
+    "Closing page: Try one tonight. Tell me which one you're keeping."
    ]
   },
   {
@@ -130,7 +136,11 @@
     "campaign/3-month-plan/media/2027-01-18/reelB-frames/3.jpg",
     "campaign/3-month-plan/media/2027-01-18/reelB-frames/4.jpg",
     "campaign/3-month-plan/media/2027-01-18/reelB-frames/5.jpg"
-   ]
+   ],
+   "format": "handwritten",
+   "music": "content/music/track_02.mp3 (brand's own original track)",
+   "seconds": 17.0,
+   "thumbnail_offset_ms": 1200
   },
   {
    "slot": "2027-01-19T05:30:00+05:30",
@@ -139,6 +149,7 @@
    "type": "carousel",
    "caption": "Fill in your personal values journal page 🌿\n\nMy top three values...\nI live them when I...\nI forget them when I...\nOne way to honor them this week...\nA value I'm growing into...\nWhat these say about me...\n\nScreenshot it and fill it in tonight.\n\n#journalprompts #journalinspiration #journalingcommunity #journalinghabit",
    "buffer_post_id": null,
+   "look": "blush",
    "files": [
     "campaign/3-month-plan/media/2027-01-18/carC/01.jpg",
     "campaign/3-month-plan/media/2027-01-18/carC/02.jpg",
@@ -150,14 +161,14 @@
     "campaign/3-month-plan/media/2027-01-18/carC/08.jpg"
    ],
    "alt_text": [
-    "Ivory title page with a brass border: My values page. Name what matters most. Keep swiping.",
-    "Journal page 01 in navy serif type: My top three values Name them. Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Journal page 02 in navy serif type: I live them when I Actions. Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Journal page 03 in navy serif type: I forget them when I Be honest. Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Journal page 04 in navy serif type: One way to honor them this week Small. Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Journal page 05 in navy serif type: A value I'm growing into Aspirational. Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Journal page 06 in navy serif type: What these say about me Reflect. Three ruled lines below, labeled \"my answer\" in handwriting.",
-    "Navy closing page: Your answers stay yours. Share the page, not the words, if you like."
+    "Soft blush page, title: My values page. Name what matters most. Keep swiping.",
+    "Soft blush page, number 1 in serif type: My top three values Name them. Space below to write, labeled \"my answer\".",
+    "Soft blush page, number 2 in serif type: I live them when I Actions. Space below to write, labeled \"my answer\".",
+    "Soft blush page, number 3 in serif type: I forget them when I Be honest. Space below to write, labeled \"my answer\".",
+    "Soft blush page, number 4 in serif type: One way to honor them this week Small. Space below to write, labeled \"my answer\".",
+    "Soft blush page, number 5 in serif type: A value I'm growing into Aspirational. Space below to write, labeled \"my answer\".",
+    "Soft blush page, number 6 in serif type: What these say about me Reflect. Space below to write, labeled \"my answer\".",
+    "Closing page: Your answers stay yours. Share the page, not the words, if you like."
    ]
   },
   {
@@ -184,7 +195,8 @@
    "file": "campaign/3-month-plan/media/2027-01-18/pins/carA.jpg",
    "board": "journal prompts",
    "title": "7 prompts to find what really matters to you",
-   "description": "Journal prompts to discover your core values When did I feel proud of a choice I made? What makes me angry about the world? Save this pin for your next journaling session.",
+   "style": "checklist",
+   "description": "Journal prompts to discover your core values Evening journal prompts for a calmer mind. When did I feel proud of a choice I made? What makes me angry about the world? Save this pin for your next journaling session.",
    "alt_text": "Pin: 7 prompts to find what really matters to you. When did I feel proud of a choice I made? What makes me angry about the world? What do I admire most in other people? What would I never compromise on? Where do I spend my free time and money? What does a meaningful life look like to me? Pick five values. Circle the top two.",
    "buffer_post_id": null
   },
@@ -192,7 +204,8 @@
    "file": "campaign/3-month-plan/media/2027-01-18/pins/carB.jpg",
    "board": "journaling",
    "title": "How to make decisions with your journal",
-   "description": "How to use your journal to make better decisions Write the decision at the top of the page. List your options. Save this pin for your next journaling session.",
+   "style": "question",
+   "description": "How to use your journal to make better decisions Simple journaling ideas for a daily writing habit. Write the decision at the top of the page. List your options. Save this pin for your next journaling session.",
    "alt_text": "Pin: How to make decisions with your journal. Write the decision at the top of the page. List your options. For each, write how it would feel in a year. Check each against your top values. Sleep on it. Write your choice and why.",
    "buffer_post_id": null
   },
@@ -200,7 +213,8 @@
    "file": "campaign/3-month-plan/media/2027-01-18/pins/carC.jpg",
    "board": "journal prompts",
    "title": "My values page",
-   "description": "Fill in your personal values journal page My top three values I live them when I Save this pin for your next journaling session.",
+   "style": "list",
+   "description": "Fill in your personal values journal page A fill-in journal page you can copy into any notebook. My top three values I live them when I Save this pin for your next journaling session.",
    "alt_text": "Pin: My values page. My top three values I live them when I I forget them when I One way to honor them this week A value I'm growing into What these say about me",
    "buffer_post_id": null
   }

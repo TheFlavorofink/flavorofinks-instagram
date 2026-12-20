@@ -93,13 +93,60 @@ PEN = {'P': ['my answer:', 'write it here:', 'tonight:', 'just for me:', 'honest
 BOARD = {'P': 'journal prompts', 'H': 'journaling', 'F': 'journal prompts'}
 EMOJI = ['📖', '✨', '🤍', '🕯️', '🌿', '☕', '✍️', '🌙']
 
+# Visual variety (added 20 Dec 2026). Each day's 3 carousels get 3 different looks, Reels rotate
+# 3 formats, pins rotate 3 styles, and captions rotate 4 shapes, so the feed never repeats itself.
+LOOKS = ['ivory', 'navy', 'blush', 'notebook']
+REEL_FORMATS = ['cards', 'countdown', 'handwritten']
+PIN_STYLES = ['list', 'checklist', 'question']
+SEO = {'P': ['Journal prompts for self-reflection and quiet evenings.',
+             'Journaling prompts for self-discovery, written for real, busy days.',
+             'Self-reflection questions for your journal, one at a time.',
+             'Evening journal prompts for a calmer mind.'],
+       'H': ['Journaling tips for beginners and for anyone starting again.',
+             'How to start journaling and keep the habit, without perfection.',
+             'Simple journaling ideas for a daily writing habit.'],
+       'F': ['A fill-in journal page you can copy into any notebook.',
+             'Fill-in-the-blank journal prompts for a five-minute page.',
+             'Guided journal page: copy it, fill it in, keep it.']}
+QUESTION_H = ['Which step would you try first?', 'What usually stops you from journaling?',
+              'Have you tried this before? How did it go?', 'Which step do you already do?',
+              'Morning pages or evening pages, which works for you?']
+QUESTION = ['Which one are you answering first?', 'Which line would be hardest for you?',
+            'Tell me one word you wrote.', 'Which one surprised you?',
+            'Do you journal at night or in the morning?', 'Which one goes in your journal tonight?']
+YEAR_START = '2026-12-21'
+PAUSE = ["Pause on the one that stings a little. That's your prompt for tonight.",
+         "Watch once, then pause on the prompt you'd rather skip. Start there.",
+         "Four prompts, one minute. Pick the one you keep thinking about.",
+         "Screenshot the one you need and give it three lines tonight.",
+         "No need to answer all four. One honest line counts."]
+
+
+def _day_index(date):
+    from datetime import date as D
+    return (D.fromisoformat(date) - D.fromisoformat(YEAR_START)).days
+
+
+def display_title(title, key):
+    """Vary title formats: about two thirds of '6 prompts for...' titles lose the leading number
+    (the count moves to a small badge), so the grid isn't a wall of digits."""
+    m = re.match(r'^(\d+)\s+(.*)$', title)
+    if not m or _h(key + 't') % 3 == 0: return title, None
+    rest = m.group(2); return rest[0].upper() + rest[1:], m.group(1)
+
 
 def _h(s):
     return int(hashlib.md5(s.encode()).hexdigest(), 16)
 
 
-def _pick(pool, key):
-    return pool[_h(key) % len(pool)]
+def _pick(pool, key, used=None):
+    i = _h(key) % len(pool)
+    if used is not None:
+        for _ in range(len(pool)):
+            if pool[i] not in used: break
+            i = (i + 1) % len(pool)
+        used.add(pool[i])
+    return pool[i]
 
 
 def _tags(kind, key, date):
@@ -143,33 +190,57 @@ def parse_all():
 
 def build_day(d):
     """Return the 10 posts (and pins) for one New York day, captions assembled."""
-    date = d['date']; posts = []; ci = ri = ti = 0
+    date = d['date']; posts = []; ci = ri = ti = 0; used = set()
     from datetime import date as D, timedelta
     y, m, dd = map(int, date.split('-')); base = D(y, m, dd)
     for hhmm, off, typ in SLOT_TIMES:
         day = (base + timedelta(days=off)).isoformat(); slot = f'{day}T{hhmm}:00+05:30'
         if typ == 'C':
             c = d['C'][ci]; key = f'{date}-car{ci}'; k = c['kind']; ci += 1
-            emo = _pick(EMOJI, key + 'e')
+            emo = _pick(EMOJI, key + 'e'); n = len(c['items'])
+            look = LOOKS[(_day_index(date) + ci - 1) % 4] if date > YEAR_START else 'ivory'
+            title, badge = display_title(c['title'], key) if date > YEAR_START else (c['title'], None)
             numbered = _h(key) % 3 != 0 and k != 'F'
             lines = [(f'{i + 1}. ' if numbered else '') + t + ('...' if k == 'F' and not t.endswith(('?', '.', ':')) else '')
                      for i, (t, _) in enumerate(c['items'])]
-            cta = _pick({'P': CTA_C, 'H': CTA_H, 'F': CTA_F}[k], key + 'c')
-            end = _pick({'P': END_C, 'H': END_H, 'F': END_F}[k], key + 'x')
-            cap = f"{c['hook']} {emo}\n\n" + '\n'.join(lines) + f"\n\n{cta}\n\n{_tags(k, key, date)}"
+            cta = _pick({'P': CTA_C, 'H': CTA_H, 'F': CTA_F}[k], key + 'c', used if date > YEAR_START else None)
+            end = _pick({'P': END_C, 'H': END_H, 'F': END_F}[k], key + 'x', used if date > YEAR_START else None)
+            seo = _pick(SEO[k], key + 's', used); q = _pick(QUESTION_H if k == 'H' else QUESTION, key + 'q', used); tags = _tags(k, key, date)
+            shape = _h(key + 'shape') % 4 if date > YEAR_START else 0
+            if shape == 0:      # full list
+                cap = f"{c['hook']} {emo}\n\n" + '\n'.join(lines) + f"\n\n{cta}\n\n{tags}"
+            elif shape == 1:    # teaser: two items, then swipe
+                cap = (f"{c['hook']} {emo}\n\n" + '\n'.join(lines[:2]) +
+                       f"\n...and {n - 2} more on the slides. Swipe 👉\n\n{q}\n\n{seo}\n{tags}")
+            elif shape == 2:    # short intro + arrow list
+                cap = (f"{c['hook']}\n{c['sub']} {emo}\n\n" + '\n'.join('→ ' + t for t, _ in c['items']) +
+                       f"\n\n{cta}\n\n{tags}")
+            else:               # micro caption, search line first
+                cap = f"{c['hook']} {emo}\n\n{seo} All {n} are on the slides.\n\n{cta}" + ('' if '?' in cta else ' ' + q) + f"\n\n{tags}"
             posts.append(dict(slot=slot, key=f'car{"ABC"[ci - 1]}', channel='instagram', type='carousel',
-                              kind=k, kicker=c['kicker'], title=c['title'], sub=c['sub'], items=c['items'],
-                              pen=_pick(PEN[k], key + 'p'), end=end, caption=cap,
+                              kind=k, kicker=c['kicker'], title=title, badge=badge, sub=c['sub'], items=c['items'],
+                              look=look, pen=_pick(PEN[k], key + 'p'), end=end, caption=cap,
                               pin=dict(board=BOARD[k], title=c['title'][:100],
-                                       description=(c['hook'] + ' ' + ' '.join(t for t, _ in c['items'][:2]) +
+                                       style=PIN_STYLES[(_day_index(date) + ci - 1) % 3],
+                                       description=(c['hook'] + ' ' + seo + ' ' + ' '.join(t for t, _ in c['items'][:2]) +
                                                     ' Save this pin for your next journaling session.')[:480])))
         elif typ == 'R':
             r = d['R'][ri]; key = f'{date}-reel{ri}'; ri += 1
-            cap = f"{r['hook']} {_pick(EMOJI, key + 'e')}\n\n" + '\n'.join(t for t, _ in r['items']) + \
-                  f"\n\n{_pick(CTA_R, key + 'c')}\n\n{_tags('R', key, date)}"
+            emo = _pick(EMOJI, key + 'e'); tags = _tags('R', key, date)
+            shape = _h(key + 'shape') % 3 if date > YEAR_START else 0
+            if shape == 0:
+                cap = f"{r['hook']} {emo}\n\n" + '\n'.join(t for t, _ in r['items']) + f"\n\n{_pick(CTA_R, key + 'c')}\n\n{tags}"
+            elif shape == 1:
+                cap = (f"{r['hook']} {emo}\n\n{_pick(PAUSE, key + 'p')}\n\n"
+                       f"{_pick(QUESTION, key + 'q')}\n\n{tags}")
+            else:
+                sub = r['sub'].rstrip(':'); sub += '' if sub.endswith(('.', '?', '!')) else '.'
+                cap = f"{r['hook']}\n{sub} {emo}\n\n{_pick(CTA_R, key + 'c')}\n\n{tags}"
             posts.append(dict(slot=slot, key=f'reel{"AB"[ri - 1]}', channel='instagram', type='reel',
                               hook_card=r['hook_card'], sub=r['sub'], items=[t for t, _ in r['items']],
-                              close=_pick(REEL_CLOSE, key + 'x'), caption=cap))
+                              close=_pick(REEL_CLOSE, key + 'x', used if date > YEAR_START else None), caption=cap,
+                              format=REEL_FORMATS[(_day_index(date) + ri - 1) % 3] if date > YEAR_START else 'cards',
+                              track=(_day_index(date) * 2 + ri - 1) % 8 + 1))
         else:
             posts.append(dict(slot=slot, key=f'thr{"ABCDE"[ti]}', channel='threads', type='threads_text',
                               caption=d['T'][ti])); ti += 1
