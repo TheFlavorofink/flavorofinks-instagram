@@ -15,7 +15,7 @@
    "channel": "instagram",
    "type": "carousel",
    "caption": "Journaling prompts for a calmer Christmas week ✨\n\n1. What would make this week feel enough, not perfect?\n2. Which plan am I keeping only out of habit?\n3. Where do I need ten quiet minutes each day?\n4. What am I already dreading, and why?\n5. Who do I want to really talk to this week?\n6. What will I let be imperfect on purpose?\n\nKeep it for later, and tell me which one surprised you.\n\n#journal #reflectionquestions #journalinspiration",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b2789a0c7a6e541bd1c64e3",
    "files": [
     "campaign/3-month-plan/media/2026-12-21/carA/01.jpg",
     "campaign/3-month-plan/media/2026-12-21/carA/02.jpg",
@@ -35,7 +35,8 @@
     "Journal page 05 in navy serif type: Who do I want to really talk to this week? Not just see. Talk to. Three ruled lines below, labeled \"write it here\" in handwriting.",
     "Journal page 06 in navy serif type: What will I let be imperfect on purpose? The wrapping. The table. The timing. Three ruled lines below, labeled \"write it here\" in handwriting.",
     "Navy closing page: Pick one. Write three lines. That counts as journaling."
-   ]
+   ],
+   "commit": "1e263d7b5cc4bfee1c37fade5940371801e4cb0d"
   },
   {
    "slot": "2026-12-21T19:30:00+05:30",
@@ -43,8 +44,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "Today is the winter solstice. From tomorrow the days get a little longer, a minute or two at a time. Feels like a good night to write one line about what you want to grow.",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b2789b1cdca2b4c2a6bccd6",
+   "files": [],
+   "commit": "1e263d7b5cc4bfee1c37fade5940371801e4cb0d"
   },
   {
    "slot": "2026-12-21T22:30:00+05:30",
@@ -52,7 +54,7 @@
    "channel": "instagram",
    "type": "reel",
    "caption": "Winter solstice journaling prompts for the longest night ☕\n\nWhat did this year ask me to be brave about?\nWhat am I ready to let rest until spring?\nWhat small light kept me going this year?\nWhat do I want more of when the days grow longer?\n\nSave this for your next quiet ten minutes.\n\n#journal #journalingcommunity #selfreflection",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b2789be8853afb10b1770b6",
    "files": [
     "campaign/3-month-plan/media/2026-12-21/reelA.mp4"
    ],
@@ -63,7 +65,8 @@
     "campaign/3-month-plan/media/2026-12-21/reelA-frames/3.jpg",
     "campaign/3-month-plan/media/2026-12-21/reelA-frames/4.jpg",
     "campaign/3-month-plan/media/2026-12-21/reelA-frames/5.jpg"
-   ]
+   ],
+   "commit": "1e263d7b5cc4bfee1c37fade5940371801e4cb0d"
   },
   {
    "slot": "2026-12-21T23:30:00+05:30",
@@ -71,8 +74,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "Journaling question for you: do you write in the morning or at night? I keep switching and can't decide which suits me.",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b2789b1425e7504c48ce679",
+   "files": [],
+   "commit": "1e263d7b5cc4bfee1c37fade5940371801e4cb0d"
   },
   {
    "slot": "2026-12-22T02:00:00+05:30",
@@ -80,7 +84,7 @@
    "channel": "instagram",
    "type": "carousel",
    "caption": "How to journal in five minutes a day, even in December 🕯️\n\n1. Open to any page.\n2. Write the date and the time.\n3. Finish this line: right now I feel...\n4. Add one thing that happened today.\n5. End with one thing you need tomorrow.\n6. Close the book. Done.\n\nSave this for when you're ready to start.\n\n#journalprompts #journalingroutine #journalideas #christmasjournal",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b2789f68853afb10b177e43",
    "files": [
     "campaign/3-month-plan/media/2026-12-21/carB/01.jpg",
     "campaign/3-month-plan/media/2026-12-21/carB/02.jpg",
@@ -100,7 +104,8 @@
     "Journal page 05 in navy serif type: End with one thing you need tomorrow. Sleep, a call, a quiet hour. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
     "Journal page 06 in navy serif type: Close the book. Done. Five minutes, kept, beats an hour you never write. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
     "Navy closing page: Save this for when you start. Small pages, kept often."
-   ]
+   ],
+   "commit": "1e263d7b5cc4bfee1c37fade5940371801e4cb0d"
   },
   {
    "slot": "2026-12-22T03:00:00+05:30",
@@ -108,8 +113,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "Tiny prompt for tonight: what's one thing you did today that nobody saw, but you're glad you did?",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b2789b1c7a6e541bd1c677b",
+   "files": [],
+   "commit": "1e263d7b5cc4bfee1c37fade5940371801e4cb0d"
   },
   {
    "slot": "2026-12-22T04:00:00+05:30",
@@ -117,7 +123,7 @@
    "channel": "instagram",
    "type": "reel",
    "caption": "One-line journaling prompts for the busiest week of the year 🌿\n\nToday I'm glad I...\nToday I let go of...\nToday I noticed...\nTomorrow I'll protect time for...\n\nSave this for tonight.\n\n#journalingprompts #selfreflection #mindfuljournaling",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b2789bec7a6e541bd1c6d79",
    "files": [
     "campaign/3-month-plan/media/2026-12-21/reelB.mp4"
    ],
@@ -128,7 +134,8 @@
     "campaign/3-month-plan/media/2026-12-21/reelB-frames/3.jpg",
     "campaign/3-month-plan/media/2026-12-21/reelB-frames/4.jpg",
     "campaign/3-month-plan/media/2026-12-21/reelB-frames/5.jpg"
-   ]
+   ],
+   "commit": "1e263d7b5cc4bfee1c37fade5940371801e4cb0d"
   },
   {
    "slot": "2026-12-22T05:30:00+05:30",
@@ -136,7 +143,7 @@
    "channel": "instagram",
    "type": "carousel",
    "caption": "Fill in your December in six lines tonight 🌿\n\nThe best thing I ate this month...\nA moment I laughed properly...\nSomething I finished...\nSomething I'm still carrying...\nA small kindness I noticed...\nOne word for this December...\n\nFill it in tonight, then send it to someone you'd compare answers with.\n\n#journaling #dailyjournal #journalinspiration #christmasjournal",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b2789f6cdca2b4c2a6bd5ec",
    "files": [
     "campaign/3-month-plan/media/2026-12-21/carC/01.jpg",
     "campaign/3-month-plan/media/2026-12-21/carC/02.jpg",
@@ -156,7 +163,8 @@
     "Journal page 05 in navy serif type: A small kindness I noticed Given or received. Three ruled lines below, labeled \"write it here\" in handwriting.",
     "Journal page 06 in navy serif type: One word for this December Circle it. Three ruled lines below, labeled \"write it here\" in handwriting.",
     "Navy closing page: Fill it in, then keep it. Read it again in a month."
-   ]
+   ],
+   "commit": "1e263d7b5cc4bfee1c37fade5940371801e4cb0d"
   },
   {
    "slot": "2026-12-22T07:00:00+05:30",
@@ -164,8 +172,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "Christmas week journaling idea: keep a \"small good things\" list on your phone. By the 25th you'll have a page of them.",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b2789b2cdca2b4c2a6bccd7",
+   "files": [],
+   "commit": "1e263d7b5cc4bfee1c37fade5940371801e4cb0d"
   },
   {
    "slot": "2026-12-22T08:30:00+05:30",
@@ -173,8 +182,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "3 prompts for a busy Monday:\n1. What actually has to happen this week?\n2. What can wait until January?\n3. What would help me feel rested by Friday?",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b2789b2cdca2b4c2a6bccd8",
+   "files": [],
+   "commit": "1e263d7b5cc4bfee1c37fade5940371801e4cb0d"
   }
  ],
  "pins": [

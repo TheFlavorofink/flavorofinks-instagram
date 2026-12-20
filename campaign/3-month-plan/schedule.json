@@ -1,0 +1,13 @@
+{
+ "note": "Per New York day: render + Buffer status. Updated by the daily autopilot.",
+ "days": {
+  "2026-12-21": {
+   "rendered": true,
+   "instagram_scheduled": 5,
+   "threads_scheduled": 5,
+   "pins_scheduled": 0,
+   "manifest": "campaign/3-month-plan/media/2026-12-21/manifest.json",
+   "scheduled_on": "2026-12-20"
+  }
+ }
+}
