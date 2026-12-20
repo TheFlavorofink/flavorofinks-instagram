@@ -205,3 +205,4 @@ if __name__ == '__main__':
     days = parse_all(); errs = validate(days)
     print(len(days), 'days', min(days) if days else '', '->', max(days) if days else '')
     print('\n'.join(errs) if errs else 'all checks passed')
+    raise SystemExit(1 if errs else 0)

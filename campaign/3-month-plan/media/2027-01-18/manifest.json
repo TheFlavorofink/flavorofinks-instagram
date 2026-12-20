@@ -1,0 +1,208 @@
+{
+ "new_york_day": "2027-01-18",
+ "theme": "values",
+ "timezone": "Asia/Kolkata",
+ "rules": "personal journaling only (owner 18 Dec 2026); Threads text only (15 Dec 2026)",
+ "channels": {
+  "instagram": "6b0d06468541f09ecbf091c8",
+  "threads": "6b0d0a248541f09ecbf0f107",
+  "pinterest": "6b27763c01be4a856c830caa"
+ },
+ "posts": [
+  {
+   "slot": "2027-01-18T19:00:00+05:30",
+   "key": "carA",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "Journal prompts to discover your core values 📖\n\n1. When did I feel proud of a choice I made?\n2. What makes me angry about the world?\n3. What do I admire most in other people?\n4. What would I never compromise on?\n5. Where do I spend my free time and money?\n6. What does a meaningful life look like to me?\n7. Pick five values. Circle the top two.\n\nKeep it for later, and tell me which one surprised you.\n\n#journalprompts #journalinspiration #dailyjournal #journalinghabit",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2027-01-18/carA/01.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carA/02.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carA/03.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carA/04.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carA/05.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carA/06.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carA/07.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carA/08.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carA/09.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: 7 prompts to find what really matters to you. Your values are your compass. Keep swiping.",
+    "Journal page 01 in navy serif type: When did I feel proud of a choice I made? What value was behind it? Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 02 in navy serif type: What makes me angry about the world? The opposite is a value. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 03 in navy serif type: What do I admire most in other people? You likely value it too. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 04 in navy serif type: What would I never compromise on? Write it down. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 05 in navy serif type: Where do I spend my free time and money? Does it match what I say matters? Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 06 in navy serif type: What does a meaningful life look like to me? In plain words. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 07 in navy serif type: Pick five values. Circle the top two. Keep them close this year. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Navy closing page: Keep this somewhere safe. Your future self will want to read it."
+   ]
+  },
+  {
+   "slot": "2027-01-18T19:30:00+05:30",
+   "key": "thrA",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Writing down my values didn't change my life overnight, but it made saying no a lot easier. If it doesn't fit, it doesn't fit.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2027-01-18T22:30:00+05:30",
+   "key": "reelA",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Journal prompts to figure out your values 📖\n\nWhat do I admire in others?\nWhen do I feel most like myself?\nWhat would I fight for?\nWhat can't I stand?\n\nSave this for your next quiet ten minutes.\n\n#journalprompts #journalwithme #journalinspo #journalinghabit",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2027-01-18/reelA.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2027-01-18/reelA-frames/0.jpg",
+    "campaign/3-month-plan/media/2027-01-18/reelA-frames/1.jpg",
+    "campaign/3-month-plan/media/2027-01-18/reelA-frames/2.jpg",
+    "campaign/3-month-plan/media/2027-01-18/reelA-frames/3.jpg",
+    "campaign/3-month-plan/media/2027-01-18/reelA-frames/4.jpg",
+    "campaign/3-month-plan/media/2027-01-18/reelA-frames/5.jpg"
+   ]
+  },
+  {
+   "slot": "2027-01-18T23:30:00+05:30",
+   "key": "thrB",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "If you had to choose three words that describe what matters most to you, what would they be?",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2027-01-19T02:00:00+05:30",
+   "key": "carB",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "How to use your journal to make better decisions 🌙\n\n1. Write the decision at the top of the page.\n2. List your options.\n3. For each, write how it would feel in a year.\n4. Check each against your top values.\n5. Sleep on it.\n6. Write your choice and why.\n\nKeep this for the next time you fall off. No guilt needed.\n\n#journalprompts #journalcommunity #journalingroutine #journalinghabit",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2027-01-18/carB/01.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carB/02.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carB/03.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carB/04.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carB/05.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carB/06.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carB/07.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carB/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: How to make decisions with your journal. Let your values do the deciding. Keep swiping.",
+    "Journal page 01 in navy serif type: Write the decision at the top of the page. As a question. Three ruled lines below, labeled \"my version\" in handwriting.",
+    "Journal page 02 in navy serif type: List your options. Even the unlikely ones. Three ruled lines below, labeled \"my version\" in handwriting.",
+    "Journal page 03 in navy serif type: For each, write how it would feel in a year. Picture it. Three ruled lines below, labeled \"my version\" in handwriting.",
+    "Journal page 04 in navy serif type: Check each against your top values. Which fits? Three ruled lines below, labeled \"my version\" in handwriting.",
+    "Journal page 05 in navy serif type: Sleep on it. Then read it again in the morning. Three ruled lines below, labeled \"my version\" in handwriting.",
+    "Journal page 06 in navy serif type: Write your choice and why. Future you will want to know. Three ruled lines below, labeled \"my version\" in handwriting.",
+    "Navy closing page: Try one tonight. Tell me which one you're keeping."
+   ]
+  },
+  {
+   "slot": "2027-01-19T03:00:00+05:30",
+   "key": "thrC",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "When did you last feel really proud of a choice you made?",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2027-01-19T04:00:00+05:30",
+   "key": "reelB",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Journal prompts for making a big decision ☕\n\nWhat do I really want?\nWhat am I afraid of?\nWhat would I choose if no one was watching?\nWhat will I wish I'd done a year from now?\n\nKeep this for the next time your head is loud.\n\n#journal #journalinspo #journalingprompts",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2027-01-18/reelB.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2027-01-18/reelB-frames/0.jpg",
+    "campaign/3-month-plan/media/2027-01-18/reelB-frames/1.jpg",
+    "campaign/3-month-plan/media/2027-01-18/reelB-frames/2.jpg",
+    "campaign/3-month-plan/media/2027-01-18/reelB-frames/3.jpg",
+    "campaign/3-month-plan/media/2027-01-18/reelB-frames/4.jpg",
+    "campaign/3-month-plan/media/2027-01-18/reelB-frames/5.jpg"
+   ]
+  },
+  {
+   "slot": "2027-01-19T05:30:00+05:30",
+   "key": "carC",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "Fill in your personal values journal page 🌿\n\nMy top three values...\nI live them when I...\nI forget them when I...\nOne way to honor them this week...\nA value I'm growing into...\nWhat these say about me...\n\nScreenshot it and fill it in tonight.\n\n#journalprompts #journalinspiration #journalingcommunity #journalinghabit",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2027-01-18/carC/01.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carC/02.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carC/03.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carC/04.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carC/05.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carC/06.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carC/07.jpg",
+    "campaign/3-month-plan/media/2027-01-18/carC/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: My values page. Name what matters most. Keep swiping.",
+    "Journal page 01 in navy serif type: My top three values Name them. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 02 in navy serif type: I live them when I Actions. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 03 in navy serif type: I forget them when I Be honest. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 04 in navy serif type: One way to honor them this week Small. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 05 in navy serif type: A value I'm growing into Aspirational. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 06 in navy serif type: What these say about me Reflect. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Navy closing page: Your answers stay yours. Share the page, not the words, if you like."
+   ]
+  },
+  {
+   "slot": "2027-01-19T07:00:00+05:30",
+   "key": "thrD",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Decision-making trick: write out both options, then write which one you secretly hoped the coin would land on.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2027-01-19T08:30:00+05:30",
+   "key": "thrE",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Three questions for a Monday:\n1. What matters most to me this week?\n2. Where will I spend my energy?\n3. What can I say no to?",
+   "buffer_post_id": null,
+   "files": []
+  }
+ ],
+ "pins": [
+  {
+   "file": "campaign/3-month-plan/media/2027-01-18/pins/carA.jpg",
+   "board": "journal prompts",
+   "title": "7 prompts to find what really matters to you",
+   "description": "Journal prompts to discover your core values When did I feel proud of a choice I made? What makes me angry about the world? Save this pin for your next journaling session.",
+   "alt_text": "Pin: 7 prompts to find what really matters to you. When did I feel proud of a choice I made? What makes me angry about the world? What do I admire most in other people? What would I never compromise on? Where do I spend my free time and money? What does a meaningful life look like to me? Pick five values. Circle the top two.",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2027-01-18/pins/carB.jpg",
+   "board": "journaling",
+   "title": "How to make decisions with your journal",
+   "description": "How to use your journal to make better decisions Write the decision at the top of the page. List your options. Save this pin for your next journaling session.",
+   "alt_text": "Pin: How to make decisions with your journal. Write the decision at the top of the page. List your options. For each, write how it would feel in a year. Check each against your top values. Sleep on it. Write your choice and why.",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2027-01-18/pins/carC.jpg",
+   "board": "journal prompts",
+   "title": "My values page",
+   "description": "Fill in your personal values journal page My top three values I live them when I Save this pin for your next journaling session.",
+   "alt_text": "Pin: My values page. My top three values I live them when I I forget them when I One way to honor them this week A value I'm growing into What these say about me",
+   "buffer_post_id": null
+  }
+ ]
+}

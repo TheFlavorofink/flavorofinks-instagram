@@ -1,0 +1,206 @@
+{
+ "new_york_day": "2026-12-22",
+ "theme": "gratitude, winter evenings",
+ "timezone": "Asia/Kolkata",
+ "rules": "personal journaling only (owner 18 Dec 2026); Threads text only (15 Dec 2026)",
+ "channels": {
+  "instagram": "6b0d06468541f09ecbf091c8",
+  "threads": "6b0d0a248541f09ecbf0f107",
+  "pinterest": "6b27763c01be4a856c830caa"
+ },
+ "posts": [
+  {
+   "slot": "2026-12-22T19:00:00+05:30",
+   "key": "carA",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "Gratitude journal prompts that go deeper than the usual list 🌙\n\n1. What small thing did I almost not notice today?\n2. What problem did I solve this week without fuss?\n3. What part of my body worked hard for me today?\n4. Who made something easier for me, without being asked?\n5. What do I have now that I once hoped for?\n6. What's one ordinary comfort I'd miss if it was gone?\n\nBookmark this for a quiet evening. Tell me which one got you.\n\n#journaling #reflectionquestions #journalinspiration #christmasjournal",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-22/carA/01.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carA/02.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carA/03.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carA/04.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carA/05.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carA/06.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carA/07.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carA/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: 6 gratitude prompts that go past the usual list. For when the usual answers feel flat. Keep swiping.",
+    "Journal page 01 in navy serif type: What small thing did I almost not notice today? The light, a text, a warm coat. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 02 in navy serif type: What problem did I solve this week without fuss? Give yourself the credit. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 03 in navy serif type: What part of my body worked hard for me today? Feet, hands, lungs, eyes. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 04 in navy serif type: Who made something easier for me, without being asked? Write their name. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 05 in navy serif type: What do I have now that I once hoped for? Old wishes come true quietly. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 06 in navy serif type: What's one ordinary comfort I'd miss if it was gone? Hot water. A favorite mug. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Navy closing page: Pick one. Write three lines. That counts as journaling."
+   ]
+  },
+  {
+   "slot": "2026-12-22T19:30:00+05:30",
+   "key": "thrA",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "I used to think journaling had to be deep to count. Now most of my entries are three lines and a doodle, and I write far more often.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-22T22:30:00+05:30",
+   "key": "reelA",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Specific gratitude journal prompts to try tonight ☕\n\nNot \"my friends.\" Which friend, and what did she do?\nNot \"my home.\" Which corner of it saved me today?\nNot \"good food.\" Which bite, and who made it?\nNot \"health.\" Which part of me showed up today?\n\nKeep this for the next time your head is loud.\n\n#journal #journalwithme #journalinspo",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-22/reelA.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2026-12-22/reelA-frames/0.jpg",
+    "campaign/3-month-plan/media/2026-12-22/reelA-frames/1.jpg",
+    "campaign/3-month-plan/media/2026-12-22/reelA-frames/2.jpg",
+    "campaign/3-month-plan/media/2026-12-22/reelA-frames/3.jpg",
+    "campaign/3-month-plan/media/2026-12-22/reelA-frames/4.jpg",
+    "campaign/3-month-plan/media/2026-12-22/reelA-frames/5.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-22T23:30:00+05:30",
+   "key": "thrB",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "What's the one prompt that always gets you writing? Collecting good ones for the cold nights.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-23T02:00:00+05:30",
+   "key": "carB",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "An evening journaling routine for cozy winter nights ✍️\n\n1. Make a drink you only have at night.\n2. Dim one light and leave your phone in another room.\n3. Write three lines about today.\n4. Note one thing you're looking forward to.\n5. Write tomorrow's top one thing.\n6. Close with a thank you.\n\nBookmark it. Which one do you already do?\n\n#journalprompts #journalwithme #journalcommunity #christmasjournal",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-22/carB/01.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carB/02.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carB/03.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carB/04.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carB/05.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carB/06.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carB/07.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carB/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: An evening journaling routine for winter nights. Ten minutes, warm drink, low light. Keep swiping.",
+    "Journal page 01 in navy serif type: Make a drink you only have at night. The ritual tells your brain it's time. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 02 in navy serif type: Dim one light and leave your phone in another room. The page needs your attention. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 03 in navy serif type: Write three lines about today. What happened, how it felt, what you need. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 04 in navy serif type: Note one thing you're looking forward to. Tomorrow, this week, someday. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 05 in navy serif type: Write tomorrow's top one thing. Just one. It clears your head for sleep. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 06 in navy serif type: Close with a thank you. To yourself, to someone, to the day. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Navy closing page: Try one tonight. Tell me which one you're keeping."
+   ]
+  },
+  {
+   "slot": "2026-12-23T03:00:00+05:30",
+   "key": "thrC",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Tonight's prompt: what made today a little warmer?",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-23T04:00:00+05:30",
+   "key": "reelB",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Bedtime journaling prompts for a racing mind 🤍\n\nWhat's still running through my head?\nWhat can I actually do about it tomorrow?\nWhat's out of my hands tonight?\nWhat's one good thing I can fall asleep thinking about?\n\nSend this to someone who needs a slower evening.\n\n#journalingprompts #mindfuljournaling #cozyjournaling",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-22/reelB.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2026-12-22/reelB-frames/0.jpg",
+    "campaign/3-month-plan/media/2026-12-22/reelB-frames/1.jpg",
+    "campaign/3-month-plan/media/2026-12-22/reelB-frames/2.jpg",
+    "campaign/3-month-plan/media/2026-12-22/reelB-frames/3.jpg",
+    "campaign/3-month-plan/media/2026-12-22/reelB-frames/4.jpg",
+    "campaign/3-month-plan/media/2026-12-22/reelB-frames/5.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-23T05:30:00+05:30",
+   "key": "carC",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "A five senses journal page to fill in tonight 🌙\n\nSomething I saw today...\nSomething I heard...\nSomething I tasted...\nSomething I touched or felt...\nSomething I smelled...\nHow I feel after writing this...\n\nCopy these into your journal, or write on a screenshot.\n\n#journal #gratitudejournal #mindfuljournaling",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-22/carC/01.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carC/02.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carC/03.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carC/04.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carC/05.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carC/06.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carC/07.jpg",
+    "campaign/3-month-plan/media/2026-12-22/carC/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: Today, in five senses. A tiny grounding page for tonight. Keep swiping.",
+    "Journal page 01 in navy serif type: Something I saw today A color, a face, a window. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 02 in navy serif type: Something I heard A song, a voice, the rain. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 03 in navy serif type: Something I tasted The best bite of the day. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 04 in navy serif type: Something I touched or felt A blanket, cold air, a hand. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 05 in navy serif type: Something I smelled Pine, coffee, oranges. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Journal page 06 in navy serif type: How I feel after writing this One word. Three ruled lines below, labeled \"my answer\" in handwriting.",
+    "Navy closing page: Your answers stay yours. Share the page, not the words, if you like."
+   ]
+  },
+  {
+   "slot": "2026-12-23T07:00:00+05:30",
+   "key": "thrD",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Gratitude idea: write down one thing you'd normally complain about, then one way it's quietly helping you. Traffic gave me twenty minutes of a podcast today.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-23T08:30:00+05:30",
+   "key": "thrE",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "3 journal prompts for a dark December evening:\n1. What's lighting me up lately?\n2. What am I hibernating from?\n3. What do I want to wake up to in spring?",
+   "buffer_post_id": null,
+   "files": []
+  }
+ ],
+ "pins": [
+  {
+   "file": "campaign/3-month-plan/media/2026-12-22/pins/carA.jpg",
+   "board": "journal prompts",
+   "title": "6 gratitude prompts that go past the usual list",
+   "description": "Gratitude journal prompts that go deeper than the usual list What small thing did I almost not notice today? What problem did I solve this week without fuss? Save this pin for your next journaling session.",
+   "alt_text": "Pin: 6 gratitude prompts that go past the usual list. What small thing did I almost not notice today? What problem did I solve this week without fuss? What part of my body worked hard for me today? Who made something easier for me, without being asked? What do I have now that I once hoped for? What's one ordinary comfort I'd miss if it was gone?",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2026-12-22/pins/carB.jpg",
+   "board": "journaling",
+   "title": "An evening journaling routine for winter nights",
+   "description": "An evening journaling routine for cozy winter nights Make a drink you only have at night. Dim one light and leave your phone in another room. Save this pin for your next journaling session.",
+   "alt_text": "Pin: An evening journaling routine for winter nights. Make a drink you only have at night. Dim one light and leave your phone in another room. Write three lines about today. Note one thing you're looking forward to. Write tomorrow's top one thing. Close with a thank you.",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2026-12-22/pins/carC.jpg",
+   "board": "journal prompts",
+   "title": "Today, in five senses",
+   "description": "A five senses journal page to fill in tonight Something I saw today Something I heard Save this pin for your next journaling session.",
+   "alt_text": "Pin: Today, in five senses. Something I saw today Something I heard Something I tasted Something I touched or felt Something I smelled How I feel after writing this",
+   "buffer_post_id": null
+  }
+ ]
+}
