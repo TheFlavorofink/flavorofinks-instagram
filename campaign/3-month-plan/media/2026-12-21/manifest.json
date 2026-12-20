@@ -1,0 +1,206 @@
+{
+ "new_york_day": "2026-12-21",
+ "theme": "Christmas week calm, winter solstice day",
+ "timezone": "Asia/Kolkata",
+ "rules": "personal journaling only (owner 18 Dec 2026); Threads text only (15 Dec 2026)",
+ "channels": {
+  "instagram": "6b0d06468541f09ecbf091c8",
+  "threads": "6b0d0a248541f09ecbf0f107",
+  "pinterest": "6b27763c01be4a856c830caa"
+ },
+ "posts": [
+  {
+   "slot": "2026-12-21T19:00:00+05:30",
+   "key": "carA",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "Journaling prompts for a calmer Christmas week ✨\n\n1. What would make this week feel enough, not perfect?\n2. Which plan am I keeping only out of habit?\n3. Where do I need ten quiet minutes each day?\n4. What am I already dreading, and why?\n5. Who do I want to really talk to this week?\n6. What will I let be imperfect on purpose?\n\nKeep it for later, and tell me which one surprised you.\n\n#journal #reflectionquestions #journalinspiration",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-21/carA/01.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carA/02.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carA/03.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carA/04.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carA/05.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carA/06.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carA/07.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carA/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: 6 prompts for a calmer Christmas week. Write before the week gets loud. Keep swiping.",
+    "Journal page 01 in navy serif type: What would make this week feel enough, not perfect? Name one or two things. That's the list. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Journal page 02 in navy serif type: Which plan am I keeping only out of habit? You're allowed to drop it. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Journal page 03 in navy serif type: Where do I need ten quiet minutes each day? Morning coffee, a walk, the car park. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Journal page 04 in navy serif type: What am I already dreading, and why? Write it plainly. It shrinks on paper. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Journal page 05 in navy serif type: Who do I want to really talk to this week? Not just see. Talk to. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Journal page 06 in navy serif type: What will I let be imperfect on purpose? The wrapping. The table. The timing. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Navy closing page: Pick one. Write three lines. That counts as journaling."
+   ]
+  },
+  {
+   "slot": "2026-12-21T19:30:00+05:30",
+   "key": "thrA",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Today is the winter solstice. From tomorrow the days get a little longer, a minute or two at a time. Feels like a good night to write one line about what you want to grow.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-21T22:30:00+05:30",
+   "key": "reelA",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Winter solstice journaling prompts for the longest night ☕\n\nWhat did this year ask me to be brave about?\nWhat am I ready to let rest until spring?\nWhat small light kept me going this year?\nWhat do I want more of when the days grow longer?\n\nSave this for your next quiet ten minutes.\n\n#journal #journalingcommunity #selfreflection",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-21/reelA.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2026-12-21/reelA-frames/0.jpg",
+    "campaign/3-month-plan/media/2026-12-21/reelA-frames/1.jpg",
+    "campaign/3-month-plan/media/2026-12-21/reelA-frames/2.jpg",
+    "campaign/3-month-plan/media/2026-12-21/reelA-frames/3.jpg",
+    "campaign/3-month-plan/media/2026-12-21/reelA-frames/4.jpg",
+    "campaign/3-month-plan/media/2026-12-21/reelA-frames/5.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-21T23:30:00+05:30",
+   "key": "thrB",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Journaling question for you: do you write in the morning or at night? I keep switching and can't decide which suits me.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-22T02:00:00+05:30",
+   "key": "carB",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "How to journal in five minutes a day, even in December 🕯️\n\n1. Open to any page.\n2. Write the date and the time.\n3. Finish this line: right now I feel...\n4. Add one thing that happened today.\n5. End with one thing you need tomorrow.\n6. Close the book. Done.\n\nSave this for when you're ready to start.\n\n#journalprompts #journalingroutine #journalideas #christmasjournal",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-21/carB/01.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carB/02.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carB/03.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carB/04.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carB/05.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carB/06.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carB/07.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carB/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: How to journal when you only have five minutes. No routine needed. Just these steps. Keep swiping.",
+    "Journal page 01 in navy serif type: Open to any page. Not the first one. Any page takes the pressure off. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 02 in navy serif type: Write the date and the time. It anchors the entry, and you've already started. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 03 in navy serif type: Finish this line: right now I feel... One honest word is enough. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 04 in navy serif type: Add one thing that happened today. Small is fine. Toast counts. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 05 in navy serif type: End with one thing you need tomorrow. Sleep, a call, a quiet hour. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 06 in navy serif type: Close the book. Done. Five minutes, kept, beats an hour you never write. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Navy closing page: Save this for when you start. Small pages, kept often."
+   ]
+  },
+  {
+   "slot": "2026-12-22T03:00:00+05:30",
+   "key": "thrC",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Tiny prompt for tonight: what's one thing you did today that nobody saw, but you're glad you did?",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-22T04:00:00+05:30",
+   "key": "reelB",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "One-line journaling prompts for the busiest week of the year 🌿\n\nToday I'm glad I...\nToday I let go of...\nToday I noticed...\nTomorrow I'll protect time for...\n\nSave this for tonight.\n\n#journalingprompts #selfreflection #mindfuljournaling",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-21/reelB.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2026-12-21/reelB-frames/0.jpg",
+    "campaign/3-month-plan/media/2026-12-21/reelB-frames/1.jpg",
+    "campaign/3-month-plan/media/2026-12-21/reelB-frames/2.jpg",
+    "campaign/3-month-plan/media/2026-12-21/reelB-frames/3.jpg",
+    "campaign/3-month-plan/media/2026-12-21/reelB-frames/4.jpg",
+    "campaign/3-month-plan/media/2026-12-21/reelB-frames/5.jpg"
+   ]
+  },
+  {
+   "slot": "2026-12-22T05:30:00+05:30",
+   "key": "carC",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "Fill in your December in six lines tonight 🌿\n\nThe best thing I ate this month...\nA moment I laughed properly...\nSomething I finished...\nSomething I'm still carrying...\nA small kindness I noticed...\nOne word for this December...\n\nFill it in tonight, then send it to someone you'd compare answers with.\n\n#journaling #dailyjournal #journalinspiration #christmasjournal",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-21/carC/01.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carC/02.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carC/03.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carC/04.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carC/05.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carC/06.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carC/07.jpg",
+    "campaign/3-month-plan/media/2026-12-21/carC/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: My December in six lines. Screenshot it, or copy it into your journal. Keep swiping.",
+    "Journal page 01 in navy serif type: The best thing I ate this month Be specific. The flavor, the place. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Journal page 02 in navy serif type: A moment I laughed properly The kind that hurt a little. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Journal page 03 in navy serif type: Something I finished Big or tiny. It still counts. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Journal page 04 in navy serif type: Something I'm still carrying Name it, and that's enough for now. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Journal page 05 in navy serif type: A small kindness I noticed Given or received. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Journal page 06 in navy serif type: One word for this December Circle it. Three ruled lines below, labeled \"write it here\" in handwriting.",
+    "Navy closing page: Fill it in, then keep it. Read it again in a month."
+   ]
+  },
+  {
+   "slot": "2026-12-22T07:00:00+05:30",
+   "key": "thrD",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Christmas week journaling idea: keep a \"small good things\" list on your phone. By the 25th you'll have a page of them.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-22T08:30:00+05:30",
+   "key": "thrE",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "3 prompts for a busy Monday:\n1. What actually has to happen this week?\n2. What can wait until January?\n3. What would help me feel rested by Friday?",
+   "buffer_post_id": null,
+   "files": []
+  }
+ ],
+ "pins": [
+  {
+   "file": "campaign/3-month-plan/media/2026-12-21/pins/carA.jpg",
+   "board": "journal prompts",
+   "title": "6 prompts for a calmer Christmas week",
+   "description": "Journaling prompts for a calmer Christmas week What would make this week feel enough, not perfect? Which plan am I keeping only out of habit? Save this pin for your next journaling session.",
+   "alt_text": "Pin: 6 prompts for a calmer Christmas week. What would make this week feel enough, not perfect? Which plan am I keeping only out of habit? Where do I need ten quiet minutes each day? What am I already dreading, and why? Who do I want to really talk to this week? What will I let be imperfect on purpose?",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2026-12-21/pins/carB.jpg",
+   "board": "journaling",
+   "title": "How to journal when you only have five minutes",
+   "description": "How to journal in five minutes a day, even in December Open to any page. Write the date and the time. Save this pin for your next journaling session.",
+   "alt_text": "Pin: How to journal when you only have five minutes. Open to any page. Write the date and the time. Finish this line: right now I feel... Add one thing that happened today. End with one thing you need tomorrow. Close the book. Done.",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2026-12-21/pins/carC.jpg",
+   "board": "journal prompts",
+   "title": "My December in six lines",
+   "description": "Fill in your December in six lines tonight The best thing I ate this month A moment I laughed properly Save this pin for your next journaling session.",
+   "alt_text": "Pin: My December in six lines. The best thing I ate this month A moment I laughed properly Something I finished Something I'm still carrying A small kindness I noticed One word for this December",
+   "buffer_post_id": null
+  }
+ ]
+}
