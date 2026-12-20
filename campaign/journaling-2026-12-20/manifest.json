@@ -34,7 +34,18 @@
     "Journal page 06 in navy serif type: What do I want to feel when the days get longer again? Lighter? Braver? Calmer? Name it. Three ruled lines below, labeled \"by candlelight\" in handwriting.",
     "Navy closing page: Save this for tomorrow night. Send it to someone who loves a quiet ritual."
    ],
-   "buffer_post_id": null
+   "buffer_post_id": "6b276690ba690c34a120aa98",
+   "buffer_asset_ids": [
+    "6b2766457d05501a253bf021",
+    "6b2766454068b6b35bd37ce9",
+    "6b2766464068b6b35bd37cea",
+    "6b276647e1125a231dcfd604",
+    "6b2766487d05501a253bf025",
+    "6b276649437a3cfb8ff87f3e",
+    "6b27664abe1551a467d3b577",
+    "6b27664b4068b6b35bd37cef"
+   ],
+   "commit": "65e46a5bf29e8e55bfd6b7816262f533b5120c80"
   },
   {
    "slot": "2026-12-20T19:30:00+05:30",
@@ -43,7 +54,8 @@
    "type": "threads_text",
    "caption": "Do you reread your old journals, or never look back? Curious which side you're on.",
    "files": [],
-   "buffer_post_id": null
+   "buffer_post_id": "6b2766918853afb10b0c5905",
+   "commit": "65e46a5bf29e8e55bfd6b7816262f533b5120c80"
   },
   {
    "slot": "2026-12-20T22:30:00+05:30",
@@ -62,7 +74,11 @@
     "campaign/journaling-2026-12-20/reelA-frames/4.jpg",
     "campaign/journaling-2026-12-20/reelA-frames/5.jpg"
    ],
-   "buffer_post_id": null
+   "buffer_post_id": "6b276691425e7504c481d8fb",
+   "buffer_asset_ids": [
+    "6b276643437a3cfb8ff87f3c"
+   ],
+   "commit": "65e46a5bf29e8e55bfd6b7816262f533b5120c80"
   },
   {
    "slot": "2026-12-20T23:30:00+05:30",
@@ -71,7 +87,8 @@
    "type": "threads_text",
    "caption": "Underrated: the boring journal entries. \"Had soup, it rained, walked the long way home.\" Years later, those are the pages that take you right back.",
    "files": [],
-   "buffer_post_id": null
+   "buffer_post_id": "6b276692cdca2b4c2a602eb4",
+   "commit": "65e46a5bf29e8e55bfd6b7816262f533b5120c80"
   },
   {
    "slot": "2026-12-21T02:00:00+05:30",
@@ -99,7 +116,18 @@
     "Journal page 06 in navy serif type: Save a page for things to look forward to. Plans, visits, the first warm day. Add to it all year. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
     "Navy closing page: Save this for the day you open your new journal. Which page are you adding first? Tell me below."
    ],
-   "buffer_post_id": null
+   "buffer_post_id": "6b276692c7a6e541bd110d13",
+   "buffer_asset_ids": [
+    "6b276663e1125a231dcfd60b",
+    "6b276664e1125a231dcfd60c",
+    "6b2766657d05501a253bf032",
+    "6b276666be1551a467d3b57d",
+    "6b27666615ed6f0fc06c788b",
+    "6b276667e1125a231dcfd60f",
+    "6b276668437a3cfb8ff87f4b",
+    "6b276669be1551a467d3b580"
+   ],
+   "commit": "65e46a5bf29e8e55bfd6b7816262f533b5120c80"
   },
   {
    "slot": "2026-12-21T03:00:00+05:30",
@@ -108,7 +136,8 @@
    "type": "threads_text",
    "caption": "3 journal prompts for the last Sunday before Christmas:\n1. What do I want to protect this week?\n2. What am I doing out of habit, not joy?\n3. What would make Friday feel like enough?\n#journalingprompts",
    "files": [],
-   "buffer_post_id": null
+   "buffer_post_id": "6b2766a3ba690c34a120b028",
+   "commit": "65e46a5bf29e8e55bfd6b7816262f533b5120c80"
   },
   {
    "slot": "2026-12-21T04:00:00+05:30",
@@ -127,7 +156,11 @@
     "campaign/journaling-2026-12-20/reelB-frames/4.jpg",
     "campaign/journaling-2026-12-20/reelB-frames/5.jpg"
    ],
-   "buffer_post_id": null
+   "buffer_post_id": "6b2766a3cdca2b4c2a602ee8",
+   "buffer_asset_ids": [
+    "6b2766443bc763acbf47f1cc"
+   ],
+   "commit": "65e46a5bf29e8e55bfd6b7816262f533b5120c80"
   },
   {
    "slot": "2026-12-21T05:30:00+05:30",
@@ -155,7 +188,18 @@
     "Journal page 06 in navy serif type: The first thing I want to do in 2027: Something small you can do on January 1st. Three ruled lines below, labeled \"my 2026\" in handwriting.",
     "Navy closing page: Screenshot this and fill it in tonight. Send it to someone you want to compare answers with."
    ],
-   "buffer_post_id": null
+   "buffer_post_id": "6b2766a4ba690c34a120b029",
+   "buffer_asset_ids": [
+    "6b276669be1551a467d3b582",
+    "6b27666acbd811272167b872",
+    "6b27666b3bc763acbf47f1da",
+    "6b27666c437a3cfb8ff87f4d",
+    "6b27666d3bc763acbf47f1db",
+    "6b27666e15ed6f0fc06c7891",
+    "6b27666fe1125a231dcfd612",
+    "6b27666fbe1551a467d3b586"
+   ],
+   "commit": "65e46a5bf29e8e55bfd6b7816262f533b5120c80"
   },
   {
    "slot": "2026-12-21T07:00:00+05:30",
@@ -164,7 +208,8 @@
    "type": "threads_text",
    "caption": "Tiny prompt for tonight: what's one moment from this weekend you want to remember? One line is plenty.",
    "files": [],
-   "buffer_post_id": null
+   "buffer_post_id": "6b2766a4544619e160e4f7cb",
+   "commit": "65e46a5bf29e8e55bfd6b7816262f533b5120c80"
   },
   {
    "slot": "2026-12-21T08:30:00+05:30",
@@ -173,7 +218,8 @@
    "type": "threads_text",
    "caption": "Tomorrow is the longest night of the year up north. After that, the days slowly get longer again. Good night to write down what you're leaving in the dark, and what you're carrying into 2027.",
    "files": [],
-   "buffer_post_id": null
+   "buffer_post_id": "6b2766a4425e7504c481da25",
+   "commit": "65e46a5bf29e8e55bfd6b7816262f533b5120c80"
   }
  ]
 }
