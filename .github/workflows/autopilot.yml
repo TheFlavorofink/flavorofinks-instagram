@@ -1,0 +1,63 @@
+name: Autopilot (queue the 3-month plan in Buffer)
+
+# Free replacement for the daily Claude task. From 26 Dec 2026 (IST) it renders each plan day and queues
+# it in Buffer. Needs the repository secret BUFFER_API_KEY. Manual runs default to a safe dry run.
+on:
+  schedule:
+    - cron: '30 4,10,16 * * *'     # 10:00, 15:30 and 21:30 IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (render and print only, nothing is sent to Buffer)'
+        type: boolean
+        default: true
+      force:
+        description: 'Ignore the 26 Dec start date'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install tools
+        run: |
+          pip install pillow
+          command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+
+      - name: Queue posts in Buffer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '--dry-run' || '' }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force && '--force' || '' }}
+        run: python3 campaign/3-month-plan/tools/autopilot.py $DRY $FORCE
+
+      - name: Save progress (small files only)
+        if: always()
+        run: |
+          git config user.name "flavorofinks-autopilot"
+          git config user.email "autopilot@users.noreply.github.com"
+          git add campaign/3-month-plan/schedule.json campaign/3-month-plan/last-run.json \
+                  'campaign/3-month-plan/media/*/manifest.json' 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -m "autopilot: queued posts in Buffer"
+          git clean -fdq -- campaign/3-month-plan/media     # drop rendered images/videos, they are not kept
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

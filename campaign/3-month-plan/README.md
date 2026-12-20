@@ -54,3 +54,13 @@ Instagram and Threads can each hold about two days ahead. The daily run tops eac
   Covers: Buffer thumbnailOffset = manifest thumbnail_offset_ms.
 - Pins rotate 3 styles: list, checklist, single big question.
 - 21 Dec 2026 was scheduled before these changes and keeps the original look.
+
+## Free autopilot after the Claude plan ends (added 21 Dec 2026)
+- `tools/autopilot.py` + `.github/workflows/autopilot.yml` do what the daily Claude run did for this plan, on
+  GitHub Actions (free for a public repo): render the plan day if needed, upload the media to Buffer,
+  create each post at its slot (customScheduled), write the Buffer id into `media/DATE/manifest.json`
+  and `schedule.json`, and commit only those small files. Never more than 10 scheduled per channel.
+- Runs 3 times a day (10:00, 15:30, 21:30 IST) and does nothing before 26 Dec 2026 (IST), so it does not
+  overlap with the Claude run. Manual runs (Actions tab > Autopilot > Run workflow) default to a dry run.
+- Needs one GitHub secret: `BUFFER_API_KEY` (Buffer > profile > API > Personal Access > New Key).
+- Pinterest pins are not handled by the job. Look at `last-run.json` for what the last run did or why it stopped.
