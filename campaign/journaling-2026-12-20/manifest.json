@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-20",
+ "new_york_day": "2026-12-20",
+ "timezone": "Asia/Kolkata",
+ "rules": "personal journaling only (owner 18 Dec 2026)",
+ "channels": {
+  "instagram": "6b0d06468541f09ecbf091c8",
+  "threads": "6b0d0a248541f09ecbf0f107"
+ },
+ "posts": [
+  {
+   "slot": "2026-12-20T19:00:00+05:30",
+   "key": "carA",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "Winter solstice journaling prompts for the longest night of the year 🕯️\n\nMonday, December 21 is the winter solstice, the longest night of the year up north. A candle and ten quiet minutes is enough:\n\n1. What is ready to rest in me this winter?\n2. What lit up the dark parts of my year?\n3. What am I ready to leave behind with 2026?\n4. Where did I find quiet this year, and how do I get back there?\n5. What small light do I want to carry into 2027?\n6. What do I want to feel when the days get longer again?\n\nSave this for tomorrow night, and send it to someone who loves a quiet ritual.\n\n#journalingprompts #journaling #journal #cozyjournaling",
+   "files": [
+    "campaign/journaling-2026-12-20/carA/01.jpg",
+    "campaign/journaling-2026-12-20/carA/02.jpg",
+    "campaign/journaling-2026-12-20/carA/03.jpg",
+    "campaign/journaling-2026-12-20/carA/04.jpg",
+    "campaign/journaling-2026-12-20/carA/05.jpg",
+    "campaign/journaling-2026-12-20/carA/06.jpg",
+    "campaign/journaling-2026-12-20/carA/07.jpg",
+    "campaign/journaling-2026-12-20/carA/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: 6 journaling prompts for the longest night. Light a candle. Ten quiet minutes is enough. Keep swiping.",
+    "Journal page 01 in navy serif type: What is ready to rest in me this winter? Not everything has to grow right now. Three ruled lines below, labeled \"by candlelight\" in handwriting.",
+    "Journal page 02 in navy serif type: What lit up the dark parts of my year? A person, a habit, a song, a walk. Three ruled lines below, labeled \"by candlelight\" in handwriting.",
+    "Journal page 03 in navy serif type: What am I ready to leave behind with 2026? Write it down. Then turn the page. Three ruled lines below, labeled \"by candlelight\" in handwriting.",
+    "Journal page 04 in navy serif type: Where did I find quiet this year, and how do I get back there? A place, a time of day, a small ritual. Three ruled lines below, labeled \"by candlelight\" in handwriting.",
+    "Journal page 05 in navy serif type: What small light do I want to carry into 2027? One habit, one hope, one word. Three ruled lines below, labeled \"by candlelight\" in handwriting.",
+    "Journal page 06 in navy serif type: What do I want to feel when the days get longer again? Lighter? Braver? Calmer? Name it. Three ruled lines below, labeled \"by candlelight\" in handwriting.",
+    "Navy closing page: Save this for tomorrow night. Send it to someone who loves a quiet ritual."
+   ],
+   "buffer_post_id": null
+  },
+  {
+   "slot": "2026-12-20T19:30:00+05:30",
+   "key": "thrA",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Do you reread your old journals, or never look back? Curious which side you're on.",
+   "files": [],
+   "buffer_post_id": null
+  },
+  {
+   "slot": "2026-12-20T22:30:00+05:30",
+   "key": "reelA",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Christmas journaling prompts for the last five days before the 25th 🤍\n\nWhat do I actually want to enjoy this week?\nWhat can I let go of before the 25th?\nWho do I want to really talk to, not just see?\nWhat would make this week calm, not perfect?\n\nSave this for Christmas week, and send it to someone who needs a quiet minute.\n\n#journalingprompts #journaling #journalinspo #slowliving",
+   "files": [
+    "campaign/journaling-2026-12-20/reelA.mp4"
+   ],
+   "frames": [
+    "campaign/journaling-2026-12-20/reelA-frames/0.jpg",
+    "campaign/journaling-2026-12-20/reelA-frames/1.jpg",
+    "campaign/journaling-2026-12-20/reelA-frames/2.jpg",
+    "campaign/journaling-2026-12-20/reelA-frames/3.jpg",
+    "campaign/journaling-2026-12-20/reelA-frames/4.jpg",
+    "campaign/journaling-2026-12-20/reelA-frames/5.jpg"
+   ],
+   "buffer_post_id": null
+  },
+  {
+   "slot": "2026-12-20T23:30:00+05:30",
+   "key": "thrB",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Underrated: the boring journal entries. \"Had soup, it rained, walked the long way home.\" Years later, those are the pages that take you right back.",
+   "files": [],
+   "buffer_post_id": null
+  },
+  {
+   "slot": "2026-12-21T02:00:00+05:30",
+   "key": "carB",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "How to set up your 2027 journal: 6 journal layout ideas for the first pages ✨\n\n1. Leave the first two pages blank for an index.\n2. Write one word for the year.\n3. Make a \"how I want 2027 to feel\" page.\n4. Start a prompt bank at the back.\n5. Add a tiny mood grid.\n6. Save a page for things to look forward to.\n\nSave this for the day you open your new journal. Which page are you adding first?\n\n#journalinspiration #journaling #journalwithme #journal",
+   "files": [
+    "campaign/journaling-2026-12-20/carB/01.jpg",
+    "campaign/journaling-2026-12-20/carB/02.jpg",
+    "campaign/journaling-2026-12-20/carB/03.jpg",
+    "campaign/journaling-2026-12-20/carB/04.jpg",
+    "campaign/journaling-2026-12-20/carB/05.jpg",
+    "campaign/journaling-2026-12-20/carB/06.jpg",
+    "campaign/journaling-2026-12-20/carB/07.jpg",
+    "campaign/journaling-2026-12-20/carB/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: How to set up your 2027 journal. Start with these six pages. Then just write. Keep swiping.",
+    "Journal page 01 in navy serif type: Leave the first two pages blank. They become your index in March, once you know what the year is about. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 02 in navy serif type: Write one word for the year. Big letters, middle of the page. Come back to it when you lose the thread. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 03 in navy serif type: Make a \"how I want 2027 to feel\" page. Feelings, not goals. Slow mornings. Fewer rushed Sundays. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 04 in navy serif type: Start a prompt bank at the back. Every good question you find goes here, for the nights you feel stuck. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 05 in navy serif type: Add a tiny mood grid. Twelve columns, thirty-one rows. One color a day takes ten seconds. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Journal page 06 in navy serif type: Save a page for things to look forward to. Plans, visits, the first warm day. Add to it all year. Three ruled lines below, labeled \"sketch it here\" in handwriting.",
+    "Navy closing page: Save this for the day you open your new journal. Which page are you adding first? Tell me below."
+   ],
+   "buffer_post_id": null
+  },
+  {
+   "slot": "2026-12-21T03:00:00+05:30",
+   "key": "thrC",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "3 journal prompts for the last Sunday before Christmas:\n1. What do I want to protect this week?\n2. What am I doing out of habit, not joy?\n3. What would make Friday feel like enough?\n#journalingprompts",
+   "files": [],
+   "buffer_post_id": null
+  },
+  {
+   "slot": "2026-12-21T04:00:00+05:30",
+   "key": "reelB",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Brain dump journaling prompts for nights your head won't quiet down 🤍\n\nWrite everything down first. Then ask:\nWhat's actually urgent, and what just feels urgent?\nWhat am I worrying about that hasn't happened?\nWhat's one thing I can do in ten minutes?\nWhat can wait until after the holidays?\n\nSave this for the next loud night.\n\n#journalingprompts #journaling #journalwithme #journal",
+   "files": [
+    "campaign/journaling-2026-12-20/reelB.mp4"
+   ],
+   "frames": [
+    "campaign/journaling-2026-12-20/reelB-frames/0.jpg",
+    "campaign/journaling-2026-12-20/reelB-frames/1.jpg",
+    "campaign/journaling-2026-12-20/reelB-frames/2.jpg",
+    "campaign/journaling-2026-12-20/reelB-frames/3.jpg",
+    "campaign/journaling-2026-12-20/reelB-frames/4.jpg",
+    "campaign/journaling-2026-12-20/reelB-frames/5.jpg"
+   ],
+   "buffer_post_id": null
+  },
+  {
+   "slot": "2026-12-21T05:30:00+05:30",
+   "key": "carC",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "My 2026 on one page: year-end journaling prompts to fill in tonight 📖\n\nThe best ordinary day of 2026...\nSomething I learned the hard way...\nA song, smell or place that was my year...\nSomething I'm quietly proud of...\nSomething I'm leaving in 2026...\nThe first thing I want to do in 2027...\n\nScreenshot it and fill it in tonight, then send it to someone you want to compare answers with.\n\n#journalingprompts #journaling #journalingcommunity #journal",
+   "files": [
+    "campaign/journaling-2026-12-20/carC/01.jpg",
+    "campaign/journaling-2026-12-20/carC/02.jpg",
+    "campaign/journaling-2026-12-20/carC/03.jpg",
+    "campaign/journaling-2026-12-20/carC/04.jpg",
+    "campaign/journaling-2026-12-20/carC/05.jpg",
+    "campaign/journaling-2026-12-20/carC/06.jpg",
+    "campaign/journaling-2026-12-20/carC/07.jpg",
+    "campaign/journaling-2026-12-20/carC/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory title page with a brass border: My 2026 on one page. Six lines. Screenshot it, or copy it into your journal. Keep swiping.",
+    "Journal page 01 in navy serif type: The best ordinary day of 2026: Not the big one. The one you would happily live again. Three ruled lines below, labeled \"my 2026\" in handwriting.",
+    "Journal page 02 in navy serif type: Something I learned the hard way: Say it kindly. You were figuring it out. Three ruled lines below, labeled \"my 2026\" in handwriting.",
+    "Journal page 03 in navy serif type: A song, smell or place that was my year: The one that will bring 2026 right back. Three ruled lines below, labeled \"my 2026\" in handwriting.",
+    "Journal page 04 in navy serif type: Something I am quietly proud of: Nobody else has to know. Three ruled lines below, labeled \"my 2026\" in handwriting.",
+    "Journal page 05 in navy serif type: Something I am leaving in 2026: A habit, a worry, an old excuse. Three ruled lines below, labeled \"my 2026\" in handwriting.",
+    "Journal page 06 in navy serif type: The first thing I want to do in 2027: Something small you can do on January 1st. Three ruled lines below, labeled \"my 2026\" in handwriting.",
+    "Navy closing page: Screenshot this and fill it in tonight. Send it to someone you want to compare answers with."
+   ],
+   "buffer_post_id": null
+  },
+  {
+   "slot": "2026-12-21T07:00:00+05:30",
+   "key": "thrD",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Tiny prompt for tonight: what's one moment from this weekend you want to remember? One line is plenty.",
+   "files": [],
+   "buffer_post_id": null
+  },
+  {
+   "slot": "2026-12-21T08:30:00+05:30",
+   "key": "thrE",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Tomorrow is the longest night of the year up north. After that, the days slowly get longer again. Good night to write down what you're leaving in the dark, and what you're carrying into 2027.",
+   "files": [],
+   "buffer_post_id": null
+  }
+ ]
+}
