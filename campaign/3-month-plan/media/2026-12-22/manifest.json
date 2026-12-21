@@ -15,7 +15,7 @@
    "channel": "instagram",
    "type": "carousel",
    "caption": "Gratitude journal prompts that go deeper than the usual list 🌙\n\n1. What small thing did I almost not notice today?\n2. What problem did I solve this week without fuss?\n...and 4 more on the slides. Swipe 👉\n\nWhich one goes in your journal tonight?\n\nSelf-reflection questions for your journal, one at a time.\n#journaling #reflectionquestions #journalinspiration #christmasjournal",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b28b7211ade8fa540e8ffc0",
    "look": "navy",
    "files": [
     "campaign/3-month-plan/media/2026-12-22/carA/01.jpg",
@@ -36,7 +36,8 @@
     "Dark navy page with a brass border, number 5 in serif type: What do I have now that I once hoped for? Old wishes come true quietly. Space below to write, labeled \"my answer\".",
     "Dark navy page with a brass border, number 6 in serif type: What's one ordinary comfort I'd miss if it was gone? Hot water. A favorite mug. Space below to write, labeled \"my answer\".",
     "Closing page: Pick one. Write three lines. That counts as journaling."
-   ]
+   ],
+   "commit": "e5f2f8fe27833038fecdddb8a3efde7ef035fd64"
   },
   {
    "slot": "2026-12-22T19:30:00+05:30",
@@ -44,8 +45,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "Journaling doesn't have to be deep to count. Three lines and a doodle is a real entry, and it's much easier to keep doing.",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b28b72169ca630ae275699f",
+   "files": [],
+   "commit": "e5f2f8fe27833038fecdddb8a3efde7ef035fd64"
   },
   {
    "slot": "2026-12-22T22:30:00+05:30",
@@ -53,7 +55,7 @@
    "channel": "instagram",
    "type": "reel",
    "caption": "Specific gratitude journal prompts to try tonight\nSwap the vague for the real. ☕\n\nKeep this for the next time your head is loud.\n\n#journal #journalwithme #journalinspo",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b28b72269ca630ae27569a0",
    "files": [
     "campaign/3-month-plan/media/2026-12-22/reelA.mp4"
    ],
@@ -68,7 +70,8 @@
    "format": "countdown",
    "music": "content/music/track_03.mp3 (brand's own original track)",
    "seconds": 16.2,
-   "thumbnail_offset_ms": 1200
+   "thumbnail_offset_ms": 1200,
+   "commit": "e5f2f8fe27833038fecdddb8a3efde7ef035fd64"
   },
   {
    "slot": "2026-12-22T23:30:00+05:30",
@@ -76,8 +79,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "What's the one prompt that always gets you writing? Collecting good ones for the cold nights.",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b28b722544619e160613ac7",
+   "files": [],
+   "commit": "e5f2f8fe27833038fecdddb8a3efde7ef035fd64"
   },
   {
    "slot": "2026-12-23T02:00:00+05:30",
@@ -85,7 +89,7 @@
    "channel": "instagram",
    "type": "carousel",
    "caption": "An evening journaling routine for cozy winter nights ✍️\n\nHow to start journaling and keep the habit, without perfection. All 6 are on the slides.\n\nBookmark it. Which one do you already do?\n\n#journalprompts #journalwithme #journalcommunity #christmasjournal",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b28b7220a2e7b2b42bf30c3",
    "look": "blush",
    "files": [
     "campaign/3-month-plan/media/2026-12-22/carB/01.jpg",
@@ -106,7 +110,8 @@
     "Soft blush page, number 5 in serif type: Write tomorrow's top one thing. Just one. It clears your head for sleep. Space below to write, labeled \"sketch it here\".",
     "Soft blush page, number 6 in serif type: Close with a thank you. To yourself, to someone, to the day. Space below to write, labeled \"sketch it here\".",
     "Closing page: Try one tonight. Tell me which one you're keeping."
-   ]
+   ],
+   "commit": "e5f2f8fe27833038fecdddb8a3efde7ef035fd64"
   },
   {
    "slot": "2026-12-23T03:00:00+05:30",
@@ -114,8 +119,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "Tonight's prompt: what made today a little warmer?",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b28b72369ca630ae27569a3",
+   "files": [],
+   "commit": "e5f2f8fe27833038fecdddb8a3efde7ef035fd64"
   },
   {
    "slot": "2026-12-23T04:00:00+05:30",
@@ -123,7 +129,7 @@
    "channel": "instagram",
    "type": "reel",
    "caption": "Bedtime journaling prompts for a racing mind 🤍\n\nFour prompts, one minute. Pick the one you keep thinking about.\n\nDo you journal at night or in the morning?\n\n#journalingprompts #mindfuljournaling #cozyjournaling",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b28b723544619e160613b93",
    "files": [
     "campaign/3-month-plan/media/2026-12-22/reelB.mp4"
    ],
@@ -138,7 +144,8 @@
    "format": "handwritten",
    "music": "content/music/track_04.mp3 (brand's own original track)",
    "seconds": 17.0,
-   "thumbnail_offset_ms": 1200
+   "thumbnail_offset_ms": 1200,
+   "commit": "e5f2f8fe27833038fecdddb8a3efde7ef035fd64"
   },
   {
    "slot": "2026-12-23T05:30:00+05:30",
@@ -146,7 +153,7 @@
    "channel": "instagram",
    "type": "carousel",
    "caption": "A five senses journal page to fill in tonight 🌙\n\nGuided journal page: copy it, fill it in, keep it. All 6 are on the slides.\n\nCopy these into your journal, or write on a screenshot. Which one are you answering first?\n\n#journal #gratitudejournal #mindfuljournaling",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b28b723544619e160613b94",
    "look": "notebook",
    "files": [
     "campaign/3-month-plan/media/2026-12-22/carC/01.jpg",
@@ -167,7 +174,8 @@
     "Lined notebook page, number 5 in handwritten type: Something I smelled Pine, coffee, oranges. Space below to write, labeled \"my answer\".",
     "Lined notebook page, number 6 in handwritten type: How I feel after writing this One word. Space below to write, labeled \"my answer\".",
     "Closing page: Your answers stay yours. Share the page, not the words, if you like."
-   ]
+   ],
+   "commit": "e5f2f8fe27833038fecdddb8a3efde7ef035fd64"
   },
   {
    "slot": "2026-12-23T07:00:00+05:30",
@@ -175,8 +183,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "Gratitude idea: write down one thing you'd normally complain about, then one way it's quietly helping you. Traffic, for example, can be twenty minutes for a podcast.",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b28b7241ade8fa540e8ffd2",
+   "files": [],
+   "commit": "e5f2f8fe27833038fecdddb8a3efde7ef035fd64"
   },
   {
    "slot": "2026-12-23T08:30:00+05:30",
@@ -184,8 +193,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "3 journal prompts for a dark December evening:\n1. What's lighting me up lately?\n2. What am I hibernating from?\n3. What do I want to wake up to in spring?",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b28b7241ade8fa540e8ffd3",
+   "files": [],
+   "commit": "e5f2f8fe27833038fecdddb8a3efde7ef035fd64"
   }
  ],
  "pins": [
