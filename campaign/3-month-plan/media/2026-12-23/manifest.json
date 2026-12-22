@@ -15,7 +15,7 @@
    "channel": "instagram",
    "type": "carousel",
    "caption": "Journal prompts to write before the holidays and busy gatherings 📖\n\nHow do I want to feel when I leave each gathering?\nWhat topics am I not getting pulled into this year?\nWhere can I take a five-minute breather?\nWhat's one thing I'm genuinely looking forward to?\nWhat do I need to say no to, kindly?\nHow will I look after myself afterwards?\n\nKeep it for later, and tell me which one surprised you.\n\n#journalprompts #journalideas #reflectionquestions #christmasjournal",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b2a08dfb73269c56623975b",
    "look": "blush",
    "files": [
     "campaign/3-month-plan/media/2026-12-23/carA/01.jpg",
@@ -36,7 +36,8 @@
     "Soft blush page, number 5 in serif type: What do I need to say no to, kindly? Practice the words here. Space below to write, labeled \"just for me\".",
     "Soft blush page, number 6 in serif type: How will I look after myself afterwards? A bath, a quiet morning, a long walk. Space below to write, labeled \"just for me\".",
     "Closing page: One prompt is enough. Come back for the next one tomorrow."
-   ]
+   ],
+   "commit": "e25fb7964db1e004486aab5eecf00e4ab72c402a"
   },
   {
    "slot": "2026-12-23T19:30:00+05:30",
@@ -44,8 +45,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "Holiday season reminder: your journal doesn't need a festive entry. \"Tired, ate cookies, went to bed early\" is a perfectly good page.",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b2a08e057f52dcb11ff9306",
+   "files": [],
+   "commit": "e25fb7964db1e004486aab5eecf00e4ab72c402a"
   },
   {
    "slot": "2026-12-23T22:30:00+05:30",
@@ -53,7 +55,7 @@
    "channel": "instagram",
    "type": "reel",
    "caption": "A two-minute pre-Christmas journal reset ✨\n\nNo need to answer all four. One honest line counts.\n\nWhich line would be hardest for you?\n\n#journalingprompts #slowliving",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b2a08e0b3fbd43a63b6b05a",
    "files": [
     "campaign/3-month-plan/media/2026-12-23/reelA.mp4"
    ],
@@ -68,7 +70,8 @@
    "format": "handwritten",
    "music": "content/music/track_05.mp3 (brand's own original track)",
    "seconds": 17.0,
-   "thumbnail_offset_ms": 1200
+   "thumbnail_offset_ms": 1200,
+   "commit": "e25fb7964db1e004486aab5eecf00e4ab72c402a"
   },
   {
    "slot": "2026-12-23T23:30:00+05:30",
@@ -76,8 +79,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "Honest question: do you keep journaling over the holidays, or take a break until January?",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b2a08e08ce2727aa122ae6f",
+   "files": [],
+   "commit": "e25fb7964db1e004486aab5eecf00e4ab72c402a"
   },
   {
    "slot": "2026-12-24T02:00:00+05:30",
@@ -85,7 +89,7 @@
    "channel": "instagram",
    "type": "carousel",
    "caption": "How to keep journaling over the holidays when your routine falls apart ☕\n\nKeep a small notebook in your bag.\nUse your phone notes, guilt-free.\nWrite before anyone else wakes up.\nSwap entries for lists.\nTake a photo of a moment and write one line about it.\nLet it go for a day if you need to.\n\nBookmark it. Which one do you already do?\n\n#journalingprompts #journalingforbeginners #journalinspiration",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b2a090d57f52dcb11ffa3eb",
    "look": "notebook",
    "files": [
     "campaign/3-month-plan/media/2026-12-23/carB/01.jpg",
@@ -106,7 +110,8 @@
     "Lined notebook page, number 5 in handwritten type: Take a photo of a moment and write one line about it. A visual journal counts. Space below to write, labeled \"try it here\".",
     "Lined notebook page, number 6 in handwritten type: Let it go for a day if you need to. Pick it back up without catching up. Space below to write, labeled \"try it here\".",
     "Closing page: Save this for when you start. Small pages, kept often."
-   ]
+   ],
+   "commit": "e25fb7964db1e004486aab5eecf00e4ab72c402a"
   },
   {
    "slot": "2026-12-24T03:00:00+05:30",
@@ -114,8 +119,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "Before bed, write this down: what's one thing you want to remember about this week before it blurs?",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b2a090db3fbd43a63b6ba75",
+   "files": [],
+   "commit": "e25fb7964db1e004486aab5eecf00e4ab72c402a"
   },
   {
    "slot": "2026-12-24T04:00:00+05:30",
@@ -123,7 +129,7 @@
    "channel": "instagram",
    "type": "reel",
    "caption": "Gentle journaling prompts for when the holidays feel heavy 🤍\n\nWhat am I missing this year?\nWhat would feel comforting, not festive?\nWho can I be honest with this week?\nWhat small thing would get me through tomorrow?\n\nPick one. Write three lines. Done.\n\n#journalingprompts #cozyjournaling #journalwithme",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b2a090d63db521ce1255493",
    "files": [
     "campaign/3-month-plan/media/2026-12-23/reelB.mp4"
    ],
@@ -138,7 +144,8 @@
    "format": "cards",
    "music": "content/music/track_06.mp3 (brand's own original track)",
    "seconds": 16.2,
-   "thumbnail_offset_ms": 1200
+   "thumbnail_offset_ms": 1200,
+   "commit": "e25fb7964db1e004486aab5eecf00e4ab72c402a"
   },
   {
    "slot": "2026-12-24T05:30:00+05:30",
@@ -146,7 +153,7 @@
    "channel": "instagram",
    "type": "carousel",
    "caption": "A pre-Christmas journaling check-in page 🌿\n\nMy energy right now, out of 10...\nWhat I'm excited about...\n...and 4 more on the slides. Swipe 👉\n\nWhich one are you answering first?\n\nFill-in-the-blank journal prompts for a five-minute page.\n#journal #mindfuljournaling #selfreflection",
-   "buffer_post_id": null,
+   "buffer_post_id": "6b2a0935b73269c56623af58",
    "look": "ivory",
    "files": [
     "campaign/3-month-plan/media/2026-12-23/carC/01.jpg",
@@ -167,7 +174,8 @@
     "Ivory page with a brass border, number 5 in serif type: One thing just for me this week Protect it. Space below to write, labeled \"fill it in\".",
     "Ivory page with a brass border, number 6 in serif type: A note to myself on the 26th You did it. Rest now. Space below to write, labeled \"fill it in\".",
     "Closing page: Fill it in, then keep it. Read it again in a month."
-   ]
+   ],
+   "commit": "e25fb7964db1e004486aab5eecf00e4ab72c402a"
   },
   {
    "slot": "2026-12-24T07:00:00+05:30",
@@ -175,8 +183,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "Two days to go. If your head is full, try a brain dump: every task, worry and idea on one page. Then circle only what truly matters before Friday.",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b2a0935b3fbd43a63b6bf48",
+   "files": [],
+   "commit": "e25fb7964db1e004486aab5eecf00e4ab72c402a"
   },
   {
    "slot": "2026-12-24T08:30:00+05:30",
@@ -184,8 +193,9 @@
    "channel": "threads",
    "type": "threads_text",
    "caption": "3 prompts before Christmas:\n1. What am I grateful for this December?\n2. What am I doing just because I always have?\n3. What would make the 25th feel calm?",
-   "buffer_post_id": null,
-   "files": []
+   "buffer_post_id": "6b2a0935b3b57be55d1ec94f",
+   "files": [],
+   "commit": "e25fb7964db1e004486aab5eecf00e4ab72c402a"
   }
  ],
  "pins": [
