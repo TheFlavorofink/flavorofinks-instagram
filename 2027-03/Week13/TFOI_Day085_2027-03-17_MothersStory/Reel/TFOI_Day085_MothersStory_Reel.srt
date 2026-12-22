@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,420
+How well do you know your mother?
+
+2
+00:00:02,560 --> 00:00:05,735
+Favorite song? Not the one she hums.
+
+3
+00:00:05,875 --> 00:00:08,100
+Best subject at school?
+
+4
+00:00:08,240 --> 00:00:10,315
+First best friend?
+
+5
+00:00:10,455 --> 00:00:13,079
+A free day. What would she do?
+
+6
+00:00:13,219 --> 00:00:15,719
+Tell us your score out of five.

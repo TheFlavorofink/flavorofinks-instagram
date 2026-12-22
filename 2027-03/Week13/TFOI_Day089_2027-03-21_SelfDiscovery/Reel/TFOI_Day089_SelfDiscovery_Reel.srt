@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:03,070
+Introduce yourself without your job.
+
+2
+00:00:03,210 --> 00:00:05,585
+"I'm someone who always..."
+
+3
+00:00:05,725 --> 00:00:08,250
+"I can't walk past a bookshop."
+
+4
+00:00:08,390 --> 00:00:11,265
+"People call me when something's broken."
+
+5
+00:00:11,405 --> 00:00:14,005
+Which line sounds most like you?
+
+6
+00:00:14,145 --> 00:00:16,720
+Hello. Lovely to meet you.
