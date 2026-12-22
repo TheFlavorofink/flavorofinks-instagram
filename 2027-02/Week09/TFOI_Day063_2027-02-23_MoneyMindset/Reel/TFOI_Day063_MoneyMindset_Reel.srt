@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:03,170
+What did your family say about money at dinner?
+
+2
+00:00:03,310 --> 00:00:05,885
+"Don't tell anyone what it cost."
+
+3
+00:00:06,025 --> 00:00:07,850
+"We're fine."
+
+4
+00:00:07,990 --> 00:00:09,940
+Who said it most?
+
+5
+00:00:10,080 --> 00:00:12,730
+Does it still follow you round the shop?
+
+6
+00:00:12,870 --> 00:00:15,720
+Write the sentence you'd like instead.

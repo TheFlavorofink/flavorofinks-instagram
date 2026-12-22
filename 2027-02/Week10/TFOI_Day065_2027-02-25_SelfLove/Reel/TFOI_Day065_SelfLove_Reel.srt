@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,045
+You're not lazy.
+
+2
+00:00:02,185 --> 00:00:04,035
+Have you eaten?
+
+3
+00:00:04,175 --> 00:00:06,149
+Have you had water?
+
+4
+00:00:06,289 --> 00:00:08,114
+Did you sleep?
+
+5
+00:00:08,254 --> 00:00:10,654
+Check the boring list first.
+
+6
+00:00:10,794 --> 00:00:13,969
+Then decide how you feel about your life.

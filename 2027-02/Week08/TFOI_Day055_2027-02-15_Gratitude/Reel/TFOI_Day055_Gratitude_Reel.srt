@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,520
+What did you do last Tuesday?
+
+2
+00:00:02,660 --> 00:00:04,535
+Exactly.
+
+3
+00:00:04,675 --> 00:00:07,250
+So leave yourself three clues.
+
+4
+00:00:07,390 --> 00:00:09,390
+Something you saw.
+
+5
+00:00:09,530 --> 00:00:11,655
+Something someone said.
+
+6
+00:00:11,795 --> 00:00:13,995
+Something you'd like again.
