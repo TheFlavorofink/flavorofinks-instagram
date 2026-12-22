@@ -47,7 +47,7 @@ jobs:
         if: always() && env.BUFFER_API_KEY == ''
         env:
           AS_VARIABLE: ${{ vars.BUFFER_API_KEY != '' }}
-          OTHER_NAME: ${{ secrets.BUFFER_KEY != '' || secrets.BUFFER_API != '' || secrets.BUFFER_TOKEN != '' || secrets.BUFFER_API_TOKEN != '' || secrets.BUFFER_ACCESS_TOKEN != '' || secrets.BUFFER != '' }}
+          OTHER_NAME: ${{ secrets.BUFFER_KEY != '' || secrets.BUFFER_API != '' || secrets.BUFFER_TOKEN != '' || secrets.BUFFER_API_TOKEN != '' || secrets.BUFFER_ACCESS_TOKEN != '' || secrets.BUFFER != '' || secrets.AUTOPOST != '' }}
         run: |
           echo "::notice title=Key check::Saved as a variable instead of a secret: $AS_VARIABLE. Saved under a similar name: $OTHER_NAME."
 
