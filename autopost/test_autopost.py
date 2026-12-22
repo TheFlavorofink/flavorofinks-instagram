@@ -90,7 +90,7 @@ class RobotTest(unittest.TestCase):
         self.assertEqual((self.s.creates, self.s.uploads, self.names()), (0, 0, set()))
 
     def test_whole_90_days_go_out_once_and_on_time(self):
-        now = dt.datetime(2026, 12, 22, 21, 17)
+        now = dt.datetime(2026, 12, 22, 9, 17)
         while now < dt.datetime(2027, 3, 23):
             self.assertEqual(self.run_at(now.isoformat()), 0)
             for ch in (IG, TH):
