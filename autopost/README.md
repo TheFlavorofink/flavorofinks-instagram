@@ -51,7 +51,7 @@ Editing `SWITCH.txt` to `ON` or `OFF` does the same.
 - The older jobs no longer post to Instagram or Threads: `autopilot.yml` has no schedule, and the daily Claude task only
   does Pinterest.
 
-The stored content runs from 23 December 2026 to 22 March 2027. The robot warns you 7 days before it ends.
+The stored content runs from 22 December 2026 to 21 March 2027. (On 22 December the posts first planned for 21 March were moved to 22 December, and the last day, 22 March, to 21 March. Do not rebuild those two folders with build_days.py.) The robot warns you 7 days before it ends.
 
 For developers: `python3 autopost/test_autopost.py` runs everything against a pretend Buffer.
 `build_days.py` made the day folders from the output of `campaign/upgrade-90/people/`.
