@@ -1013,8 +1013,11 @@ def words(p, text, note, o):
     top, height = o.get('top', 78), o.get('height', 272)
     width, color = o.get('width', 880), o.get('color', DEEP)
     f, gap, sizes = o['font'], o.get('gap', 1.32), o.get('sizes', [88, 82, 76, 70])
+    sizes = list(sizes) + [int(sizes[-1] * k) for k in (.92, .84, .76, .68)]
     ls, s = artist.fit(text, f, sizes, width, height, gap)
     y0 = top + (height - len(ls) * s * gap) / 2 + s * .86
+    over = y0 + (len(ls) - 1) * s * gap + .28 * s - (o.get('notey', top + height + 56) - 74)
+    y0 -= max(0, min(over, y0 - .76 * s - 58))        # keep air between a long heading and its note
     opaque = o.get('opaque', False)
     if o.get('plate') or o.get('halo'):
         c = o.get('plate') or o['halo']
@@ -1045,9 +1048,9 @@ def foot(p, o):
     if o.get('footplate'):
         p.cover(rect(-10, 1264, W + 10, H + 10), o['footplate'], 1, rough=1.5, closed_curve=False)
     if o.get('footcenter'):
-        p.text('the flavor of inks', W / 2, o['footcenter'], 40, NOTE, o.get('foot', NAVY), anchor='m', opaque=True, painted=False)
+        p.text('the flavor of inks' + o.get('page', ''), W / 2, o['footcenter'], 40, NOTE, o.get('foot', NAVY), anchor='m', opaque=True, painted=False)
         return
-    p.text('the flavor of inks', 60 + o.get('footx', 0), y, 40, NOTE, o.get('foot', NAVY), anchor='l', opaque=True, painted=False)
+    p.text('the flavor of inks' + o.get('page', ''), 60 + o.get('footx', 0), y, 40, NOTE, o.get('foot', NAVY), anchor='l', opaque=True, painted=False)
 
 
 def sample(i, text, note, path, motif='desk'):

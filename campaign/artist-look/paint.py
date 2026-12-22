@@ -5,7 +5,7 @@ washes overlap like real watercolour; gouache() covers, like opaque paint.
 """
 import os
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, features
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H, S = 1080, 1350, 1.5
@@ -254,7 +254,8 @@ class Sheet:
              painted=True, opaque=False):
         """Lettering, glyph by glyph, with a wandering baseline and pooled pigment."""
         f = ImageFont.truetype(font, int(size * S))
-        adv = [f.getlength(s[:i]) for i in range(len(s) + 1)]
+        lig = ['-liga', '-clig', '-dlig'] if features.check('raqm') else None     # glyphs are placed one by one
+        adv = [f.getlength(s[:i], features=lig) for i in range(len(s) + 1)]
         ox = x * S - (adv[-1] / 2 if anchor == "m" else 0)
         im = Image.new("L", (PW, PH))
         dr = 0

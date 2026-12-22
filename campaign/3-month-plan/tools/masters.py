@@ -18,13 +18,16 @@ TAU = 2 * np.pi
 class Pen:
     """Flat drawing on the page in page units."""
 
-    def __init__(self, p):
+    def __init__(self, p, flip=True):
         self.p = p
+        self.flip = flip and bool(getattr(p, 'slide', 0) % 2)       # every other slide mirrors its background
         self.im = Image.fromarray((np.clip(p.img, 0, 1) * 255).astype(np.uint8))
         self.d = ImageDraw.Draw(self.im)
 
     def poly(self, q, c, curved=False, line=None, w=2):
-        q = curve(q, True) if curved else np.asarray(q, float)
+        q = curve(q, True) if curved else np.array(q, float)
+        if self.flip:
+            q = np.c_[W - q[:, 0], q[:, 1]]
         t = [tuple(v) for v in q * S]
         self.d.polygon(t, fill=c)
         if line:
@@ -32,13 +35,18 @@ class Pen:
 
     def dot(self, x, y, r, c, line=None, w=2, ry=None):
         ry = ry or r
+        x = W - x if self.flip else x
         self.d.ellipse(((x - r) * S, (y - ry) * S, (x + r) * S, (y + ry) * S), fill=c, outline=line, width=max(1, int(w * S)))
 
     def line(self, q, c, w=2, curved=True):
-        q = curve(q, n=12) if curved and len(q) > 2 else np.asarray(q, float)
+        q = curve(q, n=12) if curved and len(q) > 2 else np.array(q, float)
+        if self.flip:
+            q = np.c_[W - q[:, 0], q[:, 1]]
         self.d.line([tuple(v) for v in q * S], fill=c, width=max(1, int(w * S)), joint='curve')
 
     def pie(self, x, y, r, a, b, c):
+        if self.flip:
+            x, a, b = W - x, 180 - b, 180 - a
         self.d.pieslice(((x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S), a, b, fill=c)
 
     def leaf(self, x, y, a, l, w, c, vein=None, line=None):
@@ -147,7 +155,7 @@ def monet(p, m):
                      mask=(y > 560), sid=np.where(L.subj, L.sid, 0), chroma=.032)
     p.img = np.clip(img * (1 + emboss(h, 1.))[..., None], 0, 1).astype(np.float32)
     p.img = outline(p, L, (84, 98, 140), 1.4, .55)
-    return dict(font=F('sacramento'), sizes=[132, 122, 112], gap=.98, color=(48, 66, 116), bold=1.5, halo=(232, 230, 236), calm=.76, foot=(48, 66, 116), footplate=(226, 226, 236), notecolor=(48, 66, 116))
+    return dict(font=F('sacramento'), sizes=[132, 122, 112, 100, 92], gap=.96, top=56, height=262, notey=410, color=(48, 66, 116), bold=1.5, halo=(232, 230, 236), calm=.76, foot=(48, 66, 116), footplate=(226, 226, 236), notecolor=(48, 66, 116))
 
 
 def klimt(p, m):
@@ -175,7 +183,7 @@ def klimt(p, m):
     d.done()
     P = pal(gd=(244, 206, 104), bl=(228, 160, 146), nv=(30, 44, 84), sg=(108, 130, 86), iv=(246, 236, 206), sa=(226, 192, 116), dp=(40, 32, 36))
     L = objects(p, m, P, (56, 38, 26), 2.6, .2)
-    d = Pen(p)
+    d = Pen(p, False)
     for q2, slot in L.polys:
         w, h = np.ptp(q2[:, 0]), np.ptp(q2[:, 1])
         if slot in (C_BL, C_SA) and w * h > 5000 and min(w, h) > 60:
@@ -204,7 +212,7 @@ def klimt(p, m):
 def hokusai(p, m):
     yy, xx = grid()
     p.img = bands([(0, (214, 196, 158)), (200, (240, 226, 194)), (900, (244, 232, 204))], yy / S)
-    d = Pen(p)
+    d = Pen(p, False)
     dk, md, lt, fo = (30, 58, 110), (78, 122, 168), (168, 198, 214), (250, 245, 230)
     def wave(pts, crest, flip=False):
         flip = flip != bool(getattr(p, 'slide', 0) % 2)
@@ -267,7 +275,7 @@ def mucha(p, m):
     for sg in (-1, 1):         # whiplash stems in the corners
         for k in range(7):
             o = k * 13
-            d.line([(cx + sg * (505 - o * .2), 1306 - o * .2), (cx + sg * (490 - o), 1190 - o * .5), (cx + sg * (400 - o * 1.5), 1225 + o * .2), (cx + sg * (300 - o * 1.6), 1300 - o * .1), (cx + sg * (262 - o), 1268 + o * .4)],
+            d.line([(cx + sg * (505 - o * .2), 1306 - o * .2), (cx + sg * (490 - o), 1190 - o * .5), (cx + sg * (400 - o * 1.5), 1225 + o * .2), (cx + sg * (300 - o * 1.6), 1300 - o * .1), (cx + sg * (296 - o), 1268 + o * .4)],
                    ln if k % 2 else gold, 2.6)
         for x, y, r in ((462, 505, 42), (478, 595, 26), (380, 494, 25), (470, 1130, 38), (478, 1048, 23)):
             d.flower(cx + sg * x, y, r, (244, 212, 190) if r > 30 else pk, gold, 6, ln)
@@ -343,7 +351,7 @@ def mondrian(p, m):
     P = pal(bl=rd, nv=bl, gd=ye, sg=bl, bu=(228, 230, 230), iv=(252, 249, 240), sa=ye, ro=rd, dp=k)
     objects(p, m, P, k, 6, 0, r=318)
     p.img = np.clip(p.img * (1 + (by_shape(bristle(p, 2, 160, 3), np.zeros((PH, PW), int), p) - .5) * .05)[..., None], 0, 1).astype(np.float32)
-    return dict(font=F('jost-bold'), sizes=[90, 82, 76], gap=1.08, width=840, color=k, notefont=F('jost-regular'), notesize=40, notey=404, height=260, foot=k, footx=122)
+    return dict(font=F('jost-bold'), sizes=[90, 82, 76], gap=1.08, width=840, color=k, notefont=F('jost-regular'), notesize=40, notey=404, height=260, foot=k, footx=345 if d.flip else 122)
 
 
 def seurat(p, m):
@@ -463,7 +471,7 @@ def vermeer(p, m):
     im = np.stack([p.blur(im[..., k].astype(np.float32), 1.6) for k in range(3)], -1)
     glow = p.blur(im.mean(-1).astype(np.float32), 26)
     p.img = np.clip(im * (.9 + .24 * glow)[..., None], 0, 1).astype(np.float32)
-    d = Pen(p)                 # tiny pearls of light on the lit edges
+    d = Pen(p, False)                 # tiny pearls of light on the lit edges
     e = np.argwhere(L.subj & (L.h < .3) & (edges(L, 2) > .5))
     for j, i in e[p.rng.integers(0, len(e), 190)]:
         d.dot(i / S, j / S, p.rng.uniform(1.2, 3.), (255, 248, 222))
@@ -512,7 +520,7 @@ def turner(p, m):
     img = np.where((p.blur(L.subj.astype(np.float32), 6) > .02)[..., None], im, np.stack([p.blur(img[..., k], 5) for k in range(3)], -1))
     img = mix(img, P[C_DP], p.blur(L.ink, 1.3) * .8)
     p.img = np.clip(img + ((by_shape(bristle(p, 4, 120, 2.5), (n * 9).astype(int), p) - .5) * .05)[..., None], 0, 1).astype(np.float32)
-    return dict(font=F('sacramento'), sizes=[132, 122, 112], gap=.98, color=(52, 56, 98), bold=1.7, halo=(248, 226, 186), calm=.76, foot=IVORY)
+    return dict(font=F('sacramento'), sizes=[132, 122, 112, 100, 92], gap=.96, top=56, height=262, notey=410, color=(52, 56, 98), bold=1.7, halo=(248, 226, 186), calm=.76, foot=IVORY)
 
 
 def lautrec(p, m):
@@ -535,7 +543,7 @@ def lautrec(p, m):
     p.img = mix(p.img, col((238, 222, 184)), smooth(.8, .88, sp) * (.25 + .75 * den))     # spatter
     p.img = mix(p.img, col(k), smooth(.93, .97, np.roll(sp, 77, 0)) * den * .7)
     e = np.maximum(edges(L, 4.6) * p.blur(L.subj.astype(np.float32), 3).clip(0, .5) * 2, L.ink) * smooth(-1.1, .2, p.tooth + .2)
-    lite = np.where((xx := grid()[1]) > 760 * S, 1, 0) * (grid()[0] < 1000 * S)
+    lite = np.where((grid()[1] < 320 * S) if d.flip else (grid()[1] > 760 * S), 1, 0) * (grid()[0] < 1000 * S)
     p.img = np.where((lite > 0)[..., None] & ~L.subj[..., None], mix(p.img, col((238, 222, 184)), e), mix(p.img, col(k), e)).astype(np.float32)
     return dict(font=F('ranchers'), sizes=[112, 102, 92], gap=1.0, color=(212, 100, 74), bold=.4, foot=k, notecolor=k)
 
@@ -743,13 +751,13 @@ def af_klint(p, m):
             d.leaf(cx + sg * 452, 1290, -np.pi / 2 + (i - 2) * .42, 108, 19, (yel, lav, crm, lav, blu)[i], k, k)
         d.spiral(cx + sg * 456, 545, 72, k, 3, 3.4, 0, sg), d.spiral(cx + sg * 470, 1130, 34, k, 2.6, 2.6, 1, -sg)
         t = np.linspace(0, 1, 80)
-        d.line(np.c_[cx + sg * (175 + t * 275), 1300 - 40 * np.sin(t * np.pi) + 17 * np.sin(t * 40)], k, 2.2, False)
+        d.line(np.c_[cx + sg * (235 + t * 215), 1300 - 40 * np.sin(t * np.pi) + 17 * np.sin(t * 40)], k, 2.2, False)
         d.dot(cx + sg * 395, 508, 13, yel, k, 2), d.dot(cx + sg * 510, 760, 11, crm, k, 2), d.dot(cx + sg * 510, 950, 11, blu, k, 2)
     d.done()
     P = pal(bl=(236, 150, 136), nv=(74, 96, 156), sg=(142, 172, 134), bu=(128, 160, 206), gd=yel, iv=(253, 247, 232), sa=(236, 204, 164), dp=k)
     objects(p, m, P, k, 2.4, .06, r=285, cy=860)
     p.img = np.clip(p.img * (1 + p.tooth * .02 + (p.fractal((PH, PW), 60, 4) - .5) * .12)[..., None], 0, 1).astype(np.float32)
-    return dict(font=SCRIPT, sizes=[76, 72, 66], gap=1.18, width=960, top=42, height=250, notey=386, color=k, bold=1, footcenter=1334, foot=k)
+    return dict(font=SCRIPT, sizes=[76, 72, 66], gap=1.18, width=960, top=40, height=240, notey=386, color=k, bold=1, footcenter=1334, foot=k)
 
 
 def durer(p, m):
@@ -809,7 +817,7 @@ def hiroshige(p, m):
         d.line([(a, b), (a - l * .26, b + l)], (62, 76, 104) if k % 3 else (236, 232, 218), .9, False)
     d.poly(rect(952, 492, 1016, 700), (222, 132, 110), line=(28, 36, 60), w=2), d.poly(rect(1022, 492, 1050, 640), (240, 220, 170), line=(28, 36, 60), w=2)
     d.done()
-    p.text('fi', 984, 612, 62, NOTE, IVORY, opaque=True)
+    p.text('fi', W - 984 if d.flip else 984, 612, 62, NOTE, IVORY, opaque=True)
     g = by_shape(bristle(p, 1, 420, 2.2), np.zeros_like(L.sid), p)
     p.img = (p.img * (1 + (g - .5) * .1)[..., None]).astype(np.float32)
     return dict(font=F('shippori-mincho'), sizes=[86, 80, 72], gap=1.14, color=(252, 246, 230), opaque=True, bold=.8, foot=(28, 36, 60), footplate=(240, 228, 200))
@@ -942,8 +950,8 @@ def slide(i, text, note, path, motif, n, total):
     p = Sheet(900 + i + n * 37)
     p.slide = n - 1
     o = ARTISTS[i][1](p, motif)
+    o['page'] = f'   {n}/{total}'
     p.img = np.asarray(p.img, np.float32).copy()
     styles.words(p, text, note, o)
     styles.foot(p, o)
-    p.text(f'{n}/{total}', W - 82, 1312, 40, NOTE, o.get('foot', NAVY), anchor='m', opaque=True, painted=False)
     p.save(path)
