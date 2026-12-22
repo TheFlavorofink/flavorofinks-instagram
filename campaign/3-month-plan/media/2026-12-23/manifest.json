@@ -1,0 +1,220 @@
+{
+ "new_york_day": "2026-12-23",
+ "theme": "pre-Christmas, boundaries, rest",
+ "timezone": "Asia/Kolkata",
+ "rules": "personal journaling only (owner 18 Dec 2026); Threads text only (15 Dec 2026)",
+ "channels": {
+  "instagram": "6b0d06468541f09ecbf091c8",
+  "threads": "6b0d0a248541f09ecbf0f107",
+  "pinterest": "6b27763c01be4a856c830caa"
+ },
+ "posts": [
+  {
+   "slot": "2026-12-23T19:00:00+05:30",
+   "key": "carA",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "Journal prompts to write before the holidays and busy gatherings 📖\n\nHow do I want to feel when I leave each gathering?\nWhat topics am I not getting pulled into this year?\nWhere can I take a five-minute breather?\nWhat's one thing I'm genuinely looking forward to?\nWhat do I need to say no to, kindly?\nHow will I look after myself afterwards?\n\nKeep it for later, and tell me which one surprised you.\n\n#journalprompts #journalideas #reflectionquestions #christmasjournal",
+   "buffer_post_id": null,
+   "look": "blush",
+   "files": [
+    "campaign/3-month-plan/media/2026-12-23/carA/01.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carA/02.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carA/03.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carA/04.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carA/05.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carA/06.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carA/07.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carA/08.jpg"
+   ],
+   "alt_text": [
+    "Soft blush page, title: Journal prompts before you see everyone. Write these before the 25th. Keep swiping.",
+    "Soft blush page, number 1 in serif type: How do I want to feel when I leave each gathering? Calm, connected, early to bed. Space below to write, labeled \"just for me\".",
+    "Soft blush page, number 2 in serif type: What topics am I not getting pulled into this year? Decide now, not at the table. Space below to write, labeled \"just for me\".",
+    "Soft blush page, number 3 in serif type: Where can I take a five-minute breather? A walk, the dishes, the porch. Space below to write, labeled \"just for me\".",
+    "Soft blush page, number 4 in serif type: What's one thing I'm genuinely looking forward to? Hold onto it. Space below to write, labeled \"just for me\".",
+    "Soft blush page, number 5 in serif type: What do I need to say no to, kindly? Practice the words here. Space below to write, labeled \"just for me\".",
+    "Soft blush page, number 6 in serif type: How will I look after myself afterwards? A bath, a quiet morning, a long walk. Space below to write, labeled \"just for me\".",
+    "Closing page: One prompt is enough. Come back for the next one tomorrow."
+   ]
+  },
+  {
+   "slot": "2026-12-23T19:30:00+05:30",
+   "key": "thrA",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Holiday season reminder: your journal doesn't need a festive entry. \"Tired, ate cookies, went to bed early\" is a perfectly good page.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-23T22:30:00+05:30",
+   "key": "reelA",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "A two-minute pre-Christmas journal reset ✨\n\nNo need to answer all four. One honest line counts.\n\nWhich line would be hardest for you?\n\n#journalingprompts #slowliving",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-23/reelA.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2026-12-23/reelA-frames/0.jpg",
+    "campaign/3-month-plan/media/2026-12-23/reelA-frames/1.jpg",
+    "campaign/3-month-plan/media/2026-12-23/reelA-frames/2.jpg",
+    "campaign/3-month-plan/media/2026-12-23/reelA-frames/3.jpg",
+    "campaign/3-month-plan/media/2026-12-23/reelA-frames/4.jpg",
+    "campaign/3-month-plan/media/2026-12-23/reelA-frames/5.jpg"
+   ],
+   "format": "handwritten",
+   "music": "content/music/track_05.mp3 (brand's own original track)",
+   "seconds": 17.0,
+   "thumbnail_offset_ms": 1200
+  },
+  {
+   "slot": "2026-12-23T23:30:00+05:30",
+   "key": "thrB",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Honest question: do you keep journaling over the holidays, or take a break until January?",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-24T02:00:00+05:30",
+   "key": "carB",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "How to keep journaling over the holidays when your routine falls apart ☕\n\nKeep a small notebook in your bag.\nUse your phone notes, guilt-free.\nWrite before anyone else wakes up.\nSwap entries for lists.\nTake a photo of a moment and write one line about it.\nLet it go for a day if you need to.\n\nBookmark it. Which one do you already do?\n\n#journalingprompts #journalingforbeginners #journalinspiration",
+   "buffer_post_id": null,
+   "look": "notebook",
+   "files": [
+    "campaign/3-month-plan/media/2026-12-23/carB/01.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carB/02.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carB/03.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carB/04.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carB/05.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carB/06.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carB/07.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carB/08.jpg"
+   ],
+   "alt_text": [
+    "Lined notebook page, title: 6 ways to keep journaling over the holidays. Even when your routine disappears. Keep swiping.",
+    "Lined notebook page, number 1 in handwritten type: Keep a small notebook in your bag. Two minutes in a quiet corner works. Space below to write, labeled \"try it here\".",
+    "Lined notebook page, number 2 in handwritten type: Use your phone notes, guilt-free. You can copy it in later, or not. Space below to write, labeled \"try it here\".",
+    "Lined notebook page, number 3 in handwritten type: Write before anyone else wakes up. The house is quiet for once. Space below to write, labeled \"try it here\".",
+    "Lined notebook page, number 4 in handwritten type: Swap entries for lists. Three good things. Done. Space below to write, labeled \"try it here\".",
+    "Lined notebook page, number 5 in handwritten type: Take a photo of a moment and write one line about it. A visual journal counts. Space below to write, labeled \"try it here\".",
+    "Lined notebook page, number 6 in handwritten type: Let it go for a day if you need to. Pick it back up without catching up. Space below to write, labeled \"try it here\".",
+    "Closing page: Save this for when you start. Small pages, kept often."
+   ]
+  },
+  {
+   "slot": "2026-12-24T03:00:00+05:30",
+   "key": "thrC",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Before bed, write this down: what's one thing you want to remember about this week before it blurs?",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-24T04:00:00+05:30",
+   "key": "reelB",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Gentle journaling prompts for when the holidays feel heavy 🤍\n\nWhat am I missing this year?\nWhat would feel comforting, not festive?\nWho can I be honest with this week?\nWhat small thing would get me through tomorrow?\n\nPick one. Write three lines. Done.\n\n#journalingprompts #cozyjournaling #journalwithme",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-23/reelB.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2026-12-23/reelB-frames/0.jpg",
+    "campaign/3-month-plan/media/2026-12-23/reelB-frames/1.jpg",
+    "campaign/3-month-plan/media/2026-12-23/reelB-frames/2.jpg",
+    "campaign/3-month-plan/media/2026-12-23/reelB-frames/3.jpg",
+    "campaign/3-month-plan/media/2026-12-23/reelB-frames/4.jpg",
+    "campaign/3-month-plan/media/2026-12-23/reelB-frames/5.jpg"
+   ],
+   "format": "cards",
+   "music": "content/music/track_06.mp3 (brand's own original track)",
+   "seconds": 16.2,
+   "thumbnail_offset_ms": 1200
+  },
+  {
+   "slot": "2026-12-24T05:30:00+05:30",
+   "key": "carC",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "A pre-Christmas journaling check-in page 🌿\n\nMy energy right now, out of 10...\nWhat I'm excited about...\n...and 4 more on the slides. Swipe 👉\n\nWhich one are you answering first?\n\nFill-in-the-blank journal prompts for a five-minute page.\n#journal #mindfuljournaling #selfreflection",
+   "buffer_post_id": null,
+   "look": "ivory",
+   "files": [
+    "campaign/3-month-plan/media/2026-12-23/carC/01.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carC/02.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carC/03.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carC/04.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carC/05.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carC/06.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carC/07.jpg",
+    "campaign/3-month-plan/media/2026-12-23/carC/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory page with a brass border, title: Before Christmas: a check-in page. Five lines, honest answers. Keep swiping.",
+    "Ivory page with a brass border, number 1 in serif type: My energy right now, out of 10 No judging the number. Space below to write, labeled \"fill it in\".",
+    "Ivory page with a brass border, number 2 in serif type: What I'm excited about Even one small thing. Space below to write, labeled \"fill it in\".",
+    "Ivory page with a brass border, number 3 in serif type: What's stressing me out Write it here so it's not in your head. Space below to write, labeled \"fill it in\".",
+    "Ivory page with a brass border, number 4 in serif type: What I can drop or delegate Someone else can do the napkins. Space below to write, labeled \"fill it in\".",
+    "Ivory page with a brass border, number 5 in serif type: One thing just for me this week Protect it. Space below to write, labeled \"fill it in\".",
+    "Ivory page with a brass border, number 6 in serif type: A note to myself on the 26th You did it. Rest now. Space below to write, labeled \"fill it in\".",
+    "Closing page: Fill it in, then keep it. Read it again in a month."
+   ]
+  },
+  {
+   "slot": "2026-12-24T07:00:00+05:30",
+   "key": "thrD",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Two days to go. If your head is full, try a brain dump: every task, worry and idea on one page. Then circle only what truly matters before Friday.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-24T08:30:00+05:30",
+   "key": "thrE",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "3 prompts before Christmas:\n1. What am I grateful for this December?\n2. What am I doing just because I always have?\n3. What would make the 25th feel calm?",
+   "buffer_post_id": null,
+   "files": []
+  }
+ ],
+ "pins": [
+  {
+   "file": "campaign/3-month-plan/media/2026-12-23/pins/carA.jpg",
+   "board": "journal prompts",
+   "title": "6 journal prompts before you see everyone",
+   "style": "question",
+   "description": "Journal prompts to write before the holidays and busy gatherings Self-reflection questions for your journal, one at a time. How do I want to feel when I leave each gathering? What topics am I not getting pulled into this year? Save this pin for your next journaling session.",
+   "alt_text": "Pin: Journal prompts before you see everyone. How do I want to feel when I leave each gathering? What topics am I not getting pulled into this year? Where can I take a five-minute breather? What's one thing I'm genuinely looking forward to? What do I need to say no to, kindly? How will I look after myself afterwards?",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2026-12-23/pins/carB.jpg",
+   "board": "journaling",
+   "title": "6 ways to keep journaling over the holidays",
+   "style": "list",
+   "description": "How to keep journaling over the holidays when your routine falls apart Journaling tips for beginners and for anyone starting again. Keep a small notebook in your bag. Use your phone notes, guilt-free. Save this pin for your next journaling session.",
+   "alt_text": "Pin: 6 ways to keep journaling over the holidays. Keep a small notebook in your bag. Use your phone notes, guilt-free. Write before anyone else wakes up. Swap entries for lists. Take a photo of a moment and write one line about it. Let it go for a day if you need to.",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2026-12-23/pins/carC.jpg",
+   "board": "journal prompts",
+   "title": "Before Christmas: a check-in page",
+   "style": "checklist",
+   "description": "A pre-Christmas journaling check-in page Fill-in-the-blank journal prompts for a five-minute page. My energy right now, out of 10 What I'm excited about Save this pin for your next journaling session.",
+   "alt_text": "Pin: Before Christmas: a check-in page. My energy right now, out of 10 What I'm excited about What's stressing me out What I can drop or delegate One thing just for me this week A note to myself on the 26th",
+   "buffer_post_id": null
+  }
+ ]
+}
