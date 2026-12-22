@@ -7,8 +7,8 @@ Claude nor your phone.
 
 ## Every day it posts (India time)
 
-- 1 Reel and 1 carousel on Instagram, at the times in that day's `times.txt` (8 AM, 6 PM or 8 PM)
-- 3 text posts on Threads at 1:30 PM, 7:30 PM and 11:30 PM. Text only, never pictures.
+- 1 Reel on Instagram at 10:30 PM, and 1 carousel at the time in that day's `times.txt` (6 PM, 8 PM or 8 AM)
+- 3 text posts on Threads at 7 AM, 7:30 PM and 11:30 PM. Text only, never pictures.
 - Stories are not posted by the robot, because their stickers can only be added in the Instagram app. The pictures are
   `story-1.jpg` to `story-3.jpg` in the day's folder on the branch `post-media`.
 

@@ -13,7 +13,8 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-THREADS_TIMES = '13:30, 19:30, 23:30'
+THREADS_TIMES = '07:00, 19:30, 23:30'
+REEL_TIME = '22:30'                                       # chosen 22 Dec 2026; overrides the calendar
 
 
 def section(text, title):
@@ -56,7 +57,7 @@ def main(package, media):
         put('threads.txt', f"=== post 1\n{section(t, 'Main post')}\n--- reply\n{section(t, 'Follow-up reply')}\n"
                            f"=== post 2\n{section(t, 'Conversation starter')}\n=== post 3\n{section(t, 'Reflective question')}")
         r = rows[date]
-        put('times.txt', f"carousel: {ist(r['Carousel time to test'])}\nreel: {ist(r['Reel time to test'])}\n"
+        put('times.txt', f"carousel: {ist(r['Carousel time to test'])}\nreel: {REEL_TIME}\n"
                          f"threads: {THREADS_TIMES}\nreel cover second: {cover_seconds(one('Reel/*.srt'))}")
         for i, p in enumerate(sorted(glob.glob(f'{d}/Carousel/*.png')), 1): jobs.append((p, f'{med}/slide-{i}.jpg'))
         for i, p in enumerate(sorted(glob.glob(f'{d}/Story/*.png')), 1): jobs.append((p, f'{med}/story-{i}.jpg'))

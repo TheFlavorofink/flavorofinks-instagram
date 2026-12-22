@@ -99,7 +99,8 @@ class RobotTest(unittest.TestCase):
         self.assertEqual(len(self.s.posts), 90 * 5)
         self.assertEqual(len({(p['channelId'], p['text']) for p in self.s.posts}), 90 * 5)
         first = {p['dueAt'][:16] for p in self.s.posts if p['dueAt'] < '2026-12-24'}
-        self.assertIn('2026-12-23T02:30', first)                   # Reel at 8:00 AM IST
+        self.assertIn('2026-12-23T01:30', first)                   # first Threads post at 7:00 AM IST
+        self.assertIn('2026-12-23T17:00', first)                   # Reel at 10:30 PM IST
         self.assertIn('2026-12-23T12:30', first)                   # carousel at 6:00 PM IST
 
     def test_post_shapes(self):
@@ -117,11 +118,11 @@ class RobotTest(unittest.TestCase):
         self.assertEqual(len(self.names()), n)
 
     def test_failed_post_is_tried_again_next_run(self):
-        self.s.fail_next = 1
-        self.assertEqual(self.run_at('2026-12-22T21:17'), 1); creates, posts = self.s.creates, len(self.s.posts)
+        self.s.fail_next = 1                                       # the carousel of 23 Dec; Instagram has room for the retry
+        self.assertEqual(self.run_at('2026-12-23T03:17'), 1); creates, posts = self.s.creates, len(self.s.posts)
         self.assertEqual(creates, posts + 1)                       # the failed create was not repeated in the same run
         self.assertIn('HTTP 502', robot.read('STATUS.md'))
-        self.assertEqual(self.run_at('2026-12-22T22:17'), 0); self.assertGreater(len(self.s.posts), posts)
+        self.assertEqual(self.run_at('2026-12-23T04:17'), 0); self.assertGreater(len(self.s.posts), posts)
 
     def test_full_queue_waits(self):
         self.s.posts = [{'id': f'old{i}', 'status': 'scheduled', 'text': f'old {i}', 'dueAt': '2026-12-24T00:00', 'channelId': IG, 'error': None} for i in range(9)]
