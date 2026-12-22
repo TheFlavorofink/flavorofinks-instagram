@@ -5,7 +5,7 @@
    "rendered": true,
    "instagram_scheduled": 5,
    "threads_scheduled": 5,
-   "pins_scheduled": 0,
+   "pins_scheduled": 3,
    "manifest": "campaign/3-month-plan/media/2026-12-21/manifest.json",
    "scheduled_on": "2026-12-20"
   },
@@ -32,5 +32,6 @@
    "pins_scheduled": 0,
    "manifest": "campaign/3-month-plan/media/2027-01-18/manifest.json"
   }
- }
+ },
+ "pinterest_note": "22 Dec 2026: Buffer shows one board, \"journaling\" (serviceId 281686220382660144); all pins go there. Old batch pins 02-08 scheduled 22 Dec; pin 01 skipped (already pinned 20 Dec). Next: 22 Dec pins, then 23 Dec pins."
 }
