@@ -1,10 +1,9 @@
 name: Autopilot (queue the 3-month plan in Buffer)
 
+# RETIRED 22 Dec 2026: the owner chose the newer posting robot (autopost.yml), so this has no schedule any more.
 # Free replacement for the daily Claude task. From 26 Dec 2026 (IST) it renders each plan day and queues
 # it in Buffer. Needs the repository secret BUFFER_API_KEY. Manual runs default to a safe dry run.
 on:
-  schedule:
-    - cron: '30 4,10,16 * * *'     # 10:00, 15:30 and 21:30 IST
   workflow_dispatch:
     inputs:
       dry_run:

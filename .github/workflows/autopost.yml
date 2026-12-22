@@ -16,9 +16,9 @@ on:
           - 'Turn ON'
           - 'Turn OFF'
           - 'Fill Buffer now'
-  push:                               # a practice check after every change to the content or the robot
+  push:                               # a check after every change to the content or the robot, then a normal run
     branches: [main]
-    paths: ['autopost/days/**', 'autopost/settings.json', 'autopost/autopost.py', '.github/workflows/autopost.yml']
+    paths: ['autopost/SWITCH.txt', 'autopost/days/**', 'autopost/settings.json', 'autopost/autopost.py', '.github/workflows/autopost.yml']
 
 permissions:
   contents: write
@@ -52,7 +52,7 @@ jobs:
           echo "::notice title=Key check::Saved as a variable instead of a secret: $AS_VARIABLE. Saved under a similar name: $OTHER_NAME."
 
   post:
-    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.action != 'Practice (send nothing)')
+    if: github.event_name != 'workflow_dispatch' || inputs.action != 'Practice (send nothing)'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

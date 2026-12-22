@@ -23,6 +23,8 @@ GitHub > **Actions** > **Posting robot** > **Run workflow** > choose, then press
 | Turn OFF | Adds nothing more. Posts already waiting in Buffer still go out, unless you delete them in Buffer |
 | Fill Buffer now | Does the next run right away (only when it is ON) |
 
+Editing `SWITCH.txt` to `ON` or `OFF` does the same.
+
 ## One-time setup
 
 1. Open <https://publish.buffer.com/settings/api>, tab **Personal Access**, **+ New Key**. Leave every permission ticked and
@@ -46,7 +48,8 @@ GitHub > **Actions** > **Posting robot** > **Run workflow** > choose, then press
 - It checks both its own memory and Buffer before adding a post, so nothing goes out twice.
 - A failed post is tried again in the next run. If its time has passed, it is left out.
 - When something is wrong, it opens an issue called "Posting robot needs your help", and GitHub tells you by email.
-- While it is ON, the older jobs (`autopilot.yml` and the daily Claude task) do not post.
+- The older jobs no longer post to Instagram or Threads: `autopilot.yml` has no schedule, and the daily Claude task only
+  does Pinterest.
 
 The stored content runs from 23 December 2026 to 22 March 2027. The robot warns you 7 days before it ends.
 
