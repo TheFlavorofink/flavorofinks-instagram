@@ -1,0 +1,240 @@
+# 61 | Self-Discovery | G | small studies | four pansies | curious people | shares
+H: Pick a flower. It has a question for you.
+h: Choose one without thinking too hard
+h: Which one did your eye go to first?
+~ Choose before you swipe
+L: Your question is | What are you protecting?; What have you outgrown?; What do you want people to ask you?; What are you waiting for permission to do?
+T: This isn't a personality test. | It's a picture and a good question. The answer is all yours.
+P: What was my first answer? | Write it before you improve it.
+P: What's under the first answer? | Ask "and why's that?" once.
+C: Send it to a friend. | Compare numbers, then answers.
+cap: community | Look at the cover, pick a flower, then swipe. No, you can't change it. // It won't tell you anything about your personality. It'll give you a question you might not have asked yourself this week. // Which number did you get?
+st: quiz | Which flower? | 1 / 2 / 3 / 4 | Your question is in our latest post | First answer. Then the one under it.
+th: Four questions. Pick a number before you read them. 1: What are you protecting? 2: What have you outgrown? 3: What do you wish people asked you? 4: What are you waiting for permission to do? | Which number, and did it annoy you? | Who would you send number 3 to? | The one that annoys you is generally the one to write about.
+rl: flower studies | Pick a flower. One to four. / One. What are you protecting? / Two. What have you outgrown? / Three. What do you want people to ask you? / Four. What are you waiting for permission to do? / Write your first answer.
+
+# 62 | Gratitude | A | sky | clouds over a plain | anyone outdoors | saves
+H: Go outside and find one thing that isn't asking for anything
+h: The sky doesn't need a reply
+h: A five-minute walk with one question
+~ A walk with a question in your pocket
+T: Everything on your phone wants an answer. | A cloud doesn't.
+T: Five minutes. No headphones. | Walk slowly enough to be overtaken.
+P: What did I hear first? | And after a minute?
+P: What's doing fine without me? | Trees are good at this.
+P: What do I feel in my shoulders now? | Compare it with when you left.
+C: Write one line when you get back. | Save this for lunchtime.
+cap: short | A cloud, a pigeon, somebody else's washing. None of them need a reply from you. // Go and look at one of them for five minutes, then write one line about it. // What did you find?
+st: poll | Been outside today? | Yes / Does a window count? | What did you hear first? | Five minutes. No headphones.
+th: Reminder that there's a sky and it doesn't need you to respond to it. | What can you hear right now if you stop? | What's outside your window? | A window counts. Do the window.
+rl: clouds | Go outside. / Find one thing that isn't asking for anything. / A cloud. A pigeon. / What did you hear first? / What's doing fine without you? / Write one line when you're home.
+
+# 63 | Money Mindset | C | coins | market scene | adults rethinking money habits | saves
+H: What did your family say about money at dinner?
+h: "We can't afford it" stays with you
+h: Whose voice do you hear when you check your balance?
+~ The money sentences you grew up with
+L: Any of these sound familiar? | "Money doesn't grow on trees."; "Don't tell anyone what it cost."; "We're fine." (We weren't.); "Buy the good one, once."
+P: Which sentence did I hear most? | And who said it?
+P: How does it still show up? | In shops, in arguments, in silence.
+P: Was it true for them? | They may have had good reasons.
+P: What sentence would I like instead? | Write it in your own voice.
+C: Ask someone you love what they heard. | This is reflection, not financial advice.
+cap: conversational | "Don't tell anyone what it cost." Heard that one? // Most of us learned about money by listening from the next room. Write down the sentence you heard most, who said it, and whether it's still in charge of you in the supermarket. // What was the line in your house?
+st: question | The money line | What did your family always say about money? | "Buy the good one, once" | Keep it, or rewrite it.
+th: "We're fine," said in a voice that meant we were not fine. A whole financial education in two words. | What was the money sentence in your house? | Do you still hear it when you shop? | Some of them are worth keeping. "Buy the good one, once" has aged well.
+rl: market scene | What did your family say about money at dinner? / "Don't tell anyone what it cost." / "We're fine." / Who said it most? / Does it still follow you round the shop? / Write the sentence you'd like instead.
+
+# 64 | Our Journals | F | floral | pair of journals | gift givers | profile visits
+H: They have everything. They've been asked almost nothing.
+h: A gift for parents who don't want more things
+h: What to give someone who says "I don't need anything"
+~ A gift that starts with a question
+T: Another scarf goes in the drawer. | A good question stays on the table all afternoon.
+B: pair | Two guided life-story journals | The Woman Behind the Word Mom. The Man Behind the Word Dad.
+L: Good reasons to give one | A birthday with a zero in it; A retirement with quiet mornings; Someone who tells the same three great stories; No reason, on a Tuesday
+T: How to give it | Answer one page about yourself first and tuck it in. It makes starting much easier.
+T: Living far apart? | Ask one question on each call and write down the answer yourself.
+C: See both journals. | The link is in our bio.
+cap: product | "Don't get me anything, I have everything." They're probably right about the things. // Our two guided journals, The Woman Behind the Word Mom and The Man Behind the Word Dad, give them questions instead. Before you wrap one, answer a page about yourself and slip it inside. // Click the link in our bio to see both.
+st: poll | What do your parents say they want? | "Nothing" / "Just come and visit" | Which story do they always tell? | Both journals: link in bio.
+th: Parents: "I don't need anything." Also parents: delighted for two hours because you asked about their first home. | What's the best present you ever gave a parent? | What do they always say they want? | If you give someone a journal, answer one page yourself first. Blank books are scary. Company helps.
+rl: pair of covers | They have everything. / They've been asked almost nothing. / What was your first home like? / What did you dream about at twenty? / Two journals full of questions like that. / For Mom, and for Dad. Link in our bio.
+
+# 65 | Self-Love | B | still life | fruit on a table | exhausted people | saves
+H: You're not lazy. You've skipped lunch.
+h: Check these five before you call yourself lazy
+h: Is it a crisis, or do you need water?
+~ Five checks before you judge yourself
+T: Before you decide what's wrong with you, | check the boring things first.
+L: The boring list | Have I eaten something real?; Have I had water?; Did I sleep?; Have I been outside?; Have I spoken to someone kind?
+P: Which one is missing most often? | That's your pattern.
+P: What makes it easy to skip? | Fix that, not yourself.
+T: If it's more than the boring list | and it has lasted, talk to someone you trust or a professional. That's a good use of a day.
+C: Save this for three in the afternoon. | Go and drink something.
+cap: practical | It's three in the afternoon and you've decided you're a failure. Have you had lunch? // Go down the boring list first: food, water, sleep, air, one kind person. It doesn't fix everything. It rules a lot out. // Which one do you always miss?
+st: quiz | Which do you skip first? | Lunch / Water / Sleep / Fresh air | What makes it easy to skip? | Boring list first.
+th: 3 p.m.: my whole life is a mistake. 3:20 p.m., after a sandwich: never mind. | What's the first thing you skip on a busy day? | What helps in the afternoon slump? | The boring list: food, water, sleep, air, one kind person. In that order, or any order.
+rl: fruit on a table | You're not lazy. / Have you eaten? / Have you had water? / Did you sleep? / Check the boring list first. / Then decide how you feel about your life.
+
+# 66 | Personal Growth | B | woodcut | fish leaping a waterfall | learners and late starters | saves
+H: Be bad at something this month
+h: You stopped trying new things because you hate being new
+h: Late starters have one advantage
+~ A beginner's page
+T: Adults avoid being beginners. | We forget that everyone good at it was once this bad.
+P: What have I always wanted to try? | The one you make jokes about.
+P: What's the worst that happens? | A wonky bowl. A wrong note.
+P: Who could I be bad at it with? | It's more fun with a witness.
+X: A beginner's log | "Lesson 1: awful. Lesson 2: awful. Lesson 3: one good minute!"
+C: Pick the thing and tell someone. | Out loud makes it real.
+cap: conversational | "I'm too old to start." Compared with whom? // Choose something you'll be terrible at and keep a short log of how terrible. Somewhere around the third entry there's usually one good minute, and that's the one you'll remember. // What are you going to be bad at?
+st: question | Be bad at it | What have you always wanted to try? | "Lesson 3: one good minute!" | Everyone good was once this bad.
+th: Goal for this month: be visibly terrible at something and enjoy it. | What would you love to be bad at? | What stops you starting? | Keep a log. "Lesson 3: one good minute" is a lovely thing to read back.
+rl: fish leaping a waterfall | Be bad at something this month. / Lesson one. Awful. / Lesson two. Awful. / Lesson three. One good minute. / Everyone good was once this bad. / What have you always wanted to try?
+
+# 67 | Couples | B | landscape | two haystacks side by side | couples who argue about chores | saves
+H: You're not fighting about the dishes
+h: Five minutes to finish an argument properly
+h: What to write after you've both calmed down
+~ A page for after an argument
+T: Wait until you're both calm. | Tea first. Then paper.
+P: What did I actually want? | Help? Notice? A thank you?
+P: What do I think you wanted? | Guess kindly.
+P: What did I say that I'd take back? | Exact words.
+P: What would help next time? | One small thing each.
+T: Swap pages. Don't argue with them. | If you ever feel unsafe, this page isn't the answer. Please reach out for help near you.
+C: Save this for a calm evening. | Decide the dishes last.
+cap: educational | It's rarely about the dishes. It's "I was tired and you didn't notice." // Once you're both calm, write four short answers each and swap. Reading takes longer than talking, and that's helpful, because nobody can interrupt a page. // What was your last silly argument really about?
+st: poll | Your most common argument? | Dishes / Being late | What was it really about? | Nobody can interrupt a page.
+th: "It's not about the dishes" is true in roughly every language. | What's your household's recurring argument, officially? | And unofficially? | Try writing it instead. Nobody can interrupt a page.
+rl: two haystacks side by side | You're not fighting about the dishes. / What did you actually want? / Help? A thank you? / Write it down. Swap pages. / Nobody can interrupt a page. / Decide the dishes last.
+
+# 68 | Grief & Remembrance | E | winter tree | bare trees | people grieving and their friends | shares
+H: What not to say, and what to say instead
+h: You don't know what to say. Say that.
+h: Words for a friend who has lost someone
+~ For the friend who wants to help
+M: "They're in a better place." | "I'm so sorry. I loved how they laughed."
+M: "Let me know if you need anything." | "I'm bringing soup on Thursday."
+M: "You're so strong." | "You don't have to be strong with me."
+M: "At least..." | (Nothing good starts with this.)
+P: Who might need a message today? | Even months later. Especially then.
+C: Send one message this week. | Save this for when you need the words.
+cap: practical | People go quiet because they're scared of saying the wrong thing. The quiet is usually harder. // So say you don't know what to say. Say the person's name. Bring soup on an actual day. And write again in three months, when everybody else has stopped. // What did someone say that helped you?
+st: quiz | Which message helps most? | "Be strong" / "Soup on Thursday" / "At least..." | Who needs a message from you? | Write again in three months.
+th: "Let me know if you need anything" gives a grieving person a task. "I'm bringing soup on Thursday" gives them soup. | What did someone say or do that helped? | Who could you write to today, long after everyone stopped? | Say their name. People worry it'll be painful to hear. Often it's a relief.
+rl: winter trees | You don't know what to say. Say that. / Not, "at least." / Not, "be strong." / Try, "I'm bringing soup on Thursday." / Say their name. / Write again in three months.
+
+# 69 | 90-Day Reset | B | sunrise | early light on hills | people two months in | saves
+H: Day 60. Ask someone else what changed.
+h: You're too close to see it
+h: A two-month review with a witness
+~ A review with one other person
+T: You see yourself every day. | That's why you can't see it. Borrow somebody's eyes.
+X: Send this to someone | "Quick question. Have you noticed anything different about me since the new year?"
+P: What did they notice? | Write it down word for word.
+P: What surprised me? | They may mention something you never planned.
+P: What do I want the last 30 days to be about? | One word is enough.
+T: Started later than January? | Use day 60 whenever yours comes.
+C: Send the question today. | Tell us what they said.
+cap: community | If you began on January 1, today is day 60. If not, save this one for later. // Ask somebody who sees you often: have you noticed anything different? They might say you laugh more, or that you've stopped apologizing. You can't see that from where you're standing. // What did they say?
+st: question | Day 60 | What have people noticed about you? | "You stopped apologizing" | Pick one word for the last 30.
+th: Day 60 experiment: ask a friend if they've noticed anything different. Then resist arguing with the answer. | What did they say? | What's your word for the last thirty days? | Lots of us are working on one thing and changing at another.
+rl: early light | Day sixty. / You're too close to see it. / So ask someone else. / "Have you noticed anything different?" / Write down exactly what they say. / Then choose one word for the last thirty days.
+
+# 70 | Reading | G | painting | woman and a tiger | readers | shares
+H: Describe a book you love as badly as you can
+h: Tell me the plot in one terrible sentence
+h: A reading page that isn't a review
+~ A game for readers, then a page
+X: For example | "A man is very angry at a whale." | Or | "Rich woman reads bad reviews of her neighbors, marries one."
+T: Now the quieter part. | For the book you're reading, or the last one that stayed with you.
+P: Who would I give this book to? | A name, and the reason.
+P: Which line did I read twice? | Copy it by hand.
+P: Where was I when I read it? | Books keep the room they were read in.
+C: Your turn. Worst description wins. | Friends have to guess the title.
+cap: community | "A man is very angry at a whale." You know the one. // Leave your favorite book below, described as badly as you can manage, and let everybody guess. Then open your journal and copy out the one line you read twice. // Go on. Ruin it.
+st: question | Ruin a book | Describe your favorite book badly | "A man is angry at a whale" | We'll be guessing.
+th: "A man is very angry at a whale." Your turn. Worst description of a book you love. | No titles. Let people guess. | Which line did you read twice? | Books keep the room you read them in. Write that down too.
+rl: woman and a tiger | Describe a book you love, badly. / "A man is very angry at a whale." / Now the quiet part. / Which line did you read twice? / Copy it by hand. / Where were you when you read it?
+
+# 71 | Gratitude | C | village | crossroads and houses | people who've moved | comments
+H: Name the street that raised you
+h: You could still walk that road with your eyes shut
+h: What did the place you grew up smell like?
+~ A map of the first place
+T: You may have left it. | You could probably still find the light switch in the dark.
+P: What was at the end of the road? | A shop, a wall, a river.
+P: Who was always outside? | Every street had one.
+P: What did it smell like at six in the evening? | Someone was frying something.
+P: What did that place teach me? | Good or hard. Both go in.
+C: Name your street, or just the smell. | Send this to somebody from there.
+cap: reflective | You could walk it with your eyes shut. Past the wall, past the dog, past the lady who saw everything. // Draw the street if you like, or simply write down what it smelled like at six in the evening. A place can go on the gratitude list even if you couldn't wait to leave. // What was at the end of your road?
+st: question | Six in the evening | What did your street smell like? | "Onions frying" | Send it to someone from there.
+th: Every street had someone who sat outside and knew everything. | Who was yours? | What did your street smell like at six in the evening? | We'd love to read these from as many places as possible.
+rl: village road | Name the street that raised you. / What was at the end of the road? / Who was always outside? / What did it smell like at six in the evening? / You can be grateful for a place, / and still be glad you left.
+
+# 72 | Journaling | C | desk | writer's desk | people with old notebooks | saves
+H: Read one page you wrote a year ago
+h: Your old journal has a message for you
+h: Don't cringe. Answer her.
+~ Write back to your old self
+T: Find an old page. | A journal, a message, a note in your phone. Any will do.
+P: What was I sure of then? | Tick what turned out true.
+P: What was I scared of? | Did it happen? How bad was it?
+P: What did I get right? | She deserves some credit.
+X: Now answer it | "You got through it. The meeting was fine. Buy better shoes."
+C: Leave a note for next year's you. | Put today's date on it.
+cap: practical | Find something you wrote about a year ago. A journal page or an old message to a friend will do. // You'll cringe for a second. Keep going. Then write back to that person as if they could hear you: what worked out, what didn't matter, what you're proud of them for. // What would your reply say?
+st: question | Dear me, a year ago | What would you tell them? | "The meeting was fine. Buy better shoes." | Leave a note for next year.
+th: Dear me from a year ago: the meeting went fine. Nobody remembers what you said. Buy better shoes. | What would your reply to last year's you say? | What were you sure of then? | Half the things we were scared of didn't happen. The other half we survived. That's worth writing down.
+rl: writer's desk | Read one page you wrote a year ago. / What were you scared of? / Did it happen? / Now write back. / "The meeting was fine. Buy better shoes." / Leave a note for next year.
+
+# 73 | Women's Empowerment | B | study | woman at work | women applying, asking, negotiating | saves
+H: Keep a file called "I did that"
+h: You'll forget what you did by the time they ask
+h: Evidence for the day you doubt yourself
+~ Start an evidence page
+T: When someone asks what you've achieved, | your mind goes blank. So write it down while it's fresh.
+L: What goes in | Things I finished; Problems I solved quietly; Thank-you messages; Things I learned the hard way
+X: Turn soft into solid | "I helped with the event." | Like this | "I ran the event. 60 people came. Nobody saw the power cut."
+P: What did I do this month that I'd forget? | Add it now, with a date.
+C: Open a page called "I did that." | Save this for your next big ask.
+cap: educational | Someone will ask what you've done this year, and you'll say "oh, bits and pieces." // Keep a page for it. Add one line a week with a number if you can. Before the interview, the review or the bad night, read it from the top. // What's going in first?
+st: poll | Could you list this month's wins? | Easily / Completely blank | What goes in your file first? | One line a week.
+th: Start a file called "I did that". Put the boring wins in. The boring wins are the impressive ones. | What's your first entry? | What did you fix that nobody noticed? | "Nobody saw the power cut" is an achievement.
+rl: woman at work | Keep a file called "I did that." / Not, "I helped with the event." / "I ran it. Sixty people came." / "Nobody saw the power cut." / One line a week. / Read it on the day you doubt yourself.
+
+# 74 | Grandmother's Story | G | garden | old garden and flowers | families | shares
+H: Finish this: "My grandmother always said..."
+h: Every grandmother has one sentence
+h: What would she say if she saw your kitchen?
+~ Collect her sentences
+L: Heard any of these? | "You've eaten nothing."; "Put something on your feet."; "We'll see."; "That will be useful one day."
+P: What did she always say? | Write it in the language she said it in.
+P: When did she say it? | Set the scene.
+P: What did she really mean? | "Put something on your feet" is rarely about feet.
+P: Which one have I started saying? | It happens to all of us.
+C: Leave hers in the comments. | Any language. Add what it means.
+cap: community | "Put something on your feet." "You've eaten nothing." "We'll see." // Every grandmother has one, and it's the same love in a hundred languages. Leave yours below in whatever language she said it, and tell us what it means. // What did yours always say?
+st: question | She always said... | Finish the sentence, in any language | "You've eaten nothing" | Which one do you say now?
+th: "My grandmother always said ___." Any language. Add a translation if you like. | What did yours always say? | Have you started saying it? | It was never about the feet.
+rl: garden | Every grandmother has one sentence. / "You've eaten nothing." / "Put something on your feet." / "We'll see." / What did yours always say? / Tell us in her language.
+
+# 75 | Mother's Story | E | portrait | mother in a quiet room | adults with a complicated bond | saves
+H: You can love her and still have questions
+h: Not every mother story is simple. Yours can go on paper too.
+h: For people who scroll past the perfect mother posts
+~ When it's complicated
+M: I should only write nice things. | You can write true things.
+M: Writing it down means blaming her. | It can mean understanding it.
+M: She has to read it. | This page is only for you.
+P: What did I need that I didn't get? | Say it simply.
+P: What did she not get, either? | Only if you want to go there.
+P: What will I do differently, or the same? | One of each.
+C: Take one question, or none. | Save this if you need it later.
+cap: reflective | Some of us scroll quickly past the "my mother, my best friend" posts. This one's for you. // You can write down what you needed and didn't get. You can write down what she never got either, if you're ready. Nobody else has to read it, and you don't need a tidy ending. // Take care of yourself today.
+st: slider | How complicated is it? | slide, no explanation needed | This page is only for you | True beats nice.
+th: To everyone who scrolls quickly past the mother posts: your version is allowed too. | What do you wish people understood about complicated families? (Only if you'd like to.) | What are you doing differently? | "What did she not get, either?" isn't an excuse for anyone. Sometimes it's just the missing half.
+rl: mother in a quiet room | You can love her and still have questions. / You don't have to write nice things. / You can write true things. / What did you need that you didn't get? / This page is only for you. / Take one question, or none.

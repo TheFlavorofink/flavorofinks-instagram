@@ -1,0 +1,241 @@
+# 46 | Journaling | E | leaves | pressed leaf studies | people who think they can't journal | saves
+H: "I'm not a journal person" usually means one bad notebook
+h: Four rules of journaling nobody actually made
+h: Who told you it had to be every morning?
+~ Four rules you can drop today
+M: You have to write every day. | Once a week still fills a book.
+M: It should be deep. | Lists count. So do complaints.
+M: You need neat handwriting. | Only you have to read it.
+M: You start at page one. | Open it in the middle.
+P: Which rule put you off? | Write it down, then cross it out.
+C: Break one rule today. | Save this for the next guilty Sunday.
+cap: educational | Somebody decided that a journal means every morning, beautiful handwriting and a big thought. Nobody knows who. // You can write once a week, in the middle of the book, in pencil, about a sandwich. That's still a journal. // Which rule put you off?
+st: quiz | Which rule stopped you? | Every day / Be deep / Neat writing / Page one | Which one are you breaking today? | Once a week still fills a book.
+th: Journaling rules that no one ever made: every morning, page one first, nice pen, big feelings. | Which one put you off journaling? | What did your last abandoned notebook look like? | You can open it in the middle. Nobody checks.
+rl: leaf studies | "I'm not a journal person." / Who says it has to be every day? / Who says it has to be deep? / Lists count. So do complaints. / Open the book in the middle. / Break one rule today.
+
+# 47 | Gratitude | B | kitchen | woman with a coffee pot | busy adults | saves
+H: Thank the thing that never lets you down
+h: The most reliable object in your house deserves a page
+h: A gratitude page about a kettle
+~ Gratitude for ordinary objects
+T: On days when people are complicated, start with things. | The kettle has never once let you down.
+P: Which object did I use first today? | How long has it been with me?
+P: Which thing in my home has a story? | Where did it come from?
+P: What would I miss in the first hour? | Not the most expensive thing.
+X: It can sound like this | "The blue pan. One handle. Survived three kitchens and my first attempt at rice."
+C: Write five lines about one object. | Send this to someone with a favorite mug.
+cap: conversational | Feeling grateful for "life" is hard before breakfast. Feeling grateful for the kettle is easy. // Choose one object you use every day. Where did it come from? What has it survived? Write five lines and see where it goes. Usually it goes to a person. // Which object are you picking?
+st: question | One loyal object | What have you owned the longest and still use? | "The blue pan" | Usually the story ends with a person.
+th: In praise of the one good knife, the pan with the loose handle and the mug nobody else is allowed to use. | What's the most loyal object in your home? | Where did it come from? | Write about an object for long enough and you end up writing about a person.
+rl: coffee pot | Thank the thing that never lets you down. / The kettle. The blue pan. / Where did it come from? / What has it survived? / Five lines about one object. / It usually ends with a person.
+
+# 48 | Our Journals | F | roses | journal cover | people looking for a gift for their father | profile visits
+H: Your dad would rather fix your shelf than talk about himself
+h: A journal for the father who answers in one word
+h: Give him a question instead of a pair of socks
+~ Inside The Man Behind the Word Dad
+T: "Tell me about your life" gets you a shrug. | "What was your first job?" gets you twenty minutes.
+B: dad_cover | The Man Behind the Word Dad | A guided journal he fills in, one question at a time.
+B: dad_look | 12 chapters, boyhood to now | 160+ prompts, with 16 framed photo pages.
+L: He'll also find | A page for his signature dish; A family tree and a life timeline; Letters he can write when he's ready
+T: Some pages have a small moon. | It marks the tender questions. He can walk past them.
+T: Not a writer? | Read him the question and write down what he says. It still counts as his.
+C: Take a look inside. | Details are linked in our bio.
+cap: product | Some fathers will do anything for you except talk about themselves. // The Man Behind the Word Dad asks him specific things: first job, first car, the dish he's proud of. It's a guided journal with 12 chapters and more than 160 prompts. If he hates writing, you can hold the pen. // 6 x 9 in, 176 pages. Click the link in our bio for the available formats.
+st: poll | How does your dad answer? | One word / One very long story | What would you ask him first? | See inside. Link in bio.
+th: "How are you, Dad?" "Can't complain." And yet there's a whole life in there. | What's the longest story your father ever told you? | What would you ask him if you knew he'd answer? | We made The Man Behind the Word Dad for this. Specific questions, plenty of room, no speeches. It's in our bio.
+rl: cover and look inside | Your dad would rather fix your shelf than talk about himself. / So don't ask about his life. / Ask about his first job. / Ask what he cooks best. / Twelve chapters of questions he can answer. / The Man Behind the Word Dad. Link in our bio.
+
+# 49 | Self-Discovery | A | window | woman reading at a window | women after a long season of caring for others | saves
+H: When did you last choose something just because you liked it?
+h: You know everyone's order except your own
+h: Can you name five things you like, quickly?
+~ A page about your own taste
+T: You know how everyone else takes their tea. | Somewhere along the way your own answers got quiet.
+P: Name five things I like. | Quickly. No useful ones.
+P: What did I love at eleven? | Before anyone had an opinion.
+P: What do I pretend to enjoy? | You can stop here if you're laughing.
+P: What would I order if nobody else was eating? | Exactly that.
+C: Choose one small thing for yourself today. | Then write down what it was.
+cap: reflective | "I don't mind, you choose." // Said often enough, you do stop minding, and then you can't remember what you'd have picked. So start small. The film, the soup, the song in the car. Choose one thing today only because you like it. // What did you love when you were eleven?
+st: question | At eleven years old | What did you love before anyone had an opinion? | "Collecting stamps" | Pick one thing today just because.
+th: "I don't mind, you choose" is polite the first hundred times. After that you may genuinely not know. | Name five things you like, fast. No thinking. | What did you love at eleven? | Order the thing you'd have if nobody was watching. It's a decent place to begin.
+rl: woman at a window | You know how everyone takes their tea. / But what do you like? / Five things. Quickly. / What did you love at eleven? / Choose one small thing today, / only because you like it.
+
+# 50 | Grandmother's Story | D | textile | hand-printed cloth | grandchildren | shares
+H: What did your grandmother's hands know how to do?
+h: She never said she was skilled. Look at her hands.
+h: Some knowledge was never written down
+~ What her hands knew
+T: Nobody gave her a certificate. | She could still tell bread was done by knocking on it.
+P: What could she do without looking? | Fold, peel, knit, mend, plant.
+P: Who taught her hands? | One more name to keep.
+P: What do my hands do that hers did? | You might be doing it already.
+T: Ask her to teach you one thing | Film her hands if she's happy with that. Write the steps in her words.
+T: Never got to ask? | Someone she taught may still know. Try an aunt, a cousin, a neighbor.
+C: Send this to someone who has her hands. | Ask what they remember.
+cap: emotional | She'd have told you she wasn't good at anything special. Then she'd have turned a heel on a sock without looking down. // A lot of what grandmothers know was never written anywhere. Ask for one skill and write the steps the way she says them. // What could yours do without looking?
+st: question | Without looking | What could your grandmother do without looking? | "Knock on the bread" | Learn one thing. Write it her way.
+th: Knowing bread is done by knocking on it. Knowing rain is coming by the knee. Knowing you're lying by the way you said hello. | What did your grandmother know that nobody taught in school? | What could she do without looking? | One skill, written in her own words, is worth a lot of photographs.
+rl: hand-printed cloth | What did her hands know how to do? / Fold. Peel. Mend. / Knock on the bread to hear if it's done. / Who taught her? / Ask her for one thing. / Write the steps in her words.
+
+# 51 | Women's Empowerment | A | portrait | woman with a direct gaze | women who downplay their work | shares
+H: Count what you carried this week
+h: The work nobody thanked you for, listed
+h: You remembered the birthday, the form and the milk
+~ A list of invisible work
+T: It isn't on any job description. | You noticed, remembered, arranged and reminded. That's work.
+L: Tick what you carried | Remembered someone's appointment; Noticed we were running out; Calmed somebody down; Planned the thing; Kept the peace
+P: Which one was heaviest? | Not the longest. The heaviest.
+P: Which one could someone else carry? | Write their name next to it.
+X: How to hand it over | "From this week, the forms are yours. All of it, including remembering."
+C: Send this to someone who carries too much. | Or to the person who could help.
+cap: emotional | You remembered the birthday, the form, the milk and who isn't speaking to whom. // None of that shows up anywhere. So put it on paper, all of it, and look at the length. Then put one name that isn't yours beside one line. // What was the heaviest thing this week?
+st: poll | Who remembers the birthdays? | Me / Somebody else, bless them | What could you hand over? | Including the remembering.
+th: "Just tell me what to do and I'll do it" is still a job. The job is knowing. | What do you carry that nobody notices? | What could you hand over entirely this week? | "All of it, including remembering." That's the part people leave out.
+rl: portrait | Count what you carried this week. / The birthday. The form. The milk. / Who isn't speaking to whom. / That's work. Write it down. / Now put someone else's name beside one line. / Including the remembering.
+
+# 52 | Gratitude | G | flowers | bunch of mixed flowers | friends | shares
+H: Tag? No. Tell her.
+h: Three messages worth sending to a friend today
+h: Pick a friend. Pick a line. Press send.
+~ Three messages to a friend
+T: You think nice things about your friends all the time. | They mostly don't know.
+X: For the one who shows up | "You came when I said not to bother. I've never forgotten it."
+X: For the one far away | "Heard a song and thought of you. That's all. How are you?"
+X: For the one you've lost touch with | "It's been too long and it's both our faults. Coffee?"
+P: Who did I think of while reading this? | That's who it's for.
+C: Copy one and send it now. | Come back and tell us what they said.
+cap: community | Someone came to mind on slide two. You know who. // Copy a line, change one word so it sounds like you, and send it before you can make it weird. // What did they say back?
+st: quiz | Which one are you sending? | You showed up / Thought of you / It's been too long | Who is it going to? | Send it before you make it weird.
+th: "It's been too long and it's both our faults. Coffee?" Feel free to steal this. | Who have you been meaning to message? | What stops you? | Nobody has ever been annoyed to hear "a song made me think of you".
+rl: flowers | Pick a friend. / Pick a line. / "You came when I said not to bother." / "Heard a song and thought of you." / "It's been too long. Coffee?" / Send it before you make it weird.
+
+# 53 | Self-Love | C | mirror | woman at a mirror | women with harsh inner voices | saves
+H: Read that thought back in a friend's voice
+h: You'd never let someone speak to her like that
+h: Your inner critic needs an editor
+~ Edit the sentence you said to yourself
+T: You wouldn't say it to a friend. | You wouldn't even say it to someone you dislike.
+X: First draft | "I'm so stupid, I always do this." | After editing | "I forgot. It's annoying. I'll set a reminder."
+X: First draft | "Everyone noticed." | After editing | "Two people noticed. One of them was me."
+P: What did I say to myself today? | Write the exact words.
+P: What would I say if a friend had done it? | Use that version.
+C: Edit one sentence tonight. | Save this for the next bad mirror day.
+cap: educational | Write down the exact thing you said to yourself today. Word for word. It looks different on paper, doesn't it? // Now edit it. You're not aiming for a compliment, only for something accurate. "I forgot, it's annoying, I'll set a reminder." // What's one line you'd like to edit?
+st: question | Send it for editing | What did you say to yourself today? | "Two people noticed. One was me." | Accurate is enough.
+th: Your inner critic exaggerates. "Everyone noticed." Two people noticed, and one of them was you. | What does yours say most often? | How would you say it to a friend? | You don't have to be lovely about yourself. Accurate would already be an improvement.
+rl: woman at a mirror | Read that thought back in a friend's voice. / "I'm so stupid. I always do this." / Would you say that to her? / Try again. / "I forgot. It's annoying. I'll set a reminder." / Accurate is enough.
+
+# 54 | Couples | A | night | two figures by water | couples, close friends, anyone who loves someone | shares
+H: Skip the card. Write what you noticed.
+h: A love letter in five plain sentences
+h: "I love you" is lovely. This is better.
+~ A love letter in five sentences
+T: You don't need to be poetic. | You need to have been paying attention.
+L: Five sentences | I noticed that you...; It made me feel...; I never told you that...; I still laugh about...; I hope we...
+X: A real one | "I noticed you always give me the side of the bed away from the door. I never said thank you."
+T: It works for anyone you love | A partner, a sister, a friend, the person in the mirror.
+C: Write yours before bed. | Send this to somebody who'd like a letter.
+cap: emotional | Cards say what anybody could say. "I noticed you always give me the side of the bed away from the door" could only come from you. // Five plain sentences will do it. If there's no partner in the picture, write to a friend or a sister. They get fewer letters anyway. // What have you noticed lately?
+st: question | Today's letter | "I noticed that you..." | ...always leave me the last piece | Five sentences. No poetry needed.
+th: Romance, in one line: "I noticed you always leave me the last piece and pretend you're full." | What small thing has someone done for you that you never mentioned? | Who deserves a letter from you and wouldn't expect one? | Friends too. Friends almost never get letters.
+rl: figures by moonlit water | Skip the card. / Write what you noticed. / "You always leave me the last piece." / "You pretend you're full." / "I never said thank you." / Five plain sentences. Tonight.
+
+# 55 | Gratitude | B | small bird | bird and branch | people who feel days blur | saves
+H: You won't remember today unless you leave yourself a clue
+h: How to remember an ordinary Tuesday
+h: Days blur because nothing marks them
+~ Three clues to save a day
+T: Most days vanish by the weekend. | Three small details are enough to bring one back.
+L: The three clues | One thing I saw; One thing someone said; One thing I'd like again
+X: Like this | "Saw: a man carrying a cake on a bicycle. Said: 'You look rested.' Again: the walk home."
+P: What were yesterday's clues? | Try it. It's harder than it sounds.
+T: Read them back on a dull day. | You'll see the bicycle straight away.
+C: Leave three clues tonight. | Save this next to your bed.
+cap: practical | Quick test: what did you do last Tuesday? // Exactly. So leave yourself three clues a day. One thing you saw, one thing somebody said, one thing you'd like again. It takes a minute, and in March you'll still be able to see the man with the cake. // What did you see today?
+st: slider | How well do you remember last Tuesday? | slide honestly | One thing you saw today? | Three clues. One minute.
+th: A man on a bicycle carrying a whole cake with one hand is the kind of thing that's gone by Thursday if you don't write it down. | What did you see today that's worth keeping? | What did someone say? | Saw, said, again. Three clues and you'll have the day back whenever you want it.
+rl: bird on a branch | What did you do last Tuesday? / Exactly. / So leave yourself three clues. / Something you saw. / Something someone said. / Something you'd like again.
+
+# 56 | Personal Growth | E | waves | breaking wave | people afraid to change their minds | saves
+H: You're allowed to stop in the middle
+h: Quitting isn't always giving up
+h: The book you hate doesn't need finishing
+~ When stopping is the grown-up thing
+M: I've already put in so much. | That time is spent either way.
+M: People will think I failed. | Most won't notice. Some will be jealous.
+M: Maybe it gets better. | Give it a date, then decide.
+P: What would I not start again today? | Knowing what I know now.
+P: If I stop, what gets room? | Name it.
+C: Put a decision date on one thing. | Save this for that day.
+cap: reflective | Ask yourself one question about the thing you're dragging along: would I start this today, knowing what I know now? // If the answer is no, you don't have to decide this minute. Put a date on it and see how it feels to have a way out. // What would you not start again?
+st: poll | Do you finish books you don't like? | Always / Life's too short | What would you not start again today? | Put a date on it.
+th: Permission to stop reading the book everyone else loved. | What are you still doing that you wouldn't start today? | Do you finish books you don't enjoy? | "Give it a date, then decide" has saved a lot of people from a lot of committees.
+rl: breaking wave | You're allowed to stop in the middle. / Would you start it today, / knowing what you know now? / If not, give it a date. / Then decide. / What gets room if you stop?
+
+# 57 | Mother's Story | D | kitchen garden | woman in a garden | adult children | shares
+H: What did your mother give up that she never mentioned?
+h: The question she'll answer with "oh, it was nothing"
+h: She had a plan before she had you
+~ Gentle questions, asked slowly
+T: She'll say it was nothing. | Wait. Pour more tea.
+P: What did you want to do at twenty? | Before it became about everyone else.
+P: What did you give up, and would you again? | Let her answer both halves.
+P: What did you keep just for yourself? | A song, a drawer, an hour.
+T: It isn't your job to feel guilty. | She's telling you who she was. Listen to that.
+P: What would you still like to try? | Now you have something to do together.
+C: Send this to your sister or brother. | Ask her together.
+cap: emotional | "What did you want to do when you were twenty?" // She may wave it away. Don't fill the silence. There was a plan, or a place, or a very good voice, and it's possible nobody has asked about it in years. // And then ask the better question: what would you still like to try?
+st: question | At twenty | What did your mother want to do? | "She wanted to sing" | Ask what she'd still like to try.
+th: Mothers will mention, while drying a plate, that they were once offered a job in another country. Then ask if you want more rice. | What did your mother want to be? | What would she still like to try? | Don't rush past "oh, it was nothing". Something usually comes after it.
+rl: woman in a garden | What did your mother give up that she never mentioned? / She'll say it was nothing. / Wait. Pour more tea. / What did you want to do at twenty? / What did you keep just for yourself? / What would you still like to try?
+
+# 58 | Pregnancy Memory | A | nursery | mother and small child | expecting parents, adoptive parents, families waiting | shares
+H: Tell them about the day before they arrived
+h: One day your child will ask what you were like before
+h: The story they'll ask for again and again
+~ A page about "before you"
+T: Children love one story above all others. | It's the one where they're about to turn up.
+P: What did a normal day look like before you? | Breakfast, work, noise level.
+P: How did we find out you were coming? | Where was everyone standing?
+P: What did we worry about? | They'll be glad to know you did.
+P: What are we doing while we wait? | This works for adoption too.
+T: Not everyone's wait is simple. | If this one hurts, please skip it. We'll be here tomorrow.
+C: Write the "before you" page. | Send this to someone who's waiting.
+cap: emotional | "Tell me about before I was born." Every child asks sooner or later. // Write it while you're still in it. What breakfast was like, who you told first, what you were afraid of. It doesn't matter how your child is arriving, whether by birth or adoption or a very long wait. // Who did you tell first?
+st: question | Before you | Who was the first person you told? | "Your aunt. She screamed." | Write it while you're still in it.
+th: The story every child wants on repeat is the one that ends "and then you arrived". | Who told you the story of the day you arrived? | What's the detail they always include? | Write down where everyone was standing. That's the bit they'll ask for.
+rl: mother and child | One day they'll ask, / "What was it like before me?" / Tell them about breakfast. / Tell them who you told first. / Tell them what you were afraid of. / Then, "and then you arrived."
+
+# 59 | Grief & Remembrance | B | empty chair | quiet interior | people facing an anniversary or birthday | saves
+H: What to do with their birthday
+h: The date is coming. Here's a gentle plan.
+h: Some dates need a plan, even a small one
+~ A small plan for a hard date
+T: You can feel it coming for a week. | Having something to do with the day can help a little.
+L: Pick one, or none | Cook the thing they loved; Play their song once, loudly; Tell a story to someone who never met them; Write them the year's news; Go somewhere they liked
+P: What do I need from people that day? | Company, quiet, or both in turns.
+X: A message you can send | "Tuesday is Dad's birthday. You don't have to say anything clever. Just call."
+C: Save this for the date you're thinking of. | Go gently.
+cap: practical | There's no right way to do the birthday of someone who isn't here. // Some people cook. Some go to work and tell no one. If it helps to have a plan, choose one small thing from the list and tell one person which day it is. // If today is that day, we're thinking of you.
+st: question | A hard date | What do you do on their birthday? | Cook it. Play it. Tell it. | Tell one person which day it is.
+th: "You don't have to say anything clever. Just call." More people should be sent this message, and more people should be allowed to send it. | What do you do on their birthday? | What helped, even a little? | Telling a story about them to someone who never met them is a good one.
+rl: quiet interior | The date is coming. You can feel it. / You could cook the thing they loved. / Play their song once, loudly. / Tell a story to someone who never met them. / Tell one person which day it is. / Go gently.
+
+# 60 | 90-Day Reset | C | pattern | block print pattern | people in the middle of a habit | comments
+H: The middle is boring. That's how you know it's working.
+h: Nobody posts about day 51
+h: The new habit stopped being exciting. Good.
+~ Day 51 of 90: the dull part
+T: Week one had a new pen. | Now it's just a thing you do. That was the point.
+P: What do I do now without deciding to? | That's the habit.
+P: When do I nearly skip it? | Put something in the way.
+X: Lower the bar for this week | "One line. Standing up. Coat on." | It counts | It really does.
+P: What did I start this for? | Read your first page again.
+C: Leave a dot if you're in the dull part. | Just a dot.
+cap: short | Day 51. No fireworks. Just you, doing it again. // If it's got boring, that's because you've stopped having to talk yourself into it. // Leave a dot below if you're still here. No speech needed.
+st: slider | How exciting is your habit now? | slide to the honest spot | What nearly makes you skip it? | One line. Coat on. It counts.
+th: Day 51. The habit has stopped being interesting. That's the good news. | Leave a dot if you're still going. | What makes you nearly skip it? | Coat on, standing up, one line. It counts.
+rl: block print pattern | Nobody posts about day fifty-one. / The new pen isn't new. / It's just a thing you do now. / That was the point. / One line. Coat on. / It counts.

@@ -1,0 +1,245 @@
+# 76 | Women's Empowerment | A | gathering | women together | women everywhere | shares
+H: Write down the name of the woman who made room for you
+h: Somebody opened a door. Say her name today.
+h: You didn't get here alone. Who was she?
+~ For International Women's Day
+T: She may not be famous. | She lent you a book, or money, or her couch. She said "apply anyway."
+P: Who made room for me? | First name that comes.
+P: What did she risk or give up to do it? | You may only see it now.
+P: Whom can I make room for? | One person. This month.
+X: Three lines to send her | "You told me to apply anyway. I did. I thought you should know how it turned out."
+C: Leave her first name in the comments. | Let's fill the page with them.
+cap: emotional | "Apply anyway." Somebody said something like that to you once, and here you are. // It's International Women's Day. Alongside the big names, write down hers. A teacher, an aunt, a manager, a neighbor who watched the kids. Then tell her, if you can. // First name only, below. Let's fill the page.
+st: question | Say her name | Who made room for you? (first name only) | "You told me to apply anyway" | Now make room for one more.
+th: Today, the not-famous ones. The aunt who paid the fee. The teacher who said "apply anyway". The neighbor who took the kids for an hour that became a day. | First name only: who made room for you? | What did she say? | Then pick one person you can do it for. That's the whole tradition.
+rl: women together | Somebody made room for you. / She lent you a book. Or her couch. / She said, "apply anyway." / Write down her name. / Tell her how it turned out. / Then make room for one more.
+
+# 77 | Gratitude | E | ink landscape | mountain in mist | people who dislike forced positivity | saves
+H: Gratitude is not a cure. Here's what it is.
+h: What a gratitude journal can't do
+h: Honest notes on keeping a gratitude page
+~ An honest page about gratitude
+M: It'll make me happy. | It may help you notice more. That's plenty.
+M: I should feel it straight away. | Some nights you're only writing words.
+M: If I'm still sad, I'm doing it wrong. | You can be sad and keep the page.
+M: It has to be every night. | A few times a week is fine.
+P: What did I notice this week that I'd normally miss? | One thing. Small.
+C: Keep it light. | If you're struggling, please talk to someone too.
+cap: educational | Writing three nice things down won't fix a hard job, a bad back or a broken heart. It was never supposed to. // It might help you catch something small you'd have walked past. Some nights it'll just be words on paper, and you can close the book and go to bed. // What did you notice this week?
+st: poll | Forced positivity? | Can't stand it / I quite like it | What small thing did you notice? | Some nights it's only words. Fine.
+th: A gratitude journal can't fix your job. It can help you remember that someone brought you a biscuit. | What's a small thing you noticed this week? | What annoys you about gratitude advice? | Both the bad job and the biscuit can go on the page.
+rl: mountain in mist | Gratitude is not a cure. / It won't fix your job. / It might help you notice the biscuit. / Some nights it's only words. / That's fine. Close the book. / What did you notice this week?
+
+# 78 | Our Journals | B | fan | painted fan | journal buyers and curious readers | profile visits
+H: How we write a question your mother will answer
+h: Why "tell me about your childhood" never works
+h: The difference between a big question and a good one
+~ How a guided question is made
+T: Big questions get small answers. | "Tell me about your childhood" gets "it was good."
+X: Too big | "What was your childhood like?" | Easier to answer | "What did your kitchen smell like?"
+X: Too big | "What do you believe in?" | Easier to answer | "What did your parents argue about?"
+T: The three tests | Can she see it? Can she answer in one line? Does she want to add another?
+B: mom_look | Where they ended up | 160+ prompts in 12 chapters, in each of our two life-story journals.
+T: Use it without the book | Take any big question. Ask for a room, a smell or a price instead.
+C: Try it at your next visit. | To see ours, use the link in our bio.
+cap: educational | "What was your childhood like?" "Good." "What did your kitchen smell like?" And off she goes. // The trick is to ask for something she can see. A room, a smell, a price, a pair of shoes. You can do that at any table without buying anything. If you'd rather have the questions ready, our guided journals are linked in our bio. // Which question worked best for you?
+st: quiz | Which gets the longer answer? | "How was your childhood?" / "What did your kitchen smell like?" | What question worked in your family? | Ask for a room, a smell or a price.
+th: Big question: "What was your childhood like?" Answer: "Fine." Small question: "What did your kitchen smell like?" Answer: cancel your plans. | What question got someone in your family talking? | Try it now: what did your childhood kitchen smell like? | Ask for a room, a smell or a price. That's most of the craft.
+rl: painted fan | "What was your childhood like?" "Good." / Too big. / "What did your kitchen smell like?" / Now she's talking. / Ask for a room, a smell, a price. / More than a hundred and sixty in our journals. Link in bio.
+
+# 79 | Gratitude | D | fruit | bowl of fruit | parents and teachers of any age group | saves
+H: Swap "how was your day?" for one of these
+h: Four questions that beat "fine"
+h: The dinner question that gets an answer
+~ Questions for tonight's table
+T: "How was your day?" "Fine." | Everyone's tired. Ask something odd instead.
+P: What was the best thing you ate today? | An easy way in.
+P: Who made you laugh? | Or nearly did.
+P: What would you delete from today? | Complaints welcome.
+P: What did somebody do for you? | Gratitude, without using the word.
+T: Eating alone? | Ask yourself, and write the answer on the back of a receipt.
+C: Try one tonight. | Send this to whoever's cooking.
+cap: practical | "How was your day?" "Fine." Every table, every night. // Try "what would you delete from today?" People love being asked for a complaint. After that, "what did somebody do for you?" goes down quite easily. // Which one are you asking tonight?
+st: quiz | Tonight's question? | Best bite / Who made you laugh / Delete one thing | What was your answer? | Works for one person too.
+th: Better than "how was your day": "What would you delete from today?" | So, what would you delete? | And who made you laugh? | Start with the complaint. The good things turn up on their own afterwards.
+rl: bowl of fruit | "How was your day?" "Fine." / Try this instead. / What was the best thing you ate? / What would you delete from today? / What did somebody do for you? / Ask one tonight.
+
+# 80 | Couples | F | landscape | two boats on calm water | couples planning ahead | saves
+H: Talk about the next year before it happens to you
+h: A one-page plan for two people
+h: One evening, two pens, the year ahead
+~ A yearly page for two
+T: Do it somewhere nice. | A walk, a cafe, the good chairs. Phones away.
+P: What was our best ordinary day? | Try to have more like it.
+P: What are we each worried about? | One thing each. Listen first.
+P: What do we want to do together? | One big, one tiny.
+P: What do you need more of from me? | Ask. Then only say "okay, tell me more."
+X: Sign it like a treaty | "One trip, one new recipe, no phones on Sundays. Signed, both of us."
+C: Pick an evening this week. | Send this with a date and time.
+cap: practical | You've planned the shopping, the bills and who's collecting whom. When did you last plan the two of you? // One evening, one sheet of paper. The best ordinary day, a worry each, one big plan and one tiny one. Then sign it like a treaty and stick it on the fridge. // What's your tiny plan?
+st: question | The treaty | What's one tiny thing you two should do more? | "No phones on Sundays" | Sign it. Fridge it.
+th: The Treaty of Our Kitchen, article one: no phones on Sundays. Article two: whoever cooks chooses the music. | What would article three be in your home? | What was your best ordinary day together? | It sounds silly to sign it. Sign it anyway.
+rl: boats on calm water | Talk about the next year before it happens to you. / What was our best ordinary day? / What are you worried about? / One big plan. One tiny one. / Sign it like a treaty. / Put it on the fridge.
+
+# 81 | Grief & Remembrance | A | sunrise | light through trees | people after loss | shares
+H: The day you laugh and don't feel guilty
+h: You laughed today. You didn't leave them behind.
+h: Good days are allowed
+~ A page for a better day
+T: It can feel disloyal. | You had a good afternoon and then you remembered.
+P: What made me laugh? | Write down who was there.
+P: Would they have laughed too? | You know the answer.
+P: What of theirs do I carry on doing? | A recipe, a phrase, a bad joke.
+Q: You're not leaving them. You're taking them along.
+C: Keep this for a day you need it. | Or send it to someone who does.
+cap: emotional | You laughed properly today, and about a second later came the guilt. // Maybe write down what was funny and whether they'd have laughed too. There's no timetable for this. If today isn't a good day, that's allowed as well. // What of theirs do you still do?
+st: question | Taking them along | What of theirs do you still do? | A recipe, a phrase, a bad joke | Good days are allowed.
+th: The strange guilt of a good afternoon. | What phrase or habit of theirs have you kept? | Would they have laughed at it too? | You're not leaving them behind if you're still using their jokes.
+rl: light through trees | You laughed today. / And then you felt guilty. / Would they have laughed too? / You know the answer. / You're not leaving them. / You're taking them along.
+
+# 82 | Self-Love | D | robe | woman at rest | women and body image | saves
+H: Thank your body for something that has nothing to do with looks
+h: What have your legs done for you lately?
+h: A mirror-free page about your body
+~ No mirrors on this page
+T: This isn't about liking what you see. | It's about noticing what it does.
+P: Where have my feet taken me? | One place worth the walk.
+P: What have my hands made? | Dinner counts.
+P: What has my body got me through? | It was there for all of it.
+P: What does it need this week? | Sleep, a stretch, a check-up, soup.
+T: Bodies are different, and some hurt. | "I'm angry with it today" is a fine answer.
+C: Finish: "Thank you, hands, for..." | Save this for a mirror day.
+cap: reflective | Leave the mirror out of it for five minutes. // Your hands have made thousands of dinners. Your feet got you to that train. If your body's been difficult, you can write that you're angry with it. That's a relationship too. // Finish the line: "Thank you, hands, for..."
+st: question | Thank you, hands, for... | Finish the line | "...every braid, every dinner" | No mirrors today.
+th: A thank-you note to feet, which get no credit and all the stairs. | Finish this: "Thank you, hands, for ___." | What does your body need this week? | "I'm annoyed with my knee" is an acceptable answer.
+rl: woman at rest | No mirrors on this page. / Where have your feet taken you? / What have your hands made? / Dinner counts. / What has your body got you through? / Say thank you. Then go and rest.
+
+# 83 | Our Journals | F | blossoms | the pair of journals | families and siblings | profile visits
+H: One for each side of the story
+h: Your parents remember it differently. Keep both.
+h: Two journals, one family, no agreement
+~ The pair, side by side
+T: Ask them how they met. | You'll get two stories and one argument.
+B: pair | Two journals, asked side by side | The Woman Behind the Word Mom and The Man Behind the Word Dad.
+T: How to use them together | Same week, same chapter. No peeking. Read them aloud on Sunday.
+L: Works well for | Parents who live apart; Siblings sharing one gift; Grandparents with time and opinions
+T: Got one parent, or other people who raised you? | One journal is a whole story too.
+C: See the pair. | The link is in our bio.
+cap: product | She says he was late. He says she was early. They've been married a long time. // The Woman Behind the Word Mom and The Man Behind the Word Dad are separate journals, each with 12 chapters and more than 160 prompts. Give both, and you'll finally have both versions in writing. // Click the link in our bio to see the pair.
+st: poll | Who tells it better? | Mom / Dad | How did they meet, according to you? | Both versions. Link in bio.
+th: Ask your parents separately how they met. Compare notes with your siblings. Bring snacks. | How did they meet, and who tells it better? | What do they disagree about every time? | That's the idea behind our pair of journals. One for each version. In our bio if you want a look.
+rl: pair of covers | Ask your parents how they met. / You'll get two stories, / and one argument. / So keep both. / One journal for Mom. One for Dad. / See the pair. Link in our bio.
+
+# 84 | Journaling | A | river | river and quiet banks | people overwhelmed by news and noise | saves
+H: Write it down so you can put it down
+h: Your head is not a storage room
+h: Everything in your head, on one page, in five minutes
+~ The five-minute clear-out
+T: Set a timer for five minutes. | Write everything that's in there. No order. No full sentences.
+T: Then mark each line | A dot: do it. A line through: not mine. A circle: only a feeling.
+X: It might look like | "Call bank (dot). Sister's divorce (not mine). Dread, no reason (circle)."
+P: How many were actually mine? | Usually fewer than it felt like.
+C: Save this for a loud evening. | Five minutes, then close the book.
+cap: practical | It feels like a hundred things. Write them down and it's often about fourteen. // Then mark each one: something to do, something that isn't yours, or just a feeling passing through. The feelings don't need a plan. // How many of yours were actually yours?
+st: slider | How full is your head? | slide it | How many of those are really yours? | Dot it, cross it, circle it.
+th: Brain at 10 p.m.: a hundred problems. Paper at 10:05 p.m.: fourteen, and three of them belong to other people. | What's taking up space that isn't yours? | What went on your page first? | Feelings get a circle, not a plan.
+rl: river | Your head is not a storage room. / Five minutes. Write it all down. / Do it. / Not mine. / Only a feeling. / Now close the book.
+
+# 85 | Mother's Story | G | table | women at a table with tea | mothers, daughters, sons | shares
+H: Play this with your mother. Loser makes the tea.
+h: How well do you know your mother? Five questions.
+h: You'd fail a quiz about your own mother
+~ A five-question quiz about her
+T: How it works | You guess. She marks. She's allowed to be smug.
+P: What's her favorite song? | Not the one she hums. The favorite.
+P: What was her best subject at school? | And the one she hated.
+P: Who was her first best friend? | Surname for a bonus point.
+P: What scared her as a child? | You may have inherited it.
+P: What would she do with a free day? | "Sleep" is worth half.
+C: Tell us your score out of five. | Then swap. She guesses about you.
+cap: community | You've known her your whole life. You'll get two out of five. // Guess first, then let her mark you. It works over the phone, and it works for anybody who raised you. If she isn't here to ask, play it with somebody who knew her well. // What did you score?
+st: quiz | Your score, honestly? | 0 to 1 / 2 to 3 / 4 to 5 | Which one did you get wrong? | Loser makes the tea.
+th: You can know someone your entire life and not know their favorite song. | Do you know your mother's? Go and check. | What did you get wrong? | "Not the one she hums. The favorite." Those are different songs.
+rl: women at a table | How well do you know your mother? / Favorite song? Not the one she hums. / Best subject at school? / First best friend? / A free day. What would she do? / Tell us your score out of five.
+
+# 86 | Grandmother's Story | A | shawl | elderly woman seated | grandchildren | saves
+H: Record her saying your name
+h: You have her photos. Do you have her voice?
+h: Two minutes on your phone that you'll never delete
+~ Two minutes of her voice
+T: We take pictures all day. | We almost never record how people sound.
+T: Ask first. Then press record. | Phone on the table, screen down. Forget about it.
+P: What's a story you like telling? | Let her pick.
+P: What song did you sing to the children? | She'll say she can't sing. Wait.
+P: Would you say my name? | You'll know why later.
+T: Label it and save it twice. | Name, date, place. Send a copy to the family.
+C: Do it on your next visit or call. | Send this to a cousin.
+cap: emotional | Go and look: how many photos of her do you have? And how many recordings? // Ask if she minds, put the phone face down on the table and let her tell the story she always tells. Before you stop, ask her to say your name. // Save it twice. Send it to your cousins.
+st: poll | Do you have a recording of her voice? | Yes / No, and now I'm thinking | Which story does she always tell? | Two minutes. Save it twice.
+th: Hundreds of photos of her. Zero recordings of how she says your name. Worth fixing this week. | Do you have a recording of someone's voice that you'd never delete? | What story do they always tell? | Ask first, phone face down, two minutes. Save it in two places.
+rl: elderly woman | You have her photos. / Do you have her voice? / Ask first. Then press record. / Let her tell the story she always tells. / Ask her to say your name. / Save it twice.
+
+# 87 | Gratitude | G | garden | many flowers | the whole community | comments
+H: One good thing from today, wherever you are
+h: It's evening somewhere. What was good today?
+h: Help us make the longest gratitude list on this page
+~ Add yours to the list
+T: Someone reading this is just waking up. | Someone else is locking the door for the night.
+L: To get you started | A seat on the bus; Rain that stopped in time; A message from an old friend; The last of the good bread
+P: What was good today, small and specific? | One line.
+P: Where are you reading from? | City, village, bus stop.
+T: Then read a few of the others. | It's a good way to end a day, or begin one.
+C: Leave one good thing below. | Come back tomorrow and read the list.
+cap: community | Wherever you are, it's early or it's late, and something small went right today. // Leave it below in one line, in any language, and say where you're reading from if you'd like. Then reply to someone else's. // One good thing. Go.
+st: question | One good thing | What was good today, and where are you? | "Rain that stopped in time" | Read the list in our latest post.
+th: One good thing from today and where you are. Any language. | To start us off: the last of the good bread. | What's the weather like there? | Reply to someone else's before you go. That's how a list becomes a conversation.
+rl: garden of flowers | Someone is just waking up. / Someone is locking the door for the night. / What was good today? / A seat on the bus. / Rain that stopped in time. / Leave yours below.
+
+# 88 | Personal Growth | D | season | trees in changing light | people at a turning point | saves
+H: The season is changing where you are. What are you leaving behind?
+h: A page for the turn of the season
+h: Spring for some, autumn for others, a page for both
+~ A page for the turn of the year
+T: Around now, day and night are nearly equal | all over the world. It's a fair place to stop and look both ways.
+V: What I'm carrying forward | A person; a habit; a plan | What I'm putting down | A grudge; a should; a coat I never liked
+P: What grew quietly these past three months? | You may have missed it.
+P: What has had its season? | It can be good and still be over.
+P: What do I want more of in the next one? | Weather permitting.
+C: Write two lists: carry, put down. | Tell us one from each.
+cap: reflective | Half the world is opening windows this week and the other half is looking for a sweater. // Day and night are almost the same length everywhere right now, so it's a fair time to look both ways. What are you carrying into the next season, and what are you putting down? // One of each, below.
+st: poll | Which way is it going for you? | Getting warmer / Getting cooler | What are you putting down? | Carry one thing. Put one down.
+th: Somewhere today a person is packing away a coat and somewhere else a person is looking for one. | Is it getting warmer or cooler where you are? | What are you leaving in the last season? | A thing can be good and still be over.
+rl: trees in changing light | The season is changing where you are. / Warmer for some. Cooler for others. / What grew quietly? / What has had its time? / Carry one thing forward. / Put one thing down.
+
+# 89 | Self-Discovery | A | portrait | full-length portrait | anyone at the end of a chapter | saves
+H: Introduce yourself without your job
+h: Who are you when nobody needs anything?
+h: "So, what do you do?" Try answering this instead
+~ A new introduction
+T: Take out the job, the children and the city. | What's left in the sentence?
+L: Start with these | "I'm someone who always..."; "I can't walk past..."; "People call me when..."; "I'm learning to..."
+X: For example | "I'm someone who reads the menu before I get there. I can't walk past a bookshop. I'm learning to leave parties early."
+P: Which line felt most like me? | Underline it.
+P: Which one would I like to be true next year? | Write it as if it already is.
+C: Introduce yourself below, no jobs. | Hello. Lovely to meet you.
+cap: community | "So, what do you do?" Fine question. It just isn't the same as "who are you?" // Try it below without your job or your family. "I can't walk past a bookshop." "People call me when something's broken." It's the best way to meet each other. // Hello. Who are you?
+st: question | No jobs allowed | "I'm someone who..." | "...can't walk past a bookshop" | Lovely to meet you.
+th: Introduce yourself, but you can't mention work, family or where you live. | "I can't walk past ___." | People call you when ___? | This tells you more than a job title. It also makes parties better.
+rl: full-length portrait | Introduce yourself without your job. / "I'm someone who always..." / "I can't walk past a bookshop." / "People call me when something's broken." / Which line sounds most like you? / Hello. Lovely to meet you.
+
+# 90 | 90-Day Reset | A | sea | wide sea at dawn | everyone who followed along | comments
+H: Ninety posts later: keep the pen
+h: What did you write that you'd never have said out loud?
+h: The last page of this one, not of yours
+~ A closing page, and a first one
+T: We've shared 90 pages since December. | You may have used all of them, or three. Three is a good number.
+P: Which question stayed with me? | You know which one it was.
+P: What did I write that I'd never have said? | It can stay on the page.
+P: What do I know now? | One plain sentence.
+X: Then turn over | "Page one. It is morning. I'm still tired, and I'm still here, and I like the new pen."
+Q: You don't have to finish the book. You only have to open it again.
+C: Tell us the question that stayed. | We'll keep asking.
+cap: emotional | Ninety pages. Some were about grief and some were about soup. // If you wrote even three of them, you have three things on paper that were only in your head in December. Go and read them back. // Which question stayed with you? We'd love to know, because we're planning the next ones.
+st: question | Ninety pages later | Which question stayed with you? | Open it again tomorrow | We'll keep asking.
+th: Ninety questions since December. Someone out there has answered three of them, and that person is doing very well. | Which question stayed with you? | What should we ask next? | You don't have to finish the notebook. You only have to open it again.
+rl: sea at dawn | Ninety pages later. / Some were about grief. Some were about soup. / What did you write that you'd never say out loud? / Read it back. / You don't have to finish the book. / You only have to open it again.
