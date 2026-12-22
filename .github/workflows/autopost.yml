@@ -43,6 +43,16 @@ jobs:
         with: { ref: main }
       - run: python3 autopost/autopost.py practice
 
+      - name: Help find a key that was saved in the wrong place
+        if: always() && env.BUFFER_API_KEY == ''
+        env:
+          ALL: ${{ toJSON(secrets) }}
+          AS_VARIABLE: ${{ vars.BUFFER_API_KEY != '' }}
+        run: |      # says only how many secrets there are, never a name or a value
+          others=$(jq '[keys[] | select(ascii_downcase != "github_token")] | length' <<< "$ALL")
+          alike=$(jq '[keys[] | select(test("buffer"; "i"))] | length' <<< "$ALL")
+          echo "::notice title=Key check::Secrets saved: $others. With Buffer in the name: $alike. Saved as a variable instead: $AS_VARIABLE."
+
   post:
     if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.action != 'Practice (send nothing)')
     runs-on: ubuntu-latest
