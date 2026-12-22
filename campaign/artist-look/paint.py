@@ -113,20 +113,56 @@ class Sheet:
         t = np.array(color, np.float32) / 255
         self.img[y0:y1, x0:x1] *= t[None, None] ** (np.clip(d, 0, 4) * density)[..., None]
 
-    def wash(self, pts, color, density=1., rough=9, soft=.8, closed_curve=True, fade_dir=None, **k):
+    def _poly(self, pts, rough, soft, closed_curve=True):
         c = curve(pts, True) if closed_curve else np.asarray(pts, float)
         box = self._box(c, rough * 2 + soft * 3 + 12)
         x0, y0, x1, y1 = box
         im = Image.new("L", (x1 - x0, y1 - y0))
         ImageDraw.Draw(im).polygon([(x * S - x0, y * S - y0) for x, y in c], fill=255)
         m = np.asarray(im, np.float32) / 255
-        m = self.warp(m, rough * 1.6, 70 * S)
-        m = self.warp(m, rough * .5, 12 * S)
-        m = self.blur(m, soft * S)
+        if rough:
+            m = self.warp(m, rough * 1.6, 70 * S)
+            m = self.warp(m, rough * .5, 12 * S)
+        return self.blur(m, max(.5, soft * S)), box
+
+    def wash(self, pts, color, density=1., rough=9, soft=.8, closed_curve=True, fade_dir=None, **k):
+        m, box = self._poly(pts, rough, soft, closed_curve)
         fade = None
         if fade_dir:   # (start, end) density from top to bottom
             fade = np.linspace(*fade_dir, m.shape[0])[:, None]
         self.lay(m, box, color, density, fade=fade, **k)
+
+    def cover(self, pts, color, alpha=.95, rough=2, closed_curve=True):
+        """Opaque flat paint, used to keep a shape clean over what is behind it."""
+        m, (x0, y0, x1, y1) = self._poly(pts, rough, .6, closed_curve)
+        a = (m * alpha)[..., None]
+        self.img[y0:y1, x0:x1] = self.img[y0:y1, x0:x1] * (1 - a) + np.array(color, np.float32) / 255 * a
+
+    def hatch(self, pts, color=DEEP, gap=9, angle=.9, weight=.35, density=1.3, closed_curve=True):
+        """Pen hatching inside a shape. weight 0..1 is how much of the gap the line fills."""
+        m, box = self._poly(pts, 0, .5, closed_curve)
+        x0, y0, x1, y1 = box
+        yy, xx = np.mgrid[y0:y1, x0:x1].astype(np.float32)
+        t = xx * np.sin(angle) + yy * np.cos(angle)
+        t = t / (gap * S) + (self.fractal(m.shape, 90 * S, 3) - .5) * 1.6
+        d = np.abs(t - np.round(t)) * 2
+        w = weight * (.75 + .6 * self.noise(m.shape, 45 * S))
+        self.lay(m * smooth(w + .16, w - .06, d), box, color, density, edge=0, bloom=0, grain=.08)
+
+    def cutout(self, pts, color, rough=2.2, torn=0, shadow=.38, closed_curve=True):
+        """A piece of cut or torn paper glued on the page, with a soft shadow."""
+        m, (x0, y0, x1, y1) = self._poly(pts, rough, .4, closed_curve)
+        off = int(5 * S)
+        sh = np.roll(self.blur(m, 5 * S), (off, off // 2), (0, 1)) * shadow
+        reg = self.img[y0:y1, x0:x1] * (1 - sh[..., None] * np.array([.75, .7, .6], np.float32))
+        fibre = (self.fractal(m.shape, 26 * S, 4) - .5) * .09 + self.tooth[y0:y1, x0:x1] * .012
+        c = np.array(color, np.float32) / 255 * (1 + fibre)[..., None]
+        if torn:   # white core of the paper shows along the tear
+            inner = self.warp(self.blur(m, torn * S), 3, 14 * S)
+            k = smooth(.80, .90, inner)[..., None]
+            c = np.array((252, 249, 243), np.float32) / 255 * (1 + fibre * .5)[..., None] * (1 - k) + c * k
+        m = m[..., None]
+        self.img[y0:y1, x0:x1] = reg * (1 - m) + c * m
 
     def _stroke_mask(self, pts, width, dry, taper=.06):
         c = curve(pts, n=10) * S
@@ -215,7 +251,7 @@ class Sheet:
         self.lay(m, box, color, density, edge=0, bloom=0, grain=.05)
 
     def text(self, s, x, y, size, font=SCRIPT, color=DEEP, density=1.7, anchor="m", bold=0, jitter=1., tilt=0,
-             painted=True):
+             painted=True, opaque=False):
         """Lettering, glyph by glyph, with a wandering baseline and pooled pigment."""
         f = ImageFont.truetype(font, int(size * S))
         adv = [f.getlength(s[:i]) for i in range(len(s) + 1)]
@@ -239,6 +275,11 @@ class Sheet:
         m = np.asarray(im.crop(box), np.float32) / 255
         if painted:
             m = self.blur(self.warp(m, 1.1, 9 * S), .5)
+        if opaque:   # light paint on a dark ground
+            a = (m * (.9 + .1 * self.noise(m.shape, 30 * S)))[..., None]
+            reg = self.img[y0:y1, x0:x1]
+            self.img[y0:y1, x0:x1] = reg * (1 - a) + np.array(color, np.float32) / 255 * a
+            return adv[-1] / S
         self.lay(m, box, color, density, edge=.35 if painted else 0, bloom=.45 if painted else 0, grain=.12)
         return adv[-1] / S
 
