@@ -160,6 +160,25 @@ def buffer_posts(cfg, statuses, most=300):
     return found
 
 
+def check_fields():
+    """Read only: asks Buffer whether it still offers every field that create() fills in."""
+    def fields(name):
+        kind = '{ name ofType { name ofType { name ofType { name } } } }'
+        t = gql('query { __type(name: %s) { inputFields { name type %s } } }' % (lit(name), kind))['__type']
+        def base(x): return x['name'] or base(x['ofType'])
+        return {f['name']: base(f['type']) for f in (t or {}).get('inputFields') or []}
+    top = fields('CreatePostInput')
+    if not top: return 'Buffer does not list its fields, so they were not compared.'
+    meta, asset = fields(top.get('metadata', '')), fields(top.get('assets', ''))
+    image, video = fields(asset.get('image', '')), fields(asset.get('video', ''))
+    need = [(top, 'text channelId schedulingType mode dueAt assets metadata'), (fields(meta.get('instagram', '')), 'type shouldShareToFeed'),
+            (fields(meta.get('threads', '')), 'type thread'), (image, 'id metadata'), (fields(image.get('metadata', '')), 'altText'),
+            (video, 'id metadata'), (fields(video.get('metadata', '')), 'thumbnailOffset')]
+    missing = [n for have, names in need for n in names.split() if n not in have]
+    if missing: raise Problem('Buffer no longer offers these fields: ' + ', '.join(missing))
+    return 'Buffer offers every field the robot uses.'
+
+
 def media_url(cfg, date, name):
     return f"{cfg['media_url']}/{date}/{name}"
 
@@ -301,6 +320,7 @@ def main(mode, now=None):
                 try: load_day(d, cfg)
                 except Problem as e: report['problems'].append(str(e))
         fill(cfg, now, practice, posted, report)
+        if practice and KEY: report['notes'].append('The Buffer key works. ' + check_fields())
     except (Stop, Problem) as e:
         report['problems'].append(str(e))
     report['problems'] = list(dict.fromkeys(report['problems']))
@@ -313,7 +333,8 @@ def main(mode, now=None):
     if os.environ.get('GITHUB_ACTIONS'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f: f.write(page)
         flat = lambda xs: ' | '.join(xs).replace('%', '%25').replace('\n', ' ')
-        print(f"::notice title=Posting robot::{mode}: {len(report['added'])} posts, {len(report['problems'])} problems. {flat(report['notes'])}")
+        print(f"::notice title=Posting robot::{mode}: {len(report['added'])} posts, {len(report['problems'])} problems. "
+              f"Buffer would hold {report['waiting']['instagram']} Instagram and {report['waiting']['threads']} Threads posts. {flat(report['notes'])}")
         if report['problems']: print(f"::error title=Posting robot::{flat(report['problems'])}")
     return 1 if report['problems'] else 0
 

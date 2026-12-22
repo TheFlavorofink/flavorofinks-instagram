@@ -38,6 +38,7 @@ class Fake(BaseHTTPRequestHandler):
             s.uploads += 1; s.direct += 1
             return self.reply(201, {'asset': {'id': f'a{s.uploads}', 'status': 'ready'}})
         q = json.loads(body)['query']
+        if '__type' in q: return self.reply(200, {'data': {'__type': None}})
         if 'createPost' in q:
             s.creates += 1
             if s.fail_next: s.fail_next -= 1; return self.reply(502, {})
