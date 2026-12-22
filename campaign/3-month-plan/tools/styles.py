@@ -260,7 +260,7 @@ def watercolor(p, m):
     p.wash(np.c_[W / 2 - 40 + np.cos(a) * 380, 960 + np.sin(a) * 200], BLUSH, .8, rough=20, soft=14, bloom=1, edge=.1)
     p.splatter(930, 520, (50, 30), 9, NAVY, 1, 7)
     vector(p, m, 'watercolor')
-    return dict(font=SCRIPT, bold=1, sizes=[74, 70, 66], gap=1.2, width=940)
+    return dict(font=SCRIPT, bold=1, sizes=[70, 66, 62], gap=1.2, top=48, height=256, notey=412)
 
 
 def pen_sketch(p, m):
@@ -1026,7 +1026,7 @@ def words(p, text, note, o):
         p.text(l, 84 if o.get('align') else W / 2, y0 + k * s * gap, s, f, color, 1.7, anchor='l' if o.get('align') else 'm',
                bold=o.get('bold', 0), opaque=opaque or f != SCRIPT, jitter=.8 if f in (SCRIPT, NOTE) else .25,
                painted=f in (SCRIPT, NOTE))
-    ny = top + height + 56
+    ny = o.get('notey', top + height + 56)
     p.text(note, 84 if o.get('align') else W / 2, ny, o.get('notesize', 58), o.get('notefont', NOTE), color, 1.5,
            anchor='l' if o.get('align') else 'm', opaque=True, painted=False)
 
