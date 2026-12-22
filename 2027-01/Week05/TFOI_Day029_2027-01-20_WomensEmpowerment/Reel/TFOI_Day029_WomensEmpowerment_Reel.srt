@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,595
+Write your "no" before you need it.
+
+2
+00:00:02,735 --> 00:00:05,410
+"Let me check and tell you tomorrow."
+
+3
+00:00:05,550 --> 00:00:08,750
+"Thank you for asking. I can't this time."
+
+4
+00:00:08,890 --> 00:00:11,740
+"I understand. It's still a no."
+
+5
+00:00:11,880 --> 00:00:14,055
+Now stop talking.
+
+6
+00:00:14,195 --> 00:00:16,970
+Save this for the next quick favor.

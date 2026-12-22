@@ -1,0 +1,13 @@
+# Day 30: Story set
+
+Post the three frames in order, right after the carousel.
+
+1. `TFOI_Day030_Gratitude_Story1.png`: the hook on the painting. Add a link sticker to the new post if you like.
+2. `TFOI_Day030_Gratitude_Story2.png`: "Type their name (you can keep it private)"
+- Sticker: Question sticker. Place it over the printed answers.
+- Without a sticker the frame still works, because it asks people to reply.
+3. `TFOI_Day030_Gratitude_Story3.png`: closing line. No sticker needed.
+
+- Colours and art: same painting and paper as the carousel
+- Related post: Someone made your week lighter and doesn't know it
+- Save to highlight: Gratitude

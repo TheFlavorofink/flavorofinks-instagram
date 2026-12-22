@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,770
+Pick a number from one to five.
+
+2
+00:00:02,910 --> 00:00:05,935
+One. What did you first notice about me?
+
+3
+00:00:06,075 --> 00:00:08,975
+Three. When do you feel closest to me?
+
+4
+00:00:09,115 --> 00:00:12,565
+Five. What should we stop apologizing for?
+
+5
+00:00:12,705 --> 00:00:15,204
+Send this. Ask for a number.
+
+6
+00:00:15,344 --> 00:00:17,645
+You both have to answer.

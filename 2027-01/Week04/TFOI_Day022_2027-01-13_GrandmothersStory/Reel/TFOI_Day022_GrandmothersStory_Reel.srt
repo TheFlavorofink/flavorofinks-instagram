@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:04,020
+The recipe card won't tell you who was in the kitchen.
+
+2
+00:00:04,160 --> 00:00:06,160
+Cook it with her once.
+
+3
+00:00:06,300 --> 00:00:08,675
+"How much?" "A handful."
+
+4
+00:00:08,815 --> 00:00:10,915
+Write down "a handful."
+
+5
+00:00:11,055 --> 00:00:13,005
+Ask who taught her.
+
+6
+00:00:13,145 --> 00:00:15,545
+That's the part you can't look up.

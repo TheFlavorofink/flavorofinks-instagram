@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,345
+"Family, health, home."
+
+2
+00:00:02,485 --> 00:00:05,010
+That's why your list got boring.
+
+3
+00:00:05,150 --> 00:00:07,675
+Try one detail instead.
+
+4
+00:00:07,815 --> 00:00:11,065
+The soup, still hot, with too much pepper.
+
+5
+00:00:11,205 --> 00:00:13,379
+Now you can taste it.
+
+6
+00:00:13,520 --> 00:00:15,870
+Rewrite one line tonight.

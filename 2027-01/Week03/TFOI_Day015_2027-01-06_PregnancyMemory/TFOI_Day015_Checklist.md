@@ -1,0 +1,34 @@
+# Day 15: links and quality check
+
+**Status: waiting for your approval. Not scheduled.**
+
+## Marketing connection
+
+- Post type: Value post
+- Related journal: None yet. Placeholder: a future pregnancy journal
+- How to connect it: No product link. Never promote a journal that is not on sale yet.
+- Audience: expecting mothers
+- Main goal: saves
+
+## Quality scores
+
+Claude's own judgement out of 10. There are no audience results yet.
+
+| Quality | Score |
+|---|---|
+| Hook | 8 |
+| Usefulness of the prompts | 8 |
+| Emotional connection | 8 |
+| Easy to share | 7 |
+| Worth saving | 8 |
+| Connection to your journals | 2 |
+| Visual design | 8 |
+| **Overall** | **7.8** |
+
+## Checks done
+
+- [x] Text fits and stays inside the safe area
+- [x] No invented numbers, reviews or personal stories
+- [x] Readable for people in any country
+- [x] Art is public domain (CC0), voice and music are free to use
+- [ ] You have approved it
