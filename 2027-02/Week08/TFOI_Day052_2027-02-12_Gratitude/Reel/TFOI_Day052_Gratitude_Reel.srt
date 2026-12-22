@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:01,970
+Pick a friend.
+
+2
+00:00:02,110 --> 00:00:03,910
+Pick a line.
+
+3
+00:00:04,050 --> 00:00:06,825
+"You came when I said not to bother."
+
+4
+00:00:06,965 --> 00:00:09,315
+"Heard a song and thought of you."
+
+5
+00:00:09,455 --> 00:00:12,004
+"It's been too long. Coffee?"
+
+6
+00:00:12,145 --> 00:00:14,694
+Send it before you make it weird.

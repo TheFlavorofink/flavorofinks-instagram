@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,670
+Pick a flower. One to four.
+
+2
+00:00:02,810 --> 00:00:05,235
+One. What are you protecting?
+
+3
+00:00:05,375 --> 00:00:07,800
+Two. What have you outgrown?
+
+4
+00:00:07,939 --> 00:00:10,965
+Three. What do you want people to ask you?
+
+5
+00:00:11,105 --> 00:00:14,405
+Four. What are you waiting for permission to do?
+
+6
+00:00:14,545 --> 00:00:16,770
+Write your first answer.
