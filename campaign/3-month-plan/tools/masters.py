@@ -96,6 +96,8 @@ def van_gogh(p, m):
     yy, xx = grid()
     x, y = xx / S, yy / S
     vor = [(150, 560, 130, 1), (930, 600, 150, -1), (60, 860, 100, -1), (1010, 900, 110, 1), (765, 500, 70, 1), (330, 470, 70, -1)]
+    if getattr(p, 'slide', 0):         # move the lights around from slide to slide
+        vor = [((W - a if p.slide % 2 else a) + p.rng.normal() * 26, max(520, b + p.rng.normal() * 40), c * p.rng.uniform(.8, 1.15), d) for a, b, c, d in vor]
     u, v = np.ones_like(x), .35 * np.sin(x / 130) + .15 * np.sin(y / 60)
     im = bands([(0, (28, 48, 104)), (420, (42, 78, 148)), (760, (88, 134, 186)), (1025, (150, 180, 196))], y + 34 * np.sin(x / 120) + 20 * np.sin(y / 34))
     for cx, cy, r, sg in vor:
@@ -112,6 +114,8 @@ def van_gogh(p, m):
     img, h = strokes(p, im, [24, 13, 7.5], ang.astype(np.float32), .1, aspect=4.4, cover=2.1, sid=L.sid, chroma=.025)
     p.img = np.clip(img * (1 + emboss(h, 2.))[..., None], 0, 1).astype(np.float32)
     p.img = outline(p, L, (24, 34, 72), 3.4, .9)
+    if getattr(p, 'slide', 0):         # steam and other loose lines glow against the night
+        p.img = mix(p.img, col((255, 244, 206)), L.ink * (L.idx == WALL) * .85).astype(np.float32)
     return dict(font=F('gochi-hand'), sizes=[102, 94, 86], gap=1.02, color=(255, 246, 214), opaque=True, bold=1.6, halo=(30, 52, 108), calm=.76, foot=(44, 30, 24), footplate=(226, 178, 84))
 
 
@@ -175,11 +179,23 @@ def klimt(p, m):
     for q2, slot in L.polys:
         w, h = np.ptp(q2[:, 0]), np.ptp(q2[:, 1])
         if slot in (C_BL, C_SA) and w * h > 5000 and min(w, h) > 60:
-            c = q2.mean(0)
-            for k in range(9):
-                x, y = c + p.rng.normal(size=2) * (w * .2, h * .2)
-                if L.idx[int(np.clip(y * S, 0, PH - 1)), int(np.clip(x * S, 0, PW - 1))] == slot and y > 850:
-                    d.dot(x, y, 9, (40, 60, 110)), d.dot(x, y, 5, lt)
+            x0, y0 = q2.min(0)
+            g = 30 if w < 220 else 46
+            for a in range(int(h // g) + 1):
+                for e in range(int(w // g) + 1):
+                    x, y, z = x0 + (e + .5 + a % 2 * .5) * g, y0 + (a + .5) * g, g * .24
+                    t = [(int(np.clip((y + v) * S, 0, PH - 1)), int(np.clip((x + u) * S, 0, PW - 1))) for u, v in ((0, 0), (z * 1.6, 0), (-z * 1.6, 0), (0, z * 1.6), (0, -z * 1.6))]
+                    if y < 560 or not all(L.idx[k] == slot for k in t):
+                        continue
+                    k = (a + e) % 4
+                    if k == 0:
+                        d.dot(x, y, z, (40, 60, 110)), d.dot(x, y, z * .5, lt)
+                    elif k == 1:
+                        d.poly([(x, y - z), (x + z, y + z), (x - z, y + z)], (190, 140, 60))
+                    elif k == 2:
+                        d.dot(x, y, z, lt), d.dot(x, y, z * .5, (40, 60, 110))
+                    else:
+                        d.poly(rect(x - z * .8, y - z * .8, x + z * .8, y + z * .8), (246, 236, 206))
     d.done()
     p.img = np.clip(p.img * (1 + emboss(p.blur(p.img.mean(-1), 1.5), 1.6))[..., None], 0, 1).astype(np.float32)
     return dict(font=F('federo'), sizes=[92, 84, 76], gap=1.1, color=(38, 34, 48), bold=1.2, halo=(222, 184, 98), calm=.6, foot=(38, 34, 48), footplate=(222, 186, 100))
@@ -191,6 +207,7 @@ def hokusai(p, m):
     d = Pen(p)
     dk, md, lt, fo = (30, 58, 110), (78, 122, 168), (168, 198, 214), (250, 245, 230)
     def wave(pts, crest, flip=False):
+        flip = flip != bool(getattr(p, 'slide', 0) % 2)
         f = (lambda q: [(W - a, b) for a, b in q]) if flip else (lambda q: q)
         d.poly(f(pts), dk, True)
         c = np.array(f(crest), float)
@@ -917,4 +934,16 @@ def sample(i, text, note, path, motif='desk'):
     p.img = np.asarray(p.img, np.float32).copy()
     styles.words(p, text, note, o)
     styles.foot(p, o)
+    p.save(path)
+
+
+def slide(i, text, note, path, motif, n, total):
+    """One page of a carousel in artist i's look."""
+    p = Sheet(900 + i + n * 37)
+    p.slide = n - 1
+    o = ARTISTS[i][1](p, motif)
+    p.img = np.asarray(p.img, np.float32).copy()
+    styles.words(p, text, note, o)
+    styles.foot(p, o)
+    p.text(f'{n}/{total}', W - 82, 1312, 40, NOTE, o.get('foot', NAVY), anchor='m', opaque=True, painted=False)
     p.save(path)
