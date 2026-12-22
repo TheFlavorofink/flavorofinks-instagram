@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,370
+"How's work?" "Fine."
+
+2
+00:00:02,510 --> 00:00:04,910
+That's not a conversation.
+
+3
+00:00:05,050 --> 00:00:07,675
+Ask what his first job paid.
+
+4
+00:00:07,814 --> 00:00:10,014
+He'll remember the number.
+
+5
+00:00:10,155 --> 00:00:12,704
+Then ask what he bought with it.
+
+6
+00:00:12,844 --> 00:00:15,419
+Write it down before you forget.
