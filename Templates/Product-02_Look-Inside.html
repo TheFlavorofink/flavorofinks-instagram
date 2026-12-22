@@ -1,0 +1,26 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Product-02_Look-Inside</title>
+<!-- Product-02_Look-Inside
+Purpose: Show real pages
+Art style: open pages on navy
+Edit: open in a browser and click any text to change it, or edit the words in this file. Swap a picture by replacing the file name in assets/.
+Colours: see 01-Brand-Guidelines.md. Fonts: Cormorant Garamond, Jost, Caveat (all SIL OFL). -->
+<style>
+@font-face{font-family:Cor;src:url('assets/CormorantGaramond[wght].ttf');font-weight:300 700}
+@font-face{font-family:Cor;font-style:italic;src:url('assets/CormorantGaramond-Italic[wght].ttf');font-weight:300 700}
+@font-face{font-family:Jos;src:url('assets/Jost[wght].ttf');font-weight:300 700}
+@font-face{font-family:Cav;src:url('assets/Caveat[wght].ttf');font-weight:400 700}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;font-family:Jos;color:#333333;-webkit-font-smoothing:antialiased}
+#strip{position:relative;display:flex}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;flex:none}
+.abs{position:absolute}
+.h{font-variant-numeric:lining-nums;font-family:Cor;font-weight:600;line-height:1.02;letter-spacing:-.012em;color:#1E2A3A;text-wrap:balance}
+.b{font-family:Jos;font-weight:400;line-height:1.36;text-wrap:pretty}
+.k{font-family:Jos;font-weight:500;letter-spacing:.16em;text-transform:uppercase;font-size:30px;color:#84693A}
+.art{background-size:cover;background-repeat:no-repeat}
+.dark .h{color:#FBF8F1} .dark .b{color:#E9E3D6} .dark .k{color:#D3BC8B}
+.dark .lt .h{color:#1E2A3A} .num{font-variant-numeric:lining-nums;font-family:Cor;font-style:italic;font-weight:500;color:#B49A67;line-height:.8}
+.hand{font-family:Cav;font-weight:600;line-height:1.18;color:#24344d}
+.fit{display:flex;flex-direction:column}
+
+[data-fs]:hover{outline:2px dashed #B49A67}</style></head><body><div id='strip'><div class='s dark' style='background:#1E2A3A'><img class='abs' src='assets/mom_look.jpg' style='left:96px;top:110px;width:888px;height:640px;object-fit:contain;filter:drop-shadow(0 20px 34px rgba(30,42,58,.3))'><div class='abs fit' data-h='410' data-min='0.62' style='left:96px;width:888px;top:800px'><div class='h' data-fs='98' style='font-size:98px;'>12 chapters, from childhood to today</div><div class='b' data-fs='46' style='font-size:46px;margin-top:22px'>160+ prompts and 16 framed photo pages.</div></div><div class='abs' style='left:0;top:1246px;width:1080px;height:2px;background:#B49A67'></div><div class='abs' style='left:87px;top:1238px;width:18px;height:18px;border-radius:9px;background:#FBF8F1;box-shadow:0 0 0 5px #1E2A3A'></div><div class='abs' style='left:96px;right:96px;top:1268px;display:flex;justify-content:space-between;align-items:center;font-size:30px;color:#FBF8F1'><span style='font-family:Cor;font-weight:600;font-size:37px'>The Flavor of Inks</span><span style='font-weight:500;letter-spacing:.06em'>1 / 5</span></div></div></div><script>document.querySelectorAll('[data-fs]').forEach(e=>e.contentEditable=true);</script></body></html>
