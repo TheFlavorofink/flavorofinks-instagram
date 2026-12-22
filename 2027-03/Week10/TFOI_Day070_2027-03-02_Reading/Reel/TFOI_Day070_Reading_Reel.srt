@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,870
+Describe a book you love, badly.
+
+2
+00:00:03,010 --> 00:00:05,910
+"A man is very angry at a whale."
+
+3
+00:00:06,050 --> 00:00:08,174
+Now the quiet part.
+
+4
+00:00:08,315 --> 00:00:10,864
+Which line did you read twice?
+
+5
+00:00:11,004 --> 00:00:13,029
+Copy it by hand.
+
+6
+00:00:13,169 --> 00:00:15,544
+Where were you when you read it?

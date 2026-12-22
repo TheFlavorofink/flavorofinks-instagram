@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,670
+Keep a file called "I did that."
+
+2
+00:00:02,810 --> 00:00:05,335
+Not, "I helped with the event."
+
+3
+00:00:05,475 --> 00:00:08,500
+"I ran it. Sixty people came."
+
+4
+00:00:08,640 --> 00:00:11,015
+"Nobody saw the power cut."
+
+5
+00:00:11,155 --> 00:00:13,155
+One line a week.
+
+6
+00:00:13,295 --> 00:00:16,195
+Read it on the day you doubt yourself.

@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,570
+Someone is just waking up.
+
+2
+00:00:02,710 --> 00:00:05,685
+Someone is locking the door for the night.
+
+3
+00:00:05,824 --> 00:00:07,800
+What was good today?
+
+4
+00:00:07,939 --> 00:00:09,940
+A seat on the bus.
+
+5
+00:00:10,080 --> 00:00:12,480
+Rain that stopped in time.
+
+6
+00:00:12,620 --> 00:00:14,770
+Leave yours below.

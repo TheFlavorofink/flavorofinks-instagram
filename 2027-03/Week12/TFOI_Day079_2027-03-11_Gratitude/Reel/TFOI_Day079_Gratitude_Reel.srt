@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,570
+"How was your day?" "Fine."
+
+2
+00:00:02,710 --> 00:00:04,785
+Try this instead.
+
+3
+00:00:04,925 --> 00:00:07,274
+What was the best thing you ate?
+
+4
+00:00:07,414 --> 00:00:09,864
+What would you delete from today?
+
+5
+00:00:10,004 --> 00:00:12,454
+What did somebody do for you?
+
+6
+00:00:12,594 --> 00:00:14,644
+Ask one tonight.
