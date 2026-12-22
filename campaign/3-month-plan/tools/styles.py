@@ -211,7 +211,7 @@ def voronoi(p, cell, jitter=.9):
     return best, d2 - d1, sx.ravel(), sy.ravel()
 
 
-def strokes(p, src, sizes, ang, jitter=.05, aspect=3.2, cover=1.5, mask=None, sid=None):
+def strokes(p, src, sizes, ang, jitter=.05, aspect=3.2, cover=1.5, mask=None, sid=None, chroma=0.):
     """Paint src again with short brush strokes, large to small. Returns (rgb, height)."""
     im = Image.fromarray((np.clip(src, 0, 1) * 255).astype(np.uint8))
     hm = Image.new('L', im.size, 110)
@@ -237,7 +237,10 @@ def strokes(p, src, sizes, ang, jitter=.05, aspect=3.2, cover=1.5, mask=None, si
                     if ok:
                         break
                 dx, dy = dx * f, dy * f
-            c = np.clip(soft[j, i] * (1 + b * jitter), 0, 255).astype(int)
+            c = soft[j, i] * (1 + b * jitter)
+            if chroma:
+                c = c + p.rng.normal(size=3) * chroma * 255
+            c = np.clip(c, 0, 255).astype(int)
             nx, ny = -np.sin(t) * w / 2, np.cos(t) * w / 2
             poly = [(x - dx + nx, y - dy + ny), (x + dx + nx * .7, y + dy + ny * .7), (x + dx * 1.12, y + dy * 1.12),
                     (x + dx - nx * .7, y + dy - ny * .7), (x - dx - nx, y - dy - ny), (x - dx * 1.08, y - dy * 1.08)]
@@ -282,7 +285,7 @@ def collage(p, m):
     return dict(font=SCRIPT, foot=IVORY, sizes=[78, 74, 68], gap=1.2, top=88, height=262)
 
 
-def ink_wash(p, m):
+def ink_wash(p, m, ring=True):
     class Sumi(Brush):
         def shape(self, pts, color=IVORY, curved=True, ink=True, d=1.):
             q, t = self.t(pts), float(TONE[SLOT.get(color, 2)])
@@ -302,7 +305,8 @@ def ink_wash(p, m):
         def ground(self, x0=-.8, x1=.8, y=.86):
             p.wash(self.t([(x0, y), (0, y - .04), (x1, y), (0, y + .12)]), (90, 96, 110), .8, rough=6, soft=6, edge=0)
     a = np.linspace(.4, 5.9, 24)
-    p.stroke(np.c_[W / 2 + np.cos(a) * 440, 858 + np.sin(a) * 345], 56, (72, 78, 92), .75, dry=.62)
+    if ring:
+        p.stroke(np.c_[W / 2 + np.cos(a) * 440, 858 + np.sin(a) * 345], 56, (72, 78, 92), .75, dry=.62)
     MOTIFS[m](Sumi(p, 'sumi', W / 2, ART_Y, ART_R * .92))
     p.cover(rect(905, 1090, 965, 1155), ROSE, .95, rough=3, closed_curve=False)
     p.text('fi', 935, 1140, 50, NOTE, IVORY, opaque=True)
@@ -1019,6 +1023,9 @@ def words(p, text, note, o):
             p.cover(q, c, 1, rough=0, closed_curve=False)
             for a, b in zip(q, q[1:] + q[:1]):
                 p.line([a, b], 3, color, wobble=0)
+        elif o.get('calm'):         # quiet the paint behind the words, fading out above the picture
+            yy, _ = grid()
+            p.img = mix(p.img, col(c), smooth(520 * S, 330 * S, yy) * o['calm']).astype(np.float32)
         else:
             m, (x0, yy0, x1, yy1) = p._poly(q, 0, 16, False)
             p.img[yy0:yy1, x0:x1] = mix(p.img[yy0:yy1, x0:x1], col(c), m * .78)
@@ -1027,7 +1034,7 @@ def words(p, text, note, o):
                bold=o.get('bold', 0), opaque=opaque or f != SCRIPT, jitter=.8 if f in (SCRIPT, NOTE) else .25,
                painted=f in (SCRIPT, NOTE))
     ny = o.get('notey', top + height + 56)
-    p.text(note, 84 if o.get('align') else W / 2, ny, o.get('notesize', 58), o.get('notefont', NOTE), color, 1.5,
+    p.text(note, 84 if o.get('align') else W / 2, ny, o.get('notesize', 58), o.get('notefont', NOTE), o.get('notecolor', color), 1.5,
            anchor='l' if o.get('align') else 'm', opaque=True, painted=False)
 
 
@@ -1037,6 +1044,9 @@ def foot(p, o):
     y = 1312 + o.get('footy', 0)
     if o.get('footplate'):
         p.cover(rect(-10, 1264, W + 10, H + 10), o['footplate'], 1, rough=1.5, closed_curve=False)
+    if o.get('footcenter'):
+        p.text('the flavor of inks', W / 2, o['footcenter'], 40, NOTE, o.get('foot', NAVY), anchor='m', opaque=True, painted=False)
+        return
     p.text('the flavor of inks', 60 + o.get('footx', 0), y, 40, NOTE, o.get('foot', NAVY), anchor='l', opaque=True, painted=False)
 
 
