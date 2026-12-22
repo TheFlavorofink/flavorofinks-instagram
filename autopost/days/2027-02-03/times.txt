@@ -1,0 +1,4 @@
+carousel: 18:00
+reel: 08:00
+threads: 13:30, 19:30, 23:30
+reel cover second: 2.37

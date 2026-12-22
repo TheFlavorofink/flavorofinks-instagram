@@ -1,0 +1,97 @@
+name: Posting robot
+
+# Fills Buffer from autopost/days/DATE/ and the branch post-media, without Claude. See autopost/README.md.
+# It sends nothing while autopost/SWITCH.txt says OFF.
+on:
+  schedule:
+    - cron: '17 3,9,15,21 * * *'     # 8:47 AM, 2:47 PM, 8:47 PM and 2:47 AM IST
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'What should the robot do?'
+        type: choice
+        default: 'Practice (send nothing)'
+        options:
+          - 'Practice (send nothing)'
+          - 'Turn ON'
+          - 'Turn OFF'
+          - 'Fill Buffer now'
+  push:                               # a practice check after every change to the content or the robot
+    branches: [main]
+    paths: ['autopost/days/**', 'autopost/settings.json', 'autopost/autopost.py', '.github/workflows/autopost.yml']
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+env:
+  ACTION: ${{ inputs.action }}
+  BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  practice:
+    if: github.event_name == 'push' || inputs.action == 'Practice (send nothing)'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: python3 autopost/autopost.py practice
+
+  post:
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.action != 'Practice (send nothing)')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+
+      - name: Set the switch
+        if: inputs.action == 'Turn ON' || inputs.action == 'Turn OFF'
+        run: echo "${ACTION#Turn }" > autopost/SWITCH.txt
+
+      - name: Fill Buffer
+        run: python3 autopost/autopost.py run
+
+      - name: Remember what was posted
+        if: always()
+        run: |
+          git config user.name "posting-robot"
+          git config user.email "posting-robot@users.noreply.github.com"
+          git add autopost/SWITCH.txt autopost/posted.json autopost/STATUS.md
+          git diff --cached --quiet && exit 0
+          git commit -qm "Posting robot: update status"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+
+      - name: Tell the owner when something is wrong
+        if: always()
+        run: |
+          title="Posting robot needs your help"
+          open=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ "${{ job.status }}" = success ]; then
+            [ -z "$open" ] || gh issue close "$open" -R "$GITHUB_REPOSITORY" --comment "The latest run had no problems."
+            exit 0
+          fi
+          problems=$(sed -n '/^## Problems/,/^## Added/p' autopost/STATUS.md 2>/dev/null | grep '^- ' | grep -vx -e '- None' || true)
+          problems=${problems:-- The robot stopped before it could finish.}
+          printf '%s\n\nThe robot tries again by itself up to four times a day. Details: %s\n' "$problems" \
+            "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" > /tmp/problem.md
+          if [ -z "$open" ]; then
+            gh issue create -R "$GITHUB_REPOSITORY" --title "$title" --body-file /tmp/problem.md --assignee "$GITHUB_REPOSITORY_OWNER" \
+              || gh issue create -R "$GITHUB_REPOSITORY" --title "$title" --body-file /tmp/problem.md
+            exit 0
+          fi
+          # the same problem is reported only once
+          gh issue view "$open" -R "$GITHUB_REPOSITORY" --json body,comments --jq '.body, .comments[].body' | tr -d '\r' > /tmp/told.md
+          if printf '%s\n' "$problems" | grep -qvxFf /tmp/told.md; then
+            gh issue comment "$open" -R "$GITHUB_REPOSITORY" --body-file /tmp/problem.md
+          fi

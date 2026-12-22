@@ -1,0 +1,12 @@
+{
+  "days_ahead": 3,
+  "post_carousel": true,
+  "post_reel": true,
+  "post_threads": true,
+  "timezone": "Asia/Kolkata",
+  "media_url": "https://raw.githubusercontent.com/TheFlavorofink/flavorofinks-instagram/post-media",
+  "buffer_organization_id": "6b0ca0bf557db36f8ba88725",
+  "instagram_channel_id": "6b0d06468541f09ecbf091c8",
+  "threads_channel_id": "6b0d0a248541f09ecbf0f107",
+  "buffer_max_waiting_per_channel": 10
+}

@@ -30,16 +30,26 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Stop if the newer posting robot is ON
+        run: |
+          if grep -qi '^on' autopost/SWITCH.txt; then
+            echo "autopost/SWITCH.txt is ON, so this older job must not post as well."
+            echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
+
       - uses: actions/setup-python@v5
+        if: env.SKIP != '1'
         with:
           python-version: '3.12'
 
       - name: Install tools
+        if: env.SKIP != '1'
         run: |
           pip install pillow
           command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
 
       - name: Queue posts in Buffer
+        if: env.SKIP != '1'
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '--dry-run' || '' }}
@@ -47,7 +57,7 @@ jobs:
         run: python3 campaign/3-month-plan/tools/autopilot.py $DRY $FORCE
 
       - name: Save progress (small files only)
-        if: always()
+        if: always() && env.SKIP != '1'
         run: |
           git config user.name "flavorofinks-autopilot"
           git config user.email "autopilot@users.noreply.github.com"
