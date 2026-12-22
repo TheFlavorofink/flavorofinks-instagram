@@ -1,0 +1,92 @@
+# day | wash colours | people | main scene + objects | second scene | third scene | small still lifes
+# people: A=Hair,skin tone 0-5,hair colour 0-5,clothes 0-7[,kid][,Beard=..][,Acc=..]   scene: A:Face:Body[<] (< = facing left), then @object @object
+1|blush gold|A=Bun,2,1,2|A:Calm:Coffee @window @plant|A:Solemn:OneLegUpWB @nightwindow|A:Smile:PointingUp|journal candle phone calendar mug
+2|gold blush|A=ShortCurly,3,3,0;B=Long,1,2,5|A:Smile:Coffee B:Cute:Explaining< @slips|B:Smile:PolkaDots @table|A:CheersNM:Explaining|plate slips bread bowl hearts
+3|blue sage|A=GrayBun,2,0,0,Acc=GlassRound;B=Long,2,1,3|B:Smile:Shirt A:Calm:Sweater<|A:Cute:CrossedLegs @coat|B:Calm:Device|coat dress coins bowl bag
+4|navy blue|A=MediumLong,0,2,4|A:Contempt:Coffee @candle @chair|A:Solemn:ClosedLegWB @nightwindow|A:Calm:SweaterDots @candle|candle chair photo radio letter
+5|sage gold|A=LongBangs,1,3,5|doodle:SittingReading|A:Calm:ClosedLegBW @books|doodle:ReadingSide|books book shelf mug lamp
+6|rose blush|A=GrayMedium,1,0,1;B=Medium,1,3,0|B:Smile:ButtonShirt A:Calm:PoloSweater<|B:Calm:RestingWB @photo|A:Cute:CrossedLegs @flowers|photo dress radio bus letter
+7|blue sand|A=Afro,4,3,3|A:Contempt:OneLegUpWB @mirror @plant|A:Calm:Whatever|A:Smile:Coffee|mirror journal clock door note
+8|blush blue|A=BunFancy,2,4,2;B=ShortVolumed,4,5,0,Beard=Goatee|A:Smile:PoloSweater B:Calm:ShirtCoat<|B:Smile:Coffee|A:Calm:ClosedLegWB @lamp|journal phone candle hearts note
+9|navy gold|A=CornRows,3,5,1|A:Calm:BlazerBlackTee @firework @clock|A:Cute:OneLegUpBW @nightwindow|A:Contempt:SweaterDots @candle|clock journal firework candle calendar
+10|sage gold|A=Hijab,2,0,2|A:Smile:PolkaDots @seedling @sun|A:Calm:Coffee|A:Cute:ClosedLegWB @calendar|seedling calendar shoes mug journal
+11|blue gold|A=ShavedSides,4,3,6|A:Smile:EasingWB @stairs|A:Calm:Explaining|A:Contempt:MediumWB|stairs seedling path sun journal
+12|rose blush|A=LongCurly,3,3,0;B=MediumLong,3,2,3|A:Smile:SweaterDots B:Calm:StripedShirt<|A:Contempt:ArmsCrossed @mirror|B:Smile:RestingWB|mirror bubbles heart note letter
+13|blue blush|A=MediumBangsFilled,1,1,5|A:Calm:OneLegUpWB @journal @mug|A:Tired:Whatever|A:Smile:Coffee|journal blanks notebook mug speech
+14|gold blue|A=BantuKnots,5,0,1|A:Serious:BlazerBlackTee @laptop|A:Smile:CrossedArmsWB|A:Smile:PointingUp|laptop letter speech note flag
+15|blush sage|A=Buns,0,2,3|A:Cute:Dress @cradle|A:Calm:CrossedLegs @window|A:Smile:SweaterDots|cradle calendar moon journal bowl
+16|gold sage|A=Twists,2,3,0|A:Tired:Explaining @blanks|A:Smile:MediumWB @plant|A:Calm:Coffee|blanks mug sun bus bread
+17|sage navy|A=MediumStraight,2,0,6|A:Contempt:Device|A:Calm:ClosedLegBW @window|A:Smile:ShirtCoat|phone suitcase key path house
+18|navy gold|A=GrayShort,1,0,2,Beard=GrayFull;B=ShortMessy,1,1,7|B:Smile:Shirt A:Calm:ButtonShirt<|A:Smile:EasingWB @tools|B:Calm:Coffee|tools tyre mug radio photo
+19|blush blue|A=Medium,3,3,2;B=GrayBun,3,0,5|A:Smile:Device B:Cute:Device<|B:Smile:CrossedLegs @flowers|A:Calm:ClosedLegWB @window|phone teapot photo dress clock
+20|sand gold|A=ShortWavy,2,2,4|A:Tired:Device @coins @letter|A:Concerned:OneLegUpWB @laptop|A:Smile:Coffee|laptop letter jar coins mug
+21|sage gold|A=Bun,5,5,3|A:Smile:EasingWB @stairs|A:Calm:SweaterDots|A:Cute:ClosedLegWB @plant|stairs shoes path seedling notebook
+22|gold rose|A=GrayMedium,4,0,0;B=CornRowsFilled,4,3,3,kid|A:Smile:PoloSweater B:Smile:Shirt< @pot|A:Cute:PolkaDots @bowl|A:Calm:Coffee|pot bowl note bread teapot
+23|blush navy|A=Short,3,3,6|A:Calm:ClosedLegWB @journal @lamp|A:Tired:Whatever|A:Smile:Coffee|journal blanks lamp notebook moon
+24|blue gold|A=Long,4,3,5;B=Turban,3,0,2,Beard=FullMedium|A:Smile:Coffee B:Smile:BlazerBlackTee<|B:Calm:EasingWB|A:Cute:ClosedLegBW @lamp|speech teapot plate clock moon hearts
+25|navy blue|A=BunCurly,2,1,4|A:Contempt:OneLegUpBW @letter @nightwindow|A:Solemn:SweaterDots|A:Calm:Coffee @candle|letter candle photo mug bird
+26|sage blush|A=LongAfro,3,3,2|doodle:Laying|A:Contempt:HandsBackWB @plant|A:Calm:Coffee|bed mug window armchair cloud
+27|gold blue|A=FlatTopLong,4,5,0|A:Calm:MediumWB @calendar|A:Tired:Explaining|A:Smile:WalkingWB|calendar path shoes seedling flag
+28|blush sage|A=GrayBun,1,0,1,Acc=GlassButterflyOutline;B=MediumLong,1,1,4|A:Smile:Sweater B:Cute:PoloSweater<|A:Calm:CrossedLegs @lamp|B:Smile:Coffee|notebook flowers letter photo journal
+29|gold rose|A=BangsFilled,2,0,7|A:Serious:CrossedArmsWB @bubbles|A:Calm:DotJacket|A:Smile:PocketShirt|speech note phone calendar bubbles
+30|blush gold|A=ShortVolumed,1,4,2;B=Hijab,3,0,0|A:Smile:PoloSweater B:Cute:Coffee<|A:Calm:Device|B:Smile:PolkaDots @flowers|letter heart bread bag note
+31|blue sage|A=CornRows,5,0,3|A:Smile:PocketShirt @tools|A:Calm:PointingUp|A:Cute:OneLegUpWB|key tools bubbles lamp hearts
+32|sand blush|A=Medium,2,3,0;B=ShavedRight,4,5,5|A:Calm:Coffee B:Smile:Explaining< @books|A:Contempt:OneLegUpBW @journal|B:Smile:RestingWB|notebook books mug journal clock
+33|gold blush|A=Bangs,1,2,2;B=GrayMedium,1,0,5|A:Smile:Device B:Cute:Sweater< @photo|A:Calm:ClosedLegWB @album|B:Smile:PolkaDots|photo album camera dress frames
+34|sage blue|A=Pomp,2,2,4|A:Calm:Coffee @calendar @journal|A:Cute:MediumWB|A:Smile:StripedShirt|journal calendar notebook mug sun
+35|navy rose|A=MediumShade,2,0,1|A:Tired:ArmsCrossed @cloud|A:Contempt:SweaterDots @mug|A:Calm:ClosedLegBW @window|cloud mug sun blanks bed
+36|navy gold|A=Long,1,1,6|A:Tired:OneLegUpWB @nightwindow @lamp|A:Calm:Coffee|A:Contempt:SweaterDots @moon|moon bed lamp journal note
+37|sage gold|A=HatHip,4,5,0;B=Buns,2,1,5|A:Smile:EasingWB B:Cute:RestingWB< @bus|B:Calm:Explaining|A:Smile:Shirt|bus bag bench note hearts
+38|rose gold|A=BunFancy,5,0,3|A:Smile:PocketShirt @mirror|A:Calm:PointingUp|A:Cute:CrossedArmsWB|mirror speech note flag heart
+39|blue sand|A=Twists,3,3,2|A:Calm:OneLegUpWB @calendar @mug|A:Contempt:Device|A:Smile:ShirtCoat|calendar clock notebook path mug
+40|sage gold|A=GrayBun,4,0,3;B=ShortCurly,4,5,4,kid|A:Smile:PoloSweater B:Smile:StripedShirt< @house|A:Calm:CrossedLegs @window|B:Cute:WalkingWB @house|house door tree key bed
+41|blue blush|A=MediumShort,0,4,7|A:Calm:Whatever @suitcase @plant|A:Contempt:HandsBackWB|A:Smile:Coffee|suitcase calendar bag door plant
+42|navy gold|A=GrayShort,3,0,0;B=CornRowsFilled,3,3,2|A:Smile:EasingWB B:Cute:RestingWB< @tyre|A:Calm:ShirtCoat|B:Smile:Coffee|tyre tools key mug coat
+43|navy blue|A=MediumStraight,1,1,4|A:Contempt:SweaterDots @radio @bird|A:Solemn:ClosedLegBW @window|A:Calm:Coffee|radio bird door bowl photo
+44|blush sage|A=LongCurly,4,3,6|A:Calm:Dress @flowers|A:Smile:CrossedLegs @window|A:Cute:SweaterDots|calendar bowl cradle journal bed
+45|rose blue|A=Short,4,5,0,Beard=Full;B=Hijab,2,0,3|B:Smile:PoloSweater A:Smile:Coffee< @hearts|A:Explaining:ButtonShirt|B:Cute:Explaining|plate street hearts coat journal
+46|gold blue|A=ShavedWavy,1,2,5|A:Contempt:ArmsCrossed @notebook @blanks|A:Smile:OneLegUpWB|A:Calm:PointingUp|notebook blanks journal shelf lamp
+47|sage sand|A=BaldTop,2,0,2,Beard=MoustacheThin|A:Calm:Coffee @chair @shoes|A:Smile:PolkaDots @tray|A:Cute:MediumWB|mug shoes key lamp chair
+48|navy sage|A=GrayShort,2,0,7,Beard=GrayFull,Acc=GlassClubmaster;B=ShortScratch,2,3,4|A:Calm:ButtonShirt B:Smile:Shirt<|A:Smile:CrossedArmsWB @shelf|B:Calm:Coffee|tools shelf notebook letter photo
+49|gold rose|A=Afro,1,2,3|A:Smile:EasingWB @shelf @oneflower|A:Contempt:Explaining|doodle:Dancing|oneflower radio bread dress bag
+50|blush gold|A=GrayBun,5,0,5;B=BantuKnots,5,0,4,kid|A:Calm:CrossedLegs B:Smile:ClosedLegWB< @yarn|A:Smile:Sweater|B:Cute:PoloSweater|yarn bread pot seedling letter
+51|blue gold|A=Bun,1,3,2|A:Tired:WalkingWB @bag @dishes|A:Concerned:PocketShirt|A:Calm:Coffee|dishes bag calendar clock laptop
+52|blush sage|A=LongBangs,2,0,5;B=Medium,5,5,3|A:Smile:Device B:Cute:Device<|B:Smile:RestingWB|A:Calm:Coffee|bubbles phone hearts flowers letter
+53|rose blue|A=CornRowsFilled,2,1,0;B=ShortVolumed,3,3,6|A:Calm:PoloSweater B:Smile:Explaining<|A:Tired:OneLegUpBW @cloud|A:Smile:ShirtCoat|bubbles cloud blanks heart sun
+54|rose blush|A=ShavedSides,2,1,2;B=LongAfro,4,3,1|A:Smile:EasingWB B:Smile:PolkaDots< @hearts|A:Calm:ButtonShirt @letter|B:Cute:Coffee|letter hearts oneflower blanks mug
+55|sage gold|A=Beanie,3,3,5|A:Smile:PointingUp @camera|A:Calm:Coffee|A:Smile:OneLegUpWB @photo|camera note street bread clock
+56|gold blue|A=MediumBangsFilled,3,3,4|A:Calm:WalkingWB @path @street|A:Contempt:MediumWB|A:Smile:Whatever|path door suitcase yarn street
+57|blush navy|A=GrayMedium,3,0,2;B=Long,3,3,0|A:Contempt:Coffee B:Calm:PoloSweater<|A:Calm:CrossedLegs @suitcase|B:Solemn:SweaterDots @photo|suitcase dress photo bus journal
+58|blush gold|A=Bangs,3,3,1;B=ShortWavy,1,2,0|A:Cute:Dress B:Smile:PoloSweater< @cradle|A:Calm:ClosedLegWB @moon|B:Smile:EasingWB @house|cradle house moon clock letter
+59|blue navy|A=Bun,3,3,4|A:Calm:BlazerPantsWB @candle @flowers|A:Contempt:Coffee|A:Solemn:ClosedLegWB @photo|candle bread flowers calendar letter
+60|sand sage|A=FlatTop,2,1,2|A:Tired:MediumWB @calendar @path|A:Calm:StripedShirt|A:Smile:WalkingBW|path calendar shoes mug seedling
+61|sage rose|A=Hijab,4,0,3|A:Smile:PolkaDots @oneflower @flowers|A:Calm:ClosedLegWB @sprig|A:Smile:CrossedLegs @flowers|oneflower flowers sprig plant seedling
+62|sage blue|A=ShortCurly,2,1,0|A:Smile:WalkingWB @tree @bird|A:Smile:OneLegUpWB @bird|A:Calm:SweaterDots @sprig|tree bird bench sprig shoes
+63|gold blue|A=MediumLong,4,3,2;B=GrayMedium,4,0,1|A:Contempt:Explaining B:Calm:ArmsCrossed< @plate|A:Calm:OneLegUpWB @coins|B:Smile:Coffee|coins jar plate bubbles bag
+64|blush sage|A=GrayShort,4,0,3;B=GrayBun,3,0,2|A:Smile:PoloSweater B:Smile:Sweater<|B:Calm:CrossedLegs @flowers|A:Cute:Coffee|letter heart notebook flowers photo
+65|gold sage|A=Buns,3,3,4|A:Tired:OneLegUpWB @bowl @clock|A:EatingHappy:Coffee|A:Calm:HandsBackWB|bowl mug bed cloud plate
+66|rose sage|A=Afro,5,5,2|A:Smile:OneLegUpBW @yarn @radio|doodle:Dancing|A:Cute:Whatever|yarn radio camera blanks flag
+67|navy rose|A=Long,2,3,3;B=ShortMessy,3,1,0|A:Contempt:ArmsCrossed B:Tired:ShirtCoat< @dishes|A:Calm:Coffee|B:Calm:MediumWB|dishes bubbles mug note heart
+68|blue sage|A=MediumStraight,3,0,2;B=Twists,5,5,4|A:Solemn:SweaterDots B:Calm:Explaining<|B:Calm:Coffee @letter|A:Contempt:ClosedLegBW|letter pot flowers phone candle
+69|gold blue|A=BunFancy,1,1,0;B=Short,2,3,3|A:Smile:Coffee B:Cute:Explaining< @calendar|A:Calm:MediumWB|B:Smile:PocketShirt|calendar bubbles stairs note mug
+70|sage blush|A=Bun,1,0,2|doodle:Reading|A:Smile:PointingUp @books|A:Cute:ClosedLegWB @lamp|book books shelf mug speech
+71|gold blue|A=ShavedRight,3,3,5|A:Smile:WalkingWB @house @tree|A:Calm:EasingWB @street|A:Contempt:Coffee @window|street house tree bread bus
+72|blue blush|A=MediumShade,4,0,0|A:Calm:ClosedLegWB @journal @letter|A:Smile:SweaterDots|A:Cute:Coffee|letter journal calendar clock mirror
+73|gold rose|A=LongCurly,2,1,3|A:Smile:BlazerPantsWB @flag @notebook|A:Serious:ArmsCrossed|A:Smile:PointingUp|notebook flag laptop stairs heart
+74|blush sand|A=GrayBun,0,0,2,Acc=GlassRoundThick;B=Bun,0,1,0|A:Smile:PointingUp B:Cute:PoloSweater<|A:Calm:CrossedLegs @lamp|B:Smile:Device|speech bread coat teapot cloud
+75|navy blush|A=GrayMedium,2,0,0;B=MediumLong,2,3,5|A:Calm:ArmsCrossed B:Contempt:SweaterDots<|B:Calm:ClosedLegBW @window|A:Cute:Coffee|bubbles photo door journal heart
+76|rose gold|A=Hijab,1,0,2;B=CornRows,4,5,3|A:Smile:BlazerPantsWB B:Smile:CrossedArmsWB< @flowers|B:Calm:BlazerBlackTee|A:Cute:Explaining|flowers door letter key hearts
+77|blue gold|A=ShortScratch,5,5,3|A:Calm:Coffee @cloud @sun|A:Tired:OneLegUpBW|A:Smile:StripedShirt|cloud sun mug seedling note
+78|blush blue|A=LongBangs,3,3,4,Acc=GlassButterfly;B=GrayBun,3,0,1|A:Calm:OneLegUpWB B:Smile:CrossedLegs<|A:Smile:PointingUp @blanks|B:Cute:Sweater|blanks notebook speech photo dress
+79|gold sage|A=ShortVolumed,3,3,0,Beard=Chin;B=BunCurly,3,1,3,kid|A:Smile:PoloSweater B:Smile:StripedShirt< @plate|B:Cute:WalkingWB|A:Calm:Coffee|bowl plate bubbles bread clock
+80|blue blush|A=Turban,2,0,0,Beard=Full;B=Bun,2,0,5|A:Smile:EasingWB B:Smile:RestingWB< @calendar|B:Calm:OneLegUpWB @journal|A:Cute:Coffee|calendar house path suitcase journal
+81|gold blue|A=Medium,2,1,3|A:Smile:EasingWB @sun @bird|A:Calm:Coffee|A:Cute:ClosedLegWB @oneflower|sun bird photo oneflower letter
+82|sage rose|A=LongAfro,1,0,5|doodle:Meditating|A:Smile:CrossedArmsWB @plant|A:Calm:WheelChair|shoes heart bread yarn sun
+83|blush blue|A=GrayMedium,2,0,5;B=GrayShort,2,0,0,Beard=GrayFull|A:Smile:PoloSweater B:Smile:ButtonShirt< @hearts|A:Calm:CrossedLegs @flowers|B:Calm:Coffee|notebook hearts photo letter frames
+84|navy sage|A=ShavedSides,1,1,2|A:Tired:ClosedLegWB @journal @lamp|A:Contempt:Coffee|A:Calm:StripedShirt|journal lamp cloud blanks moon
+85|gold blush|A=GrayBun,4,0,2;B=Afro,4,5,0|B:Smile:OneLegUpWB A:Smile:CrossedLegs< @teapot|A:Cute:Coffee|B:Calm:PointingUp|teapot radio dress bowl bag
+86|blue sand|A=GrayMedium,5,0,3,Acc=GlassRound;B=Twists,5,5,5|A:Smile:Explaining B:Calm:Device<|A:Calm:CrossedLegs @window|B:Smile:Coffee|mic phone cassette speech letter
+87|sage gold|A=Hijab,3,0,5;B=ShortWavy,1,2,2|A:Smile:PolkaDots B:Smile:EasingWB< @sun|A:Calm:Coffee|B:Smile:CrossedArmsWB @bird|sun flowers bread bird note
+88|blue sage|A=CornRows,2,3,4|A:Calm:EasingWB @tree @suitcase|A:Contempt:HandsBackWB|A:Smile:Coffee|tree suitcase sprig door coat
+89|blush gold|A=BantuKnots,3,0,2|A:Smile:DotJacket @mirror|A:Calm:PolkaDots @door|A:Cute:CrossedLegs|mirror speech oneflower journal door
+90|gold navy|A=Bun,2,1,2;B=GrayBun,3,0,3;C=Afro,5,5,5|A:Smile:EasingWB B:Smile:PolkaDots< C:Cute:RestingWB|A:Calm:Coffee|A:Contempt:ClosedLegWB @journal|journal notebook sun letter stairs

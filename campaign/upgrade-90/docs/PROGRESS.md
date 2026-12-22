@@ -27,3 +27,6 @@ Last update: 22 December 2026
 - Instagram blocks automatic visits, so the research uses public reports.
 - Buffer can't add Story stickers. Stories are posted by hand.
 - The posts already waiting in Buffer were not touched.
+
+## Second version, made on 22 December 2026
+You asked for the same content in your earlier watercolour style, with pictures of people. It is in `campaign/upgrade-90/people/` (code), branch `media/upgrade-90-people` (pictures and videos) and the project folder `content-upgrade-90-people`. This museum version was kept so you can compare.
