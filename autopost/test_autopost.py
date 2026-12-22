@@ -96,9 +96,11 @@ class RobotTest(unittest.TestCase):
             for ch in (IG, TH):
                 self.assertLessEqual(len([p for p in self.s.posts if p['channelId'] == ch and p['status'] == 'scheduled']), 10)
             now += dt.timedelta(hours=6)
-        self.assertEqual(len(self.s.posts), 90 * 5)
-        self.assertEqual(len({(p['channelId'], p['text']) for p in self.s.posts}), 90 * 5)
+        self.assertEqual(len(self.s.posts), 2 * 5 + 88 * 10)       # 22 and 23 Dec have 5 posts, every later day 10
+        self.assertEqual(len({(p['channelId'], p['text']) for p in self.s.posts}), 2 * 5 + 88 * 10)
         first = {p['dueAt'][:16] for p in self.s.posts if p['dueAt'] < '2026-12-24'}
+        ten = sorted(p['dueAt'][11:16] for p in self.s.posts if '2026-12-23T19:00' < p['dueAt'] < '2026-12-24T19:00')
+        self.assertEqual(ten, sorted('22:00 00:00 00:30 01:30 03:30 07:30 12:30 14:00 17:00 18:00'.split()))    # 24 Dec in India
         self.assertIn('2026-12-23T01:30', first)                   # first Threads post at 7:00 AM IST
         self.assertIn('2026-12-23T17:00', first)                   # Reel at 10:30 PM IST
         self.assertIn('2026-12-23T12:30', first)                   # carousel at 6:00 PM IST
@@ -108,6 +110,10 @@ class RobotTest(unittest.TestCase):
         q = [p['q'] for p in self.s.posts]
         reel = next(x for x in q if 'type: reel' in x); post = next(x for x in q if 'type: post, should' in x)
         self.assertIn('thumbnailOffset: 2250', reel); self.assertEqual(post.count('altText'), 7)
+        self.run_at('2026-12-23T09:17'); self.run_at('2026-12-23T18:17')
+        second = next(p['q'] for p in self.s.posts if p['dueAt'].startswith('2026-12-24T00:30'))
+        self.assertIn('type: post, should', second); self.assertEqual(second.count('altText'), 8)
+        self.assertIn('type: reel', next(p['q'] for p in self.s.posts if p['dueAt'].startswith('2026-12-23T22:00')))
         chain = next(x for x in q if 'thread: [' in x)
         self.assertNotIn('assets', chain); self.assertEqual(chain.count('{text:'), 3)    # the post itself, then post and reply
 

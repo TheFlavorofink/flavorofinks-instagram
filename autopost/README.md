@@ -7,8 +7,11 @@ Claude nor your phone.
 
 ## Every day it posts (India time)
 
-- 1 Reel on Instagram at 10:30 PM, and 1 carousel at the time in that day's `times.txt` (6 PM, 8 PM or 8 AM)
-- 3 text posts on Threads at 7 AM, 7:30 PM and 11:30 PM. Text only, never pictures.
+10 posts a day from 24 December 2026:
+
+- 5 on Instagram: Reels at 3:30 AM and 10:30 PM, carousels at 6 AM, 1 PM and the time in that day's `times.txt`
+  (6 PM, 8 PM or 8 AM)
+- 5 text posts on Threads at 5:30 AM, 7 AM, 9 AM, 7:30 PM and 11:30 PM. Text only, never pictures.
 - Stories are not posted by the robot, because their stickers can only be added in the Instagram app. The pictures are
   `story-1.jpg` to `story-3.jpg` in the day's folder on the branch `post-media`.
 
@@ -37,7 +40,11 @@ Editing `SWITCH.txt` to `ON` or `OFF` does the same.
 
 - `days/DATE/` has the words: `carousel.txt`, `reel.txt`, `threads.txt`, `alt-text.txt` and `times.txt`. Edit them on GitHub
   any time before the robot has added that day to Buffer (3 days before). After that, edit the post in Buffer.
-- Branch `post-media`, folder `DATE/` has `slide-1.jpg` and so on, `reel.mp4` and the Story pictures.
+- Extra posts of the same day: `carousel-2.txt` with `alt-text-2.txt`, `carousel-3.txt` with `alt-text-3.txt`, `reel-2.txt`,
+  and posts 4 and 5 in `threads.txt`. The robot posts them when `times.txt` has the lines `carousel 2:`, `carousel 3:` and
+  `reel 2:`. Delete those lines to go back to fewer posts.
+- Branch `post-media`, folder `DATE/` has `slide-1.jpg` and so on, `reel.mp4` and the Story pictures. The extra posts use
+  `c2-slide-1.jpg`, `c3-slide-1.jpg` and `reel-2.mp4`.
 - To skip a day, delete its folder in `days/`. To add a day, add both folders with the same file names.
 - `STATUS.md` shows the last run. `posted.json` is the robot's memory. Do not edit it.
 - `settings.json`: how many days ahead, and which kinds of posts are on.
@@ -55,3 +62,4 @@ The stored content runs from 22 December 2026 to 21 March 2027. (On 22 December 
 
 For developers: `python3 autopost/test_autopost.py` runs everything against a pretend Buffer.
 `build_days.py` made the day folders from the output of `campaign/upgrade-90/people/`.
+`campaign/upgrade-90/extra/` made the 5 extra posts a day.

@@ -6,3 +6,10 @@ Write about an object for long enough and you end up writing about a person.
 What's the most loyal object in your home?
 === post 3
 Where did it come from?
+=== post 4
+There are different kinds of tired. Some need sleep. Some need quiet. Some need fun. Your journal can help you figure out which one you are.
+=== post 5
+3 prompts about rest:
+1. How tired am I?
+2. What kind of rest do I need?
+3. When will I take it?

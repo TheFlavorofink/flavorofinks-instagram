@@ -4,7 +4,7 @@
     python3 autopost/autopost.py practice    look at everything, send nothing
     python3 autopost/autopost.py run         fill Buffer, but only if SWITCH.txt says ON
 
-Each run reads what Buffer already holds, then adds the carousel, Reel and Threads texts of the next few
+Each run reads what Buffer already holds, then adds the carousels, Reels and Threads texts of the next few
 days (settings.json: days_ahead) at the times in days/DATE/times.txt. A post is skipped when posted.json
 or Buffer itself already has it, so nothing goes out twice. Only the Python standard library is needed.
 The Buffer key comes from the environment variable BUFFER_API_KEY (a GitHub secret) and is never printed.
@@ -55,6 +55,11 @@ def threads_posts(text):
     return [[t.strip() for t in re.split(r'^--- .*$', p, flags=re.M) if t.strip()] for p in posts]
 
 
+def numbers(kind, times):
+    """[1, 2, 3] when times.txt has the lines "carousel:", "carousel 2:" and "carousel 3:"."""
+    return [1] + sorted(int(k.split()[1]) for k in times if re.fullmatch(kind + r' \d+', k))
+
+
 def load_day(date, cfg):
     """All posts of one date, sorted by time. Raises Problem when a file is missing or breaks a limit."""
     try:
@@ -63,16 +68,20 @@ def load_day(date, cfg):
         at = lambda hm: dt.datetime.combine(dt.date.fromisoformat(date), dt.time.fromisoformat(hm.strip()), zone).astimezone(UTC)
         posts = []
         if cfg['post_carousel']:
-            alts = read('days', date, 'alt-text.txt').splitlines()
-            posts.append({'key': 'carousel', 'channel': 'instagram', 'at': at(times['carousel']), 'alts': alts,
-                          'text': read('days', date, 'carousel.txt'), 'files': [f'slide-{i + 1}.jpg' for i in range(len(alts))]})
+            for n in numbers('carousel', times):                   # 1 is carousel.txt with slide-1.jpg, 2 is carousel-2.txt with c2-slide-1.jpg
+                more, pictures = ('', 'slide') if n == 1 else (f'-{n}', f'c{n}-slide')
+                alts = read('days', date, f'alt-text{more}.txt').splitlines()
+                posts.append({'key': f'carousel{more}', 'kind': 'carousel', 'channel': 'instagram', 'at': at(times[f'carousel{more}'.replace('-', ' ')]), 'alts': alts,
+                              'text': read('days', date, f'carousel{more}.txt'), 'files': [f'{pictures}-{i + 1}.jpg' for i in range(len(alts))]})
         if cfg['post_reel']:
-            posts.append({'key': 'reel', 'channel': 'instagram', 'at': at(times['reel']), 'files': ['reel.mp4'],
-                          'cover_ms': int(float(times['reel cover second']) * 1000), 'text': read('days', date, 'reel.txt')})
+            for n in numbers('reel', times):
+                more = '' if n == 1 else f'-{n}'; name = f'reel{more}'.replace('-', ' ')
+                posts.append({'key': f'reel{more}', 'kind': 'reel', 'channel': 'instagram', 'at': at(times[name]), 'files': [f'reel{more}.mp4'],
+                              'cover_ms': int(float(times[f'{name} cover second']) * 1000), 'text': read('days', date, f'reel{more}.txt')})
         if cfg['post_threads']:
             texts, slots = threads_posts(read('days', date, 'threads.txt')), times['threads'].split(',')
             if len(slots) < len(texts): raise Problem(f'{date}: threads.txt has {len(texts)} posts but times.txt has {len(slots)} times')
-            posts += [{'key': f'threads-{i + 1}', 'channel': 'threads', 'at': at(slots[i]), 'files': [], 'text': t[0], 'chain': t}
+            posts += [{'key': f'threads-{i + 1}', 'kind': 'threads', 'channel': 'threads', 'at': at(slots[i]), 'files': [], 'text': t[0], 'chain': t}
                       for i, t in enumerate(texts)]
     except (OSError, KeyError, ValueError) as e:
         raise Problem(f'{date}: cannot read the day folder ({type(e).__name__}: {e})')
@@ -219,10 +228,10 @@ def upload_all(cfg, date, names):
 def create(cfg, post, assets):
     inp = {'text': post['text'], 'channelId': cfg[f"{post['channel']}_channel_id"], 'schedulingType': E('automatic'),
            'mode': E('customScheduled'), 'dueAt': post['at'].strftime('%Y-%m-%dT%H:%M:%S.000Z')}
-    if post['key'] == 'carousel':
+    if post['kind'] == 'carousel':
         inp['assets'] = [{'image': {'id': a, 'metadata': {'altText': alt}}} for a, alt in zip(assets, post['alts'])]
         inp['metadata'] = {'instagram': {'type': E('post'), 'shouldShareToFeed': True}}
-    elif post['key'] == 'reel':
+    elif post['kind'] == 'reel':
         inp['assets'] = [{'video': {'id': assets[0], 'metadata': {'thumbnailOffset': post['cover_ms']}}}]
         inp['metadata'] = {'instagram': {'type': E('reel'), 'shouldShareToFeed': True}}
     else:
@@ -274,7 +283,7 @@ def fill(cfg, now, practice, posted, report):
                 if not practice: posted[name] = same
                 continue
             if ch in closed: continue
-            if held[ch] >= cfg['buffer_max_waiting_per_channel']:
+            if held[ch] + failures[ch] >= cfg['buffer_max_waiting_per_channel']:
                 closed.add(ch); report['notes'].append(f'{ch.title()} is full in Buffer for now. The rest follows when there is room.'); continue
             try:
                 if practice:
@@ -289,7 +298,7 @@ def fill(cfg, now, practice, posted, report):
                 report['added'].append(f'{when}: {name}')
             except Problem as e:
                 report['problems'].append(f'{name}: {e}')
-                failures[ch] += 1                                  # the next run tries again
+                failures[ch] += 1                                  # the next run tries again, so its place in Buffer stays free
                 if failures[ch] == 2: closed.add(ch)
     report['waiting'] = held
 

@@ -6,3 +6,10 @@ Start a file called "I did that". Put the boring wins in. The boring wins are th
 What's your first entry?
 === post 3
 What did you fix that nobody noticed?
+=== post 4
+If you're torn on a decision, flip a coin and write down what you hoped it would land on. That's your answer.
+=== post 5
+3 intuition prompts:
+1. What does my gut say?
+2. What does my head say?
+3. What do I really want?
