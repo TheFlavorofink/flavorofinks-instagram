@@ -1,0 +1,23 @@
+1
+00:00:00,120 --> 00:00:02,620
+Forget how many books you read.
+
+2
+00:00:02,760 --> 00:00:04,735
+Which one stayed?
+
+3
+00:00:04,875 --> 00:00:07,250
+Where were you when you read it?
+
+4
+00:00:07,390 --> 00:00:09,840
+What was going on in your life?
+
+5
+00:00:09,980 --> 00:00:12,655
+Write the title and one line.
+
+6
+00:00:12,795 --> 00:00:14,670
+Tell me yours.
