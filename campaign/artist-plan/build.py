@@ -81,7 +81,7 @@ def check(posts):
                 bad.append((d, len(a), len(b), m, a))
         if re.search(BANNED, caption(p) + str(p['pages']), re.I):
             bad.append((d, 'banned words'))
-        ms = [m for *_, m in p['pages']]
+        ms = [{'path': 'hills'}.get(m, m) for *_, m in p['pages']]
         if any(x == y for x, y in zip(ms, ms[1:])):
             bad.append((d, 'same picture twice in a row', ms))
     dates = [p['date'] for p in posts]

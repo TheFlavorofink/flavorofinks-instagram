@@ -757,7 +757,7 @@ def af_klint(p, m):
     P = pal(bl=(236, 150, 136), nv=(74, 96, 156), sg=(142, 172, 134), bu=(128, 160, 206), gd=yel, iv=(253, 247, 232), sa=(236, 204, 164), dp=k)
     objects(p, m, P, k, 2.4, .06, r=285, cy=860)
     p.img = np.clip(p.img * (1 + p.tooth * .02 + (p.fractal((PH, PW), 60, 4) - .5) * .12)[..., None], 0, 1).astype(np.float32)
-    return dict(font=SCRIPT, sizes=[76, 72, 66], gap=1.18, width=960, top=40, height=240, notey=386, color=k, bold=1, footcenter=1334, foot=k)
+    return dict(font=SCRIPT, sizes=[76, 72, 66], gap=1.3, width=960, top=40, height=240, notey=386, color=k, bold=1, footcenter=1334, foot=k)
 
 
 def durer(p, m):
@@ -873,7 +873,7 @@ def redon(p, m):
     im = mix(im, P[C_DP], p.blur(np.maximum(L.ink, edges(L, 1.8) * L.subj * .7), 1.2) * .75)
     t = by_shape(bristle(p, 6, 34, 3), (n3 * 14).astype(int), p)
     p.img = np.clip(im * (1 + (t - .5) * .2 + p.tooth * .055)[..., None], 0, 1).astype(np.float32)   # pastel grain
-    return dict(font=SCRIPT, sizes=[76, 72, 66], gap=1.18, width=960, top=60, height=250, notey=404, color=(46, 50, 104), bold=1.4, halo=(246, 226, 214), calm=.76, foot=(46, 50, 104), footplate=(246, 226, 214))
+    return dict(font=SCRIPT, sizes=[76, 72, 66], gap=1.3, width=960, top=60, height=250, notey=404, color=(46, 50, 104), bold=1.4, halo=(246, 226, 214), calm=.76, foot=(46, 50, 104), footplate=(246, 226, 214))
 
 
 def delaunay(p, m):

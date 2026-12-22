@@ -6,6 +6,7 @@ Main look: watercolour with pen lines. Two New York days a week use another styl
 Every slide gets a small picture chosen from its own words. The pictures (motifs) are described once and
 each style draws them its own way. The painting engine is campaign/artist-look/paint.py.
 """
+import math
 import datetime as dt
 import os
 import re
@@ -439,15 +440,18 @@ def m_sprout(b):
 
 
 def m_cradle(b):
-    b.shape([(-.74, .58), (-.4, .74), (0, .8), (.4, .74), (.74, .58), (.7, .7), (.4, .86), (0, .92), (-.4, .86), (-.7, .7)], NAVY, curved=False)
-    b.shape([(-.72, -.02), (.72, -.02), (.56, .6), (.3, .68), (-.3, .68), (-.56, .6)], SAND, curved=False)
-    b.shape([(-.78, .12), (-.74, -.4), (-.6, -.68), (-.34, -.8), (-.12, -.7), (-.16, -.3), (-.14, .1)], BLUSH)
-    b.shape([(-.2, .06), (.1, -.14), (.5, -.12), (.76, .02), (.7, .24), (.4, .18), (.1, .28), (-.16, .2)], IVORY)
-    b.disc(.42, -.68, .17, GOLD)
-    for x, y in ((.72, -.44), (.12, -.88), (.8, -.88)):
-        star(b, x, y, .09)
-    for x in (-.3, .02, .34):
-        b.line([(x, .3), (x * .92, .62)], 2.4)
+    """A pram: folding hood, basket, two wheels."""
+    arc = lambda r, a0, a1, n=14: [(r * math.cos(math.radians(a0 + (a1 - a0) * k / n)), -.06 + r * math.sin(math.radians(a0 + (a1 - a0) * k / n))) for k in range(n + 1)]
+    b.line([(.7, -.04), (.84, -.26), (1.0, -.36)], 7)
+    b.shape([(0, -.06)] + arc(.78, 180, 275), BLUSH, curved=False)
+    for a in (205, 232):
+        b.line([(0, -.06), arc(.78, a, a, 1)[0]], 2.4)
+    b.shape([(-.78, -.06), (.78, -.06)] + [(x * .78, -.06 + math.sqrt(1 - x * x) * .6) for x in (.97, .88, .74, .55, .3, 0, -.3, -.55, -.74, -.88, -.97)], NAVY, curved=False)
+    b.shape([(.02, -.06), (.12, -.2), (.4, -.24), (.66, -.16), (.72, -.06)], IVORY, curved=False)
+    for x in (-.42, .42):
+        b.disc(x, .74, .2, GOLD)
+        b.disc(x, .74, .07, IVORY)
+    b.shape([(-.1, .2), (-.03, .11), (.08, .12), (.11, .22), (.06, .31), (-.06, .42), (-.18, .31), (-.23, .22), (-.2, .12), (-.12, .12)], ROSE, curved=False)
 
 
 def m_cups(b):
