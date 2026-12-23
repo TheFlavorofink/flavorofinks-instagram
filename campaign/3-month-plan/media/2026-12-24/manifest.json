@@ -1,0 +1,220 @@
+{
+ "new_york_day": "2026-12-24",
+ "theme": "Christmas Eve",
+ "timezone": "Asia/Kolkata",
+ "rules": "personal journaling only (owner 18 Dec 2026); Threads text only (15 Dec 2026)",
+ "channels": {
+  "instagram": "6b0d06468541f09ecbf091c8",
+  "threads": "6b0d0a248541f09ecbf0f107",
+  "pinterest": "6b27763c01be4a856c830caa"
+ },
+ "posts": [
+  {
+   "slot": "2026-12-24T19:00:00+05:30",
+   "key": "carA",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "Christmas Eve journaling prompts for a quiet moment tonight 🌙\n\n1. What does Christmas feel like to me this year?\n2. Which memory from past Christmases keeps coming back?\n...and 4 more on the slides. Swipe 👉\n\nWhich one are you answering first?\n\nJournaling prompts for self-discovery, written for real, busy days.\n#journaling #dailyjournal #journalwithme #christmasjournal",
+   "buffer_post_id": null,
+   "look": "notebook",
+   "files": [
+    "campaign/3-month-plan/media/2026-12-24/carA/01.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carA/02.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carA/03.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carA/04.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carA/05.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carA/06.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carA/07.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carA/08.jpg"
+   ],
+   "alt_text": [
+    "Lined notebook page, title: Journal prompts for Christmas Eve. Write them tonight, by the lights. Keep swiping.",
+    "Lined notebook page, number 1 in handwritten type: What does Christmas feel like to me this year? Not what it should feel like. What it does. Space below to write, labeled \"my answer\".",
+    "Lined notebook page, number 2 in handwritten type: Which memory from past Christmases keeps coming back? Write the details you remember. Space below to write, labeled \"my answer\".",
+    "Lined notebook page, number 3 in handwritten type: What am I hoping for tomorrow, really? Beyond the presents. Space below to write, labeled \"my answer\".",
+    "Lined notebook page, number 4 in handwritten type: What did I give this year that I'm proud of? Time, patience, a good gift. Space below to write, labeled \"my answer\".",
+    "Lined notebook page, number 5 in handwritten type: What's one tradition I'd like to start? Small and doable. Space below to write, labeled \"my answer\".",
+    "Lined notebook page, number 6 in handwritten type: What would make tomorrow a good day, even if things go wrong? Plan for good enough. Space below to write, labeled \"my answer\".",
+    "Closing page: Keep this somewhere safe. Your future self will want to read it."
+   ]
+  },
+  {
+   "slot": "2026-12-24T19:30:00+05:30",
+   "key": "thrA",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Christmas Eve journaling idea: describe tonight like you're writing a letter to yourself ten years from now. The small details are the bit you'll treasure.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-24T22:30:00+05:30",
+   "key": "reelA",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Christmas Eve journaling prompts to write before bed ✨\n\nWhat made me smile today?\nWhat am I grateful for tonight?\nWhat do I want to remember about this year's Christmas?\nHow do I want to feel when I wake up?\n\nPick one. Write three lines. Done.\n\n#journalingprompts #slowliving",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-24/reelA.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2026-12-24/reelA-frames/0.jpg",
+    "campaign/3-month-plan/media/2026-12-24/reelA-frames/1.jpg",
+    "campaign/3-month-plan/media/2026-12-24/reelA-frames/2.jpg",
+    "campaign/3-month-plan/media/2026-12-24/reelA-frames/3.jpg",
+    "campaign/3-month-plan/media/2026-12-24/reelA-frames/4.jpg",
+    "campaign/3-month-plan/media/2026-12-24/reelA-frames/5.jpg"
+   ],
+   "format": "cards",
+   "music": "content/music/track_07.mp3 (brand's own original track)",
+   "seconds": 16.2,
+   "thumbnail_offset_ms": 1200
+  },
+  {
+   "slot": "2026-12-24T23:30:00+05:30",
+   "key": "thrB",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "What's one Christmas memory you'd love to write down before you forget it?",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-25T02:00:00+05:30",
+   "key": "carB",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "How to make journaling feel cozy instead of like a chore ✨\n\nPick a time you'd rest anyway.\nUse a pen you love.\nWrite somewhere soft.\nLight a candle or switch on a lamp.\nLet it be messy.\nRead an old entry first.\n\nSave this for when you're ready to start.\n\n#journalingprompts #journalcommunity #journalingroutine",
+   "buffer_post_id": null,
+   "look": "ivory",
+   "files": [
+    "campaign/3-month-plan/media/2026-12-24/carB/01.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carB/02.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carB/03.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carB/04.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carB/05.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carB/06.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carB/07.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carB/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory page with a brass border, title: How to make journaling feel cozy, not like homework. Your journal should feel like a treat. Keep swiping.",
+    "Ivory page with a brass border, number 1 in serif type: Pick a time you'd rest anyway. Tea time, bath time, bed. Space below to write, labeled \"try it here\".",
+    "Ivory page with a brass border, number 2 in serif type: Use a pen you love. It's a tiny upgrade that makes you want to write. Space below to write, labeled \"try it here\".",
+    "Ivory page with a brass border, number 3 in serif type: Write somewhere soft. Sofa, bed, a blanket on the floor. Space below to write, labeled \"try it here\".",
+    "Ivory page with a brass border, number 4 in serif type: Light a candle or switch on a lamp. Same light every time becomes a cue. Space below to write, labeled \"try it here\".",
+    "Ivory page with a brass border, number 5 in serif type: Let it be messy. Crossings out are part of it. Space below to write, labeled \"try it here\".",
+    "Ivory page with a brass border, number 6 in serif type: Read an old entry first. It warms you up for writing. Space below to write, labeled \"try it here\".",
+    "Closing page: Save this for when you start. Small pages, kept often."
+   ]
+  },
+  {
+   "slot": "2026-12-25T03:00:00+05:30",
+   "key": "thrC",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Who are you thinking about this Christmas Eve, and what would you tell them?",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-25T04:00:00+05:30",
+   "key": "reelB",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Night-before-Christmas journaling to calm your head\nFive minutes tonight. 🤍\n\nSave this for your next quiet ten minutes.\n\n#journaling #mindfuljournaling #cozyjournaling #christmasjournal",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-24/reelB.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2026-12-24/reelB-frames/0.jpg",
+    "campaign/3-month-plan/media/2026-12-24/reelB-frames/1.jpg",
+    "campaign/3-month-plan/media/2026-12-24/reelB-frames/2.jpg",
+    "campaign/3-month-plan/media/2026-12-24/reelB-frames/3.jpg",
+    "campaign/3-month-plan/media/2026-12-24/reelB-frames/4.jpg",
+    "campaign/3-month-plan/media/2026-12-24/reelB-frames/5.jpg"
+   ],
+   "format": "countdown",
+   "music": "content/music/track_08.mp3 (brand's own original track)",
+   "seconds": 16.2,
+   "thumbnail_offset_ms": 1200
+  },
+  {
+   "slot": "2026-12-25T05:30:00+05:30",
+   "key": "carC",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "A Christmas Eve journal page to fill in and keep 🕯️\n\nWhere I am tonight...\nWhat I'm wearing...\nWhat's on the table or in the oven...\nWhat music is playing...\nWhat I'm thinking about...\nWhat I'd tell myself next Christmas Eve...\n\nSave this page and fill in one line a day.\n\n#journal #mindfuljournaling #selfreflection",
+   "buffer_post_id": null,
+   "look": "navy",
+   "files": [
+    "campaign/3-month-plan/media/2026-12-24/carC/01.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carC/02.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carC/03.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carC/04.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carC/05.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carC/06.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carC/07.jpg",
+    "campaign/3-month-plan/media/2026-12-24/carC/08.jpg"
+   ],
+   "alt_text": [
+    "Dark navy page with a brass border, title: Christmas Eve, written down. Six lines to keep for next year. Keep swiping.",
+    "Dark navy page with a brass border, number 1 in serif type: Where I am tonight The room, the people, the weather. Space below to write, labeled \"my answer\".",
+    "Dark navy page with a brass border, number 2 in serif type: What I'm wearing Pajamas count. Space below to write, labeled \"my answer\".",
+    "Dark navy page with a brass border, number 3 in serif type: What's on the table or in the oven Smells included. Space below to write, labeled \"my answer\".",
+    "Dark navy page with a brass border, number 4 in serif type: What music is playing Or what the house sounds like. Space below to write, labeled \"my answer\".",
+    "Dark navy page with a brass border, number 5 in serif type: What I'm thinking about Whatever is on your mind. Space below to write, labeled \"my answer\".",
+    "Dark navy page with a brass border, number 6 in serif type: What I'd tell myself next Christmas Eve A little note forward. Space below to write, labeled \"my answer\".",
+    "Closing page: Fill it in, then keep it. Read it again in a month."
+   ]
+  },
+  {
+   "slot": "2026-12-25T07:00:00+05:30",
+   "key": "thrD",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "There's something nice about writing on Christmas Eve. The house is busy, but the page is quiet.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-25T08:30:00+05:30",
+   "key": "thrE",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Three questions for Christmas Eve:\n1. What made this year meaningful?\n2. What am I looking forward to tomorrow?\n3. What do I want to let go of before the year ends?",
+   "buffer_post_id": null,
+   "files": []
+  }
+ ],
+ "pins": [
+  {
+   "file": "campaign/3-month-plan/media/2026-12-24/pins/carA.jpg",
+   "board": "journal prompts",
+   "title": "6 journal prompts for Christmas Eve",
+   "style": "list",
+   "description": "Christmas Eve journaling prompts for a quiet moment tonight Journaling prompts for self-discovery, written for real, busy days. What does Christmas feel like to me this year? Which memory from past Christmases keeps coming back? Save this pin for your next journaling session.",
+   "alt_text": "Pin: Journal prompts for Christmas Eve. What does Christmas feel like to me this year? Which memory from past Christmases keeps coming back? What am I hoping for tomorrow, really? What did I give this year that I'm proud of? What's one tradition I'd like to start? What would make tomorrow a good day, even if things go wrong?",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2026-12-24/pins/carB.jpg",
+   "board": "journaling",
+   "title": "How to make journaling feel cozy, not like homework",
+   "style": "checklist",
+   "description": "How to make journaling feel cozy instead of like a chore Simple journaling ideas for a daily writing habit. Pick a time you'd rest anyway. Use a pen you love. Save this pin for your next journaling session.",
+   "alt_text": "Pin: How to make journaling feel cozy, not like homework. Pick a time you'd rest anyway. Use a pen you love. Write somewhere soft. Light a candle or switch on a lamp. Let it be messy. Read an old entry first.",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2026-12-24/pins/carC.jpg",
+   "board": "journal prompts",
+   "title": "Christmas Eve, written down",
+   "style": "question",
+   "description": "A Christmas Eve journal page to fill in and keep A fill-in journal page you can copy into any notebook. Where I am tonight What I'm wearing Save this pin for your next journaling session.",
+   "alt_text": "Pin: Christmas Eve, written down. Where I am tonight What I'm wearing What's on the table or in the oven What music is playing What I'm thinking about What I'd tell myself next Christmas Eve",
+   "buffer_post_id": null
+  }
+ ]
+}
