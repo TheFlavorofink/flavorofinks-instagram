@@ -1,6 +1,6 @@
 # Posting robot
 
-Last run: Wednesday 23 December 2026, 15:29 (Asia/Kolkata time)
+Last run: Wednesday 23 December 2026, 21:28 (Asia/Kolkata time)
 
 ## Problems
 
@@ -8,10 +8,10 @@ Last run: Wednesday 23 December 2026, 15:29 (Asia/Kolkata time)
 
 ## Added to Buffer in this run
 
-- Nothing new was needed
+- Fri 25 Dec, 05:30: 2026-12-25 threads-4
+- Sat 26 Dec, 22:30: 2026-12-26 reel
 
 ## Notes
 
 - Threads is full in Buffer for now. The rest follows when there is room.
-- Instagram is full in Buffer for now. The rest follows when there is room.
 - Waiting in Buffer: Instagram 10, Threads 10
