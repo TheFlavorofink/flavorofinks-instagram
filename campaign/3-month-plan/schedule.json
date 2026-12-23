@@ -13,17 +13,19 @@
    "rendered": true,
    "instagram_scheduled": 5,
    "threads_scheduled": 5,
-   "pins_scheduled": 0,
+   "pins_scheduled": 3,
    "manifest": "campaign/3-month-plan/media/2026-12-22/manifest.json",
-   "scheduled_on": "2026-12-21"
+   "scheduled_on": "2026-12-21",
+   "pins_scheduled_on": "2026-12-23"
   },
   "2026-12-23": {
    "rendered": true,
    "instagram_scheduled": 5,
    "threads_scheduled": 5,
-   "pins_scheduled": 0,
+   "pins_scheduled": 3,
    "manifest": "campaign/3-month-plan/media/2026-12-23/manifest.json",
-   "scheduled_on": "2026-12-22"
+   "scheduled_on": "2026-12-22",
+   "pins_scheduled_on": "2026-12-23"
   },
   "2027-01-18": {
    "rendered": true,
@@ -31,7 +33,15 @@
    "threads_scheduled": 0,
    "pins_scheduled": 0,
    "manifest": "campaign/3-month-plan/media/2027-01-18/manifest.json"
+  },
+  "2026-12-24": {
+   "rendered": true,
+   "instagram_scheduled": 0,
+   "threads_scheduled": 0,
+   "manifest": "campaign/3-month-plan/media/2026-12-24/manifest.json",
+   "pins_scheduled": 3,
+   "pins_scheduled_on": "2026-12-23"
   }
  },
- "pinterest_note": "22 Dec 2026: Buffer shows one board, \"journaling\" (serviceId 281686220382660144); all pins go there. Old batch pins 02-08 scheduled 22 Dec; pin 01 skipped (already pinned 20 Dec). Next: 22 Dec pins, then 23 Dec pins."
+ "pinterest_note": "23 Dec 2026: board \"journaling\" (serviceId 281686220382660144) still the only board; all pins go there. Old batch done (pins 02-08 sent 22 Dec, pin 01 skipped). 21 Dec pins sent 22 Dec. 22, 23 and 24 Dec pins scheduled 23 Dec 11:00-19:00 IST. 2027-01-18 is a sample render; its pins wait for their own day. Next: 25 Dec pins."
 }
