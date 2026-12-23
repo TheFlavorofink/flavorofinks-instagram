@@ -60,7 +60,7 @@ def build(n):
         pos, f = layout(l, 112 if i == 0 else 104); tot = sum(len(w[0]) for w in pos); ch = 0; ws = []
         for w, x, y in pos:
             m = Image.new('L', (W, TH + 80), 0); ImageDraw.Draw(m).text((TX + x, y), w, font=f, fill=255, stroke_width=1, stroke_fill=255); bb = m.getbbox()
-            ws.append((starts[i] + V[i] * .9 * ch / tot - .06 if i else -.3 + .5 * ch / tot, bb, np.asarray(m.crop(bb)).astype('float32') / 255)); ch += len(w)
+            ws.append((starts[i] + V[i] * .9 * ch / tot - .06 if i else -1, bb, np.asarray(m.crop(bb)).astype('float32') / 255)); ch += len(w)
         lines.append(ws)
     fo = f"{OUT}/{render.folder(d)}/Reel"; os.makedirs(fo, exist_ok=True); name = f"{fo}/TFOI_Day{n:03d}_{render.code(d['cat'])}_Reel"
     ins, flt = [], []

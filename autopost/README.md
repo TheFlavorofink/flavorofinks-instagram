@@ -7,10 +7,10 @@ Claude nor your phone.
 
 ## Every day it posts (India time)
 
-10 posts a day from 24 December 2026:
+8 posts a day from 24 December 2026 to 6 January 2027, then 10 a day again from 7 January:
 
-- 5 on Instagram: Reels at 3:30 AM and 10:30 PM, carousels at 6 AM, 1 PM and the time in that day's `times.txt`
-  (6 PM, 8 PM or 8 AM)
+- Instagram: Reels at 3:30 AM and 10:30 PM, and one carousel at the time in that day's `times.txt` (6 PM, 8 PM or 8 AM).
+  From 7 January also carousels at 6 AM and 1 PM.
 - 5 text posts on Threads at 5:30 AM, 7 AM, 9 AM, 7:30 PM and 11:30 PM. Text only, never pictures.
 - Stories are not posted by the robot, because their stickers can only be added in the Instagram app. The pictures are
   `story-1.jpg` to `story-3.jpg` in the day's folder on the branch `post-media`.
@@ -42,7 +42,9 @@ Editing `SWITCH.txt` to `ON` or `OFF` does the same.
   any time before the robot has added that day to Buffer (3 days before). After that, edit the post in Buffer.
 - Extra posts of the same day: `carousel-2.txt` with `alt-text-2.txt`, `carousel-3.txt` with `alt-text-3.txt`, `reel-2.txt`,
   and posts 4 and 5 in `threads.txt`. The robot posts them when `times.txt` has the lines `carousel 2:`, `carousel 3:` and
-  `reel 2:`. Delete those lines to go back to fewer posts.
+  `reel 2:`. Put `# ` in front of a line to switch that post off, and take the `# ` away to switch it on again. The extra
+  carousels of 24 December to 6 January are off this way (a test: carousels reached almost nobody). To keep them off for
+  longer, do the same in later days before 4 January, because the robot works 3 days ahead.
 - Branch `post-media`, folder `DATE/` has `slide-1.jpg` and so on, `reel.mp4` and the Story pictures. The extra posts use
   `c2-slide-1.jpg`, `c3-slide-1.jpg` and `reel-2.mp4`.
 - To skip a day, delete its folder in `days/`. To add a day, add both folders with the same file names.

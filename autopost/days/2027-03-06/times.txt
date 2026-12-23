@@ -5,4 +5,4 @@ reel cover second: 2.87
 carousel 2: 06:00
 carousel 3: 13:00
 reel 2: 03:30
-reel 2 cover second: 1.70
+reel 2 cover second: 2.21

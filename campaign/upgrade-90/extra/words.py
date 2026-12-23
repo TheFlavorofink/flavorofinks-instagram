@@ -5,6 +5,8 @@
 
 The words come from campaign/3-month-plan/weeks/ (journaling only). For each day it takes the pieces that suit
 readers everywhere: nothing tied to a northern winter or spring, and no made-up first-person stories.
+On 23 Dec 2026 the opening lines of 32 Reels in words.json and all caption endings in autopost/days were changed by hand.
+Running this file again would undo that.
 fixes.txt replaces single lines. extra-day/ holds rewritten seasonal days and 21 March, which the older plan did not cover.
 """
 import datetime as dt, glob, hashlib, json, os, re, sys
