@@ -41,7 +41,15 @@
    "manifest": "campaign/3-month-plan/media/2026-12-24/manifest.json",
    "pins_scheduled": 3,
    "pins_scheduled_on": "2026-12-23"
+  },
+  "2026-12-25": {
+   "rendered": true,
+   "instagram_scheduled": 0,
+   "threads_scheduled": 0,
+   "manifest": "campaign/3-month-plan/media/2026-12-25/manifest.json",
+   "pins_scheduled": 3,
+   "pins_scheduled_on": "2026-12-24"
   }
  },
- "pinterest_note": "23 Dec 2026: board \"journaling\" (serviceId 281686220382660144) still the only board; all pins go there. Old batch done (pins 02-08 sent 22 Dec, pin 01 skipped). 21 Dec pins sent 22 Dec. 22, 23 and 24 Dec pins scheduled 23 Dec 11:00-19:00 IST. 2027-01-18 is a sample render; its pins wait for their own day. Next: 25 Dec pins."
+ "pinterest_note": "24 Dec 2026: board \"journaling\" (serviceId 281686220382660144) still the only board; all pins go there. Old batch done (02-08 sent 22 Dec, 01 skipped). 21-24 Dec pins all sent. 25 Dec rendered and its 3 pins scheduled 24 Dec 11:00, 12:00, 13:00 IST. Instagram/Threads are posted only by autopost/ (owner 22 Dec), so plan days are rendered here for pins only. 2027-01-18 is a sample render; its pins wait for their own day. Next: 26 Dec pins."
 }
