@@ -1,0 +1,220 @@
+{
+ "new_york_day": "2026-12-25",
+ "theme": "Christmas Day",
+ "timezone": "Asia/Kolkata",
+ "rules": "personal journaling only (owner 18 Dec 2026); Threads text only (15 Dec 2026)",
+ "channels": {
+  "instagram": "6b0d06468541f09ecbf091c8",
+  "threads": "6b0d0a248541f09ecbf0f107",
+  "pinterest": "6b27763c01be4a856c830caa"
+ },
+ "posts": [
+  {
+   "slot": "2026-12-25T19:00:00+05:30",
+   "key": "carA",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "Christmas night journaling prompts for when the house goes quiet\nFor when the day finally quiets down. 📖\n\n→ What was the best moment of today?\n→ Who made me laugh today?\n→ What did I enjoy more than I expected?\n→ What was harder than I thought it would be?\n→ What do I want to remember about Christmas this year?\n→ What do I need tomorrow?\n\nSave this for your next five quiet minutes.\n\n#journal #reflectionquestions #journalinspiration",
+   "buffer_post_id": null,
+   "look": "ivory",
+   "files": [
+    "campaign/3-month-plan/media/2026-12-25/carA/01.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carA/02.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carA/03.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carA/04.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carA/05.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carA/06.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carA/07.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carA/08.jpg"
+   ],
+   "alt_text": [
+    "Ivory page with a brass border, title: Gentle prompts for Christmas night. For when the day finally quiets down. Keep swiping.",
+    "Ivory page with a brass border, number 1 in serif type: What was the best moment of today? The small one counts most. Space below to write, labeled \"just for me\".",
+    "Ivory page with a brass border, number 2 in serif type: Who made me laugh today? Write what they said. Space below to write, labeled \"just for me\".",
+    "Ivory page with a brass border, number 3 in serif type: What did I enjoy more than I expected? Surprises are worth noting. Space below to write, labeled \"just for me\".",
+    "Ivory page with a brass border, number 4 in serif type: What was harder than I thought it would be? Be honest. It's just you here. Space below to write, labeled \"just for me\".",
+    "Ivory page with a brass border, number 5 in serif type: What do I want to remember about Christmas this year? The details fade fast. Space below to write, labeled \"just for me\".",
+    "Ivory page with a brass border, number 6 in serif type: What do I need tomorrow? Rest, leftovers, a long walk. Space below to write, labeled \"just for me\".",
+    "Closing page: Keep this somewhere safe. Your future self will want to read it."
+   ]
+  },
+  {
+   "slot": "2026-12-25T19:30:00+05:30",
+   "key": "thrA",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Merry Christmas to everyone who reads this. If you get a quiet minute tonight, write down one moment from today. Just one.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-25T22:30:00+05:30",
+   "key": "reelA",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Christmas night journal prompts before you sleep ☕\n\nNo need to answer all four. One honest line counts.\n\nWhich one goes in your journal tonight?\n\n#journal #cozyjournaling #journalwithme",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-25/reelA.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2026-12-25/reelA-frames/0.jpg",
+    "campaign/3-month-plan/media/2026-12-25/reelA-frames/1.jpg",
+    "campaign/3-month-plan/media/2026-12-25/reelA-frames/2.jpg",
+    "campaign/3-month-plan/media/2026-12-25/reelA-frames/3.jpg",
+    "campaign/3-month-plan/media/2026-12-25/reelA-frames/4.jpg",
+    "campaign/3-month-plan/media/2026-12-25/reelA-frames/5.jpg"
+   ],
+   "format": "countdown",
+   "music": "content/music/track_01.mp3 (brand's own original track)",
+   "seconds": 16.2,
+   "thumbnail_offset_ms": 1200
+  },
+  {
+   "slot": "2026-12-25T23:30:00+05:30",
+   "key": "thrB",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "What was your favorite small moment from today?",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-26T02:00:00+05:30",
+   "key": "carB",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "Quick Christmas Day journaling ideas that take two minutes ☕\n\nSimple journaling ideas for a daily writing habit. All 6 are on the slides.\n\nSend it to someone who keeps buying journals and never starting them. Morning pages or evening pages, which works for you?\n\n#journaling #journalingroutine #journalideas #christmasjournal",
+   "buffer_post_id": null,
+   "look": "navy",
+   "files": [
+    "campaign/3-month-plan/media/2026-12-25/carB/01.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carB/02.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carB/03.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carB/04.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carB/05.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carB/06.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carB/07.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carB/08.jpg"
+   ],
+   "alt_text": [
+    "Dark navy page with a brass border, title: Ways to journal on Christmas Day without missing it. Quick, quiet, and yours. Keep swiping.",
+    "Dark navy page with a brass border, number 1 in serif type: Write one line before anyone wakes up. Christmas morning, in your words. Space below to write, labeled \"try it here\".",
+    "Dark navy page with a brass border, number 2 in serif type: Keep a list of what made you laugh. Add to it all day. Space below to write, labeled \"try it here\".",
+    "Dark navy page with a brass border, number 3 in serif type: Write down the gifts you gave and why. Your thought behind them is the story. Space below to write, labeled \"try it here\".",
+    "Dark navy page with a brass border, number 4 in serif type: Note the menu. Future you will love the details. Space below to write, labeled \"try it here\".",
+    "Dark navy page with a brass border, number 5 in serif type: Take one photo for your journal. Stick it in next week. Space below to write, labeled \"try it here\".",
+    "Dark navy page with a brass border, number 6 in serif type: Write three lines before bed. Best bit, hardest bit, a thank you. Space below to write, labeled \"try it here\".",
+    "Closing page: Save this for when you start. Small pages, kept often."
+   ]
+  },
+  {
+   "slot": "2026-12-26T03:00:00+05:30",
+   "key": "thrC",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "For tonight: what surprised you today?",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-26T04:00:00+05:30",
+   "key": "reelB",
+   "channel": "instagram",
+   "type": "reel",
+   "caption": "Gentle journal prompts for when Christmas wasn't what you hoped 📖\n\nWhat actually happened?\nWhat part of it was still okay?\nWhat do I need right now?\nWhat would I do differently next year?\n\nSave this and come back when you need it.\n\n#journaling #journalwithme #journalinspo #christmasjournal",
+   "buffer_post_id": null,
+   "files": [
+    "campaign/3-month-plan/media/2026-12-25/reelB.mp4"
+   ],
+   "frames": [
+    "campaign/3-month-plan/media/2026-12-25/reelB-frames/0.jpg",
+    "campaign/3-month-plan/media/2026-12-25/reelB-frames/1.jpg",
+    "campaign/3-month-plan/media/2026-12-25/reelB-frames/2.jpg",
+    "campaign/3-month-plan/media/2026-12-25/reelB-frames/3.jpg",
+    "campaign/3-month-plan/media/2026-12-25/reelB-frames/4.jpg",
+    "campaign/3-month-plan/media/2026-12-25/reelB-frames/5.jpg"
+   ],
+   "format": "handwritten",
+   "music": "content/music/track_02.mp3 (brand's own original track)",
+   "seconds": 17.0,
+   "thumbnail_offset_ms": 1200
+  },
+  {
+   "slot": "2026-12-26T05:30:00+05:30",
+   "key": "carC",
+   "channel": "instagram",
+   "type": "carousel",
+   "caption": "Fill in your Christmas 2026 page tonight\nKeep it. Read it next year. ✍️\n\n→ Where I spent today\n→ The best gift (given or received)\n→ The funniest moment\n→ What we ate\n→ The quietest moment\n→ One word for today\n\nScreenshot it and fill it in tonight.\n\n#journalingprompts #journalinspiration #journalingcommunity",
+   "buffer_post_id": null,
+   "look": "blush",
+   "files": [
+    "campaign/3-month-plan/media/2026-12-25/carC/01.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carC/02.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carC/03.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carC/04.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carC/05.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carC/06.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carC/07.jpg",
+    "campaign/3-month-plan/media/2026-12-25/carC/08.jpg"
+   ],
+   "alt_text": [
+    "Soft blush page, title: Christmas 2026, in six lines. Keep it. Read it next year. Keep swiping.",
+    "Soft blush page, number 1 in serif type: Where I spent today And who was there. Space below to write, labeled \"fill it in\".",
+    "Soft blush page, number 2 in serif type: The best gift (given or received) And why it mattered. Space below to write, labeled \"fill it in\".",
+    "Soft blush page, number 3 in serif type: The funniest moment Write it word for word. Space below to write, labeled \"fill it in\".",
+    "Soft blush page, number 4 in serif type: What we ate Every dish if you can. Space below to write, labeled \"fill it in\".",
+    "Soft blush page, number 5 in serif type: The quietest moment Where were you? Space below to write, labeled \"fill it in\".",
+    "Soft blush page, number 6 in serif type: One word for today Circle it. Space below to write, labeled \"fill it in\".",
+    "Closing page: Fill it in, then keep it. Read it again in a month."
+   ]
+  },
+  {
+   "slot": "2026-12-26T07:00:00+05:30",
+   "key": "thrD",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "If today was hard, that's allowed. Your journal can hold that too. Write it out, close the book, and get some sleep.",
+   "buffer_post_id": null,
+   "files": []
+  },
+  {
+   "slot": "2026-12-26T08:30:00+05:30",
+   "key": "thrE",
+   "channel": "threads",
+   "type": "threads_text",
+   "caption": "Save these for Christmas night:\n1. What made today feel like Christmas?\n2. What will I remember a year from now?\n3. What can I let go of from today?",
+   "buffer_post_id": null,
+   "files": []
+  }
+ ],
+ "pins": [
+  {
+   "file": "campaign/3-month-plan/media/2026-12-25/pins/carA.jpg",
+   "board": "journal prompts",
+   "title": "6 gentle prompts for Christmas night",
+   "style": "checklist",
+   "description": "Christmas night journaling prompts for when the house goes quiet Journaling prompts for self-discovery, written for real, busy days. What was the best moment of today? Who made me laugh today? Save this pin for your next journaling session.",
+   "alt_text": "Pin: Gentle prompts for Christmas night. What was the best moment of today? Who made me laugh today? What did I enjoy more than I expected? What was harder than I thought it would be? What do I want to remember about Christmas this year? What do I need tomorrow?",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2026-12-25/pins/carB.jpg",
+   "board": "journaling",
+   "title": "6 ways to journal on Christmas Day without missing it",
+   "style": "question",
+   "description": "Quick Christmas Day journaling ideas that take two minutes Simple journaling ideas for a daily writing habit. Write one line before anyone wakes up. Keep a list of what made you laugh. Save this pin for your next journaling session.",
+   "alt_text": "Pin: Ways to journal on Christmas Day without missing it. Write one line before anyone wakes up. Keep a list of what made you laugh. Write down the gifts you gave and why. Note the menu. Take one photo for your journal. Write three lines before bed.",
+   "buffer_post_id": null
+  },
+  {
+   "file": "campaign/3-month-plan/media/2026-12-25/pins/carC.jpg",
+   "board": "journal prompts",
+   "title": "Christmas 2026, in six lines",
+   "style": "list",
+   "description": "Fill in your Christmas 2026 page tonight Guided journal page: copy it, fill it in, keep it. Where I spent today The best gift (given or received) Save this pin for your next journaling session.",
+   "alt_text": "Pin: Christmas 2026, in six lines. Where I spent today The best gift (given or received) The funniest moment What we ate The quietest moment One word for today",
+   "buffer_post_id": null
+  }
+ ]
+}
