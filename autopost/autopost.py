@@ -9,7 +9,7 @@ days (settings.json: days_ahead) at the times in days/DATE/times.txt. A post is 
 or Buffer itself already has it, so nothing goes out twice. Only the Python standard library is needed.
 The Buffer key comes from the environment variable BUFFER_API_KEY (a GitHub secret) and is never printed.
 """
-import base64, datetime as dt, json, os, re, sys, time, urllib.error, urllib.request
+import base64, datetime as dt, io, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.request, zipfile
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -56,8 +56,8 @@ def threads_posts(text):
 
 
 def numbers(kind, times):
-    """[1, 2, 3] when times.txt has the lines "carousel:", "carousel 2:" and "carousel 3:"."""
-    return [1] + sorted(int(k.split()[1]) for k in times if re.fullmatch(kind + r' \d+', k))
+    """[1, 2, 3] when times.txt has the lines "carousel:", "carousel 2:" and "carousel 3:". A day without the line has no such post."""
+    return ([1] if kind in times else []) + sorted(int(k.split()[1]) for k in times if re.fullmatch(kind + r' \d+', k))
 
 
 def load_day(date, cfg):
@@ -67,6 +67,7 @@ def load_day(date, cfg):
         zone = ZoneInfo(cfg['timezone'])
         at = lambda hm: dt.datetime.combine(dt.date.fromisoformat(date), dt.time.fromisoformat(hm.strip()), zone).astimezone(UTC)
         posts = []
+        if not any(k in times for k in ('carousel', 'reel', 'threads')): raise Problem(f'{date}: times.txt has no posting times')
         if cfg['post_carousel']:
             for n in numbers('carousel', times):                   # 1 is carousel.txt with slide-1.jpg, 2 is carousel-2.txt with c2-slide-1.jpg
                 more, pictures = ('', 'slide') if n == 1 else (f'-{n}', f'c{n}-slide')
@@ -78,7 +79,7 @@ def load_day(date, cfg):
                 more = '' if n == 1 else f'-{n}'; name = f'reel{more}'.replace('-', ' ')
                 posts.append({'key': f'reel{more}', 'kind': 'reel', 'channel': 'instagram', 'at': at(times[name]), 'files': [f'reel{more}.mp4'],
                               'cover_ms': int(float(times[f'{name} cover second']) * 1000), 'text': read('days', date, f'reel{more}.txt')})
-        if cfg['post_threads']:
+        if cfg['post_threads'] and 'threads' in times:
             texts, slots = threads_posts(read('days', date, 'threads.txt')), times['threads'].split(',')
             if len(slots) < len(texts): raise Problem(f'{date}: threads.txt has {len(texts)} posts but times.txt has {len(slots)} times')
             posts += [{'key': f'threads-{i + 1}', 'kind': 'threads', 'channel': 'threads', 'at': at(slots[i]), 'files': [], 'text': t[0], 'chain': t}
@@ -243,6 +244,53 @@ def create(cfg, post, assets):
     return r['post']['id']
 
 
+# ---------- videos from packs ----------
+
+def git(*words, cwd=HERE, **more):
+    r = subprocess.run(['git', *words], cwd=cwd, capture_output=True, text=True, **more)
+    if r.returncode: raise Problem(f'git {next(w for w in words if w[0] != "-" and "=" not in w)} did not work: {r.stderr.strip()[-200:]}')
+    return r.stdout.strip()
+
+
+def bring_home(report):
+    """Puts the videos named in videos.json on the branch post-media, once.
+
+    videos.json: {"moved": {"2027-04-01/reel.mp4": "blob id"},                                  videos GitHub already has, for a new date
+                  "packs": {"address of a zip": {"001.mp4": ["2027-01-01/reel-2.mp4", "blob id"]}}}    videos still in a pack
+    The blob id is git's fingerprint of a video. It shows whether GitHub already has exactly this video in this place,
+    and whether a copy from a pack is undamaged."""
+    if not os.path.exists(path('videos.json')): return
+    plan = json.loads(read('videos.json'))
+    top = git('rev-parse', '--show-toplevel', cwd=HERE)                 # git shows and takes paths from the top folder of the repository
+    run = lambda *words, **more: git(*words, cwd=top, **more)
+    steps = [('', {b: (p, b) for p, b in plan.get('moved', {}).items()})] + list(plan.get('packs', {}).items())
+    for url, files in steps:
+        name = url.rsplit('/', 1)[-1] or 'the earlier Reels'
+        run('fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', 'post-media')
+        tip = run('rev-parse', 'FETCH_HEAD')
+        have = {l.split('\t', 1)[1]: l.split()[2] for l in run('ls-tree', '-r', tip).splitlines()}
+        missing = {v: (place, blob) for v, (place, blob) in files.items() if have.get(place) != blob}
+        if not missing: continue
+        with tempfile.TemporaryDirectory() as tmp:
+            index, one = dict(os.environ, GIT_INDEX_FILE=os.path.join(tmp, 'index')), os.path.join(tmp, 'v.mp4')
+            run('read-tree', tip, env=index)
+            if url:
+                status, data = http(url, method='GET')
+                if status != 200: raise Problem(f'the video pack {name} could not be opened (HTTP {status})')
+                pack = zipfile.ZipFile(io.BytesIO(data))
+            for video, (place, blob) in missing.items():
+                if url:
+                    with open(one, 'wb') as f: f.write(pack.read(video))
+                    if run('hash-object', '-w', '--no-filters', one) != blob: raise Problem(f'{video} in the pack {name} is damaged')
+                elif blob not in have.values(): raise Problem(f'the earlier Reel for {place} is not on GitHub')
+                run('update-index', '--add', '--cacheinfo', f'100644,{blob},{place}', env=index)
+            tree = run('write-tree', '--missing-ok', env=index)
+        commit = run('-c', 'user.name=posting-robot', '-c', 'user.email=posting-robot@users.noreply.github.com',
+                     'commit-tree', tree, '-p', tip, '-m', f'{len(missing)} videos from {name}')
+        run('push', '-q', 'origin', f'{commit}:refs/heads/post-media')
+        report['notes'].append(f'{len(missing)} videos were put on the branch post-media ({name}).')
+
+
 # ---------- the run ----------
 
 def fill(cfg, now, practice, posted, report):
@@ -328,6 +376,7 @@ def main(mode, now=None):
             for d in sorted(os.listdir(path('days'))):
                 try: load_day(d, cfg)
                 except Problem as e: report['problems'].append(str(e))
+        if not practice: bring_home(report)
         fill(cfg, now, practice, posted, report)
         if practice and KEY: report['notes'].append('The Buffer key works. ' + check_fields())
     except (Stop, Problem) as e:

@@ -1,10 +1,10 @@
 carousel: 08:00
 threads: 07:00, 19:30, 23:30, 05:30, 09:00
-reel cover second: 3.4
 # carousel 2: 06:00
 # carousel 3: 13:00
-reel 2 cover second: 1.72
-reel: 22:30
 reel 2: 03:30
 reel 3: 06:00
-reel 3 cover second: 1.29
+reel: 22:30
+reel 2 cover second: 5.60
+reel 3 cover second: 2.50
+reel cover second: 6.70

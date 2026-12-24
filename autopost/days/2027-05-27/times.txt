@@ -1,0 +1,6 @@
+reel 2: 03:30
+reel 3: 06:00
+reel: 22:30
+reel 2 cover second: 1.48
+reel 3 cover second: 1.97
+reel cover second: 2.57
