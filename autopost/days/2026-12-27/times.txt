@@ -1,7 +1,7 @@
 carousel: 18:00
 reel: 22:30
 threads: 07:00, 19:30, 23:30, 05:30, 09:00
-reel cover second: 2.47
+reel cover second: 3.00
 # carousel 2: 06:00
 # carousel 3: 13:00
 reel 2: 03:30
