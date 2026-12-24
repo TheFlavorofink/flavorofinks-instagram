@@ -7,10 +7,11 @@ Claude nor your phone.
 
 ## Every day it posts (India time)
 
-8 posts a day from 24 December 2026 to 6 January 2027, then 10 a day again from 7 January:
+From 24 December 2026 (owner decision): 3 Reels and 1 carousel on Instagram.
 
-- Instagram: Reels at 3:30 AM and 10:30 PM, and one carousel at the time in that day's `times.txt` (6 PM, 8 PM or 8 AM).
-  From 7 January also carousels at 6 AM and 1 PM.
+- Reels at 3:30 AM, 6 AM and 10:30 PM. On 24 December the third one is at 8:30 PM.
+- One carousel at the time in that day's `times.txt` (6 PM, 8 PM or 8 AM). The extra carousels are off.
+- New journaling Reels until 4 February 2027 (year-end ones first), then earlier Reels.
 - 5 text posts on Threads at 5:30 AM, 7 AM, 9 AM, 7:30 PM and 11:30 PM. Text only, never pictures.
 - Stories are not posted by the robot, because their stickers can only be added in the Instagram app. The pictures are
   `story-1.jpg` to `story-3.jpg` in the day's folder on the branch `post-media`.
@@ -46,7 +47,7 @@ Editing `SWITCH.txt` to `ON` or `OFF` does the same.
   carousels of 24 December to 6 January are off this way (a test: carousels reached almost nobody). To keep them off for
   longer, do the same in later days before 4 January, because the robot works 3 days ahead.
 - Branch `post-media`, folder `DATE/` has `slide-1.jpg` and so on, `reel.mp4` and the Story pictures. The extra posts use
-  `c2-slide-1.jpg`, `c3-slide-1.jpg` and `reel-2.mp4`.
+  `c2-slide-1.jpg`, `c3-slide-1.jpg` `reel-2.mp4` and `reel-3.mp4`.
 - To skip a day, delete its folder in `days/`. To add a day, add both folders with the same file names.
 - `STATUS.md` shows the last run. `posted.json` is the robot's memory. Do not edit it.
 - `settings.json`: how many days ahead, and which kinds of posts are on.
