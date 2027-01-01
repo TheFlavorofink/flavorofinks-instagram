@@ -1,6 +1,6 @@
 # Posting robot
 
-Last run: Friday 01 January 2027, 16:36 (Asia/Kolkata time)
+Last run: Saturday 02 January 2027, 03:12 (Asia/Kolkata time)
 
 ## Problems
 
@@ -8,11 +8,14 @@ Last run: Friday 01 January 2027, 16:36 (Asia/Kolkata time)
 
 ## Added to Buffer in this run
 
-- Sun 03 Jan, 05:30: 2027-01-03 threads-4
-- Sun 03 Jan, 07:00: 2027-01-03 threads-1
-- Sun 03 Jan, 09:00: 2027-01-03 threads-5
+- Sun 03 Jan, 19:30: 2027-01-03 threads-2
+- Sun 03 Jan, 23:30: 2027-01-03 threads-3
+- Tue 05 Jan, 03:30: 2027-01-05 reel-2
+- Tue 05 Jan, 06:00: 2027-01-05 reel-3
+- Tue 05 Jan, 18:00: 2027-01-05 carousel
 
 ## Notes
 
 - Threads is full in Buffer for now. The rest follows when there is room.
-- Waiting in Buffer: Instagram 8, Threads 10
+- Instagram is full in Buffer for now. The rest follows when there is room.
+- Waiting in Buffer: Instagram 10, Threads 10
